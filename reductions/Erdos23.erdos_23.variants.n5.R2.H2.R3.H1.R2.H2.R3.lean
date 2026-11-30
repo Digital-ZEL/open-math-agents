@@ -1805,6 +1805,933 @@ theorem child : (∀ G : SimpleGraph (Fin 22),
     · exact h2 G maximal extremal classes minimum sparse dense maximum eleven ⟨v, hv, f, hf, balanced, by omega⟩
 end Erdos23CombinedChild
 
+namespace Erdos23OriginalReduction
+open Finset SimpleGraph
+open scoped Classical BigOperators
+private def ParentH1 : Prop := ∀ G : SimpleGraph (Fin 22),
+  Maximal (fun K : SimpleGraph (Fin 22) => K.CliqueFree 3) G →
+  let loss (K : SimpleGraph (Fin 22)) (c : Fin 22 → Bool) :=
+    ∑ i,∑ j,if K.Adj i j ∧ c i=c j then (1:ℕ) else 0
+  let best (K : SimpleGraph (Fin 22)) := (univ.image (loss K)).min' (univ_nonempty.image _)
+  (∀ K : SimpleGraph (Fin 22), K.CliqueFree 3 → best K ≤ best G) →
+  11 ≤ (univ.image (fun i => G.neighborFinset i)).card →
+  (∀ v, 3 ≤ ((G.neighborFinset v).image fun i => G.neighborFinset i).card) →
+  43 ≤ G.edgeFinset.card → G.edgeFinset.card ≤ 99 →
+  (∀ v, G.degree v ≤ 10) →
+  ∃ c : Fin 22 → Bool, (∑ i,∑ j,if G.Adj i j ∧ c i=c j then (1:ℕ) else 0) ≤ 34
+
+private def ParentH2 : Prop := ∀ G : SimpleGraph (Fin 22),
+  Maximal (fun K : SimpleGraph (Fin 22) => K.CliqueFree 3) G →
+  let loss (K : SimpleGraph (Fin 22)) (c : Fin 22 → Bool) :=
+    ∑ i, ∑ j, if K.Adj i j ∧ c i = c j then (1 : ℕ) else 0
+  let best (K : SimpleGraph (Fin 22)) := (univ.image (loss K)).min' (univ_nonempty.image _)
+  (∀ K : SimpleGraph (Fin 22), K.CliqueFree 3 → best K ≤ best G) →
+  11 ≤ (univ.image (fun i => G.neighborFinset i)).card →
+  (∀ v, 3 ≤ ((G.neighborFinset v).image fun i => G.neighborFinset i).card) →
+  43 ≤ G.edgeFinset.card → G.edgeFinset.card ≤ 99 →
+  (∀ v, G.degree v ≤ 11) → (∃ v, G.degree v = 11) →
+  (∀ (v : Fin 22), G.degree v = 11 →
+    ∀ (f : ↥(↑((insert v (G.neighborFinset v))ᶜ : Finset (Fin 22)) : Set (Fin 22)) → Bool),
+      (∀ i j, (G.induce (↑((insert v (G.neighborFinset v))ᶜ :
+        Finset (Fin 22)) : Set (Fin 22))).Adj i j → f i ≠ f j) →
+      ((univ.product univ).filter (fun p => f p.1 = false ∧ f p.2 = true ∧
+        G.Adj p.1.val p.2.val)).card ≤ 20) →
+  ∃ c : Fin 22 → Bool, (∑ i, ∑ j, if G.Adj i j ∧ c i = c j then (1 : ℕ) else 0) ≤ 34
+
+private def ParentH3 : Prop := ∀ G : SimpleGraph (Fin 22),
+  Maximal (fun K : SimpleGraph (Fin 22) => K.CliqueFree 3) G →
+  let loss (K : SimpleGraph (Fin 22)) (c : Fin 22 → Bool) :=
+    ∑ i, ∑ j, if K.Adj i j ∧ c i = c j then (1 : ℕ) else 0
+  let best (K : SimpleGraph (Fin 22)) := (univ.image (loss K)).min' (univ_nonempty.image _)
+  (∀ K : SimpleGraph (Fin 22), K.CliqueFree 3 → best K ≤ best G) →
+  11 ≤ (univ.image (fun i => G.neighborFinset i)).card →
+  (∀ v, 3 ≤ ((G.neighborFinset v).image fun i => G.neighborFinset i).card) →
+  43 ≤ G.edgeFinset.card → G.edgeFinset.card ≤ 99 →
+  (∀ v, G.degree v ≤ 11) → (∃ v, G.degree v = 11) →
+  (∃ (v : Fin 22), G.degree v = 11 ∧
+    ∃ (f : ↥(↑((insert v (G.neighborFinset v))ᶜ : Finset (Fin 22)) : Set (Fin 22)) → Bool),
+      (∀ i j, (G.induce (↑((insert v (G.neighborFinset v))ᶜ :
+        Finset (Fin 22)) : Set (Fin 22))).Adj i j → f i ≠ f j) ∧
+      (univ.filter (fun i => f i = false)).card = 5 ∧
+      ((univ.product univ).filter (fun p => f p.1 = false ∧ f p.2 = true ∧
+        G.Adj p.1.val p.2.val)).card = 21) →
+  ∃ c : Fin 22 → Bool, (∑ i, ∑ j, if G.Adj i j ∧ c i = c j then (1 : ℕ) else 0) ≤ 34
+
+theorem main : ParentH1 → ParentH2 → ParentH3 → OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R3_H1_R2.H2 := by
+  intro h1 h2 h3
+  exact Erdos23CombinedParent.parent h1 (Erdos23CombinedChild.child h2 h3)
+
+end Erdos23OriginalReduction
+
+
+
+/- Finite neighborhood-type classification for K5,5 minus a rectangle. -/
+namespace Erdos23RectangleTypes
+open Finset
+
+private def edge (a b : Fin 10) : Prop :=
+  (a.val < 5 ∧ 5 ≤ b.val ∧ ¬ (a.val < 2 ∧ b.val < 7)) ∨
+  (b.val < 5 ∧ 5 ≤ a.val ∧ ¬ (b.val < 2 ∧ a.val < 7))
+private instance (a b : Fin 10) : Decidable (edge a b) := by unfold edge; infer_instance
+
+private def left : Finset (Fin 10) := univ.filter (fun a => a.val < 5)
+private def right : Finset (Fin 10) := univ.filter (fun a => 5 ≤ a.val)
+private def rectangle : Finset (Fin 10) := univ.filter (fun a => a.val < 2 ∨ (5 ≤ a.val ∧ a.val < 7))
+
+private def good (S : Finset (Fin 10)) : Prop :=
+  S.Nonempty ∧ (∀ a ∈ S, ∀ b ∈ S, ¬ edge a b) ∧
+    (∀ a, a ∉ S → ∃ b ∈ S, edge a b)
+private instance (S : Finset (Fin 10)) : Decidable (good S) := by unfold good; infer_instance
+
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem all_types : ∀ S : Finset (Fin 10), good S → S = left ∨ S = right ∨ S = rectangle := by
+  decide +kernel
+
+end Erdos23RectangleTypes
+
+
+/- Exact finite costs for four colorings of K5,5 minus a rectangle. -/
+namespace Erdos23RectangleCuts
+open Finset
+open scoped BigOperators Classical
+open Erdos23RectangleTypes
+
+private def baseA (x : Fin 10) : Bool := decide (5 ≤ x.val)
+private def baseB (x : Fin 10) : Bool := decide (x.val < 5)
+private def baseC (x : Fin 10) : Bool := decide (2 ≤ x.val ∧ x.val < 5)
+private def baseD (x : Fin 10) : Bool := decide (7 ≤ x.val)
+
+private def charge (S : Finset (Fin 10)) (f : Fin 10 → Bool) : ℕ :=
+  min (1 + (S.filter (fun x => f x = false)).card) (S.filter (fun x => f x = true)).card
+
+private def orderedLoss (f : Fin 10 → Bool) : ℕ :=
+  ∑ x : Fin 10, ∑ y : Fin 10, if edge x y ∧ f x = f y then 1 else 0
+
+set_option maxRecDepth 200000 in
+set_option maxHeartbeats 0 in
+theorem cut_values :
+    charge left baseA = 0 ∧ charge right baseA = 1 ∧ charge rectangle baseA = 2 ∧ orderedLoss baseA = 0 ∧
+    charge left baseB = 1 ∧ charge right baseB = 0 ∧ charge rectangle baseB = 2 ∧ orderedLoss baseB = 0 ∧
+    charge left baseC = 3 ∧ charge right baseC = 0 ∧ charge rectangle baseC = 0 ∧ orderedLoss baseC = 12 ∧
+    charge left baseD = 0 ∧ charge right baseD = 3 ∧ charge rectangle baseD = 0 ∧ orderedLoss baseD = 12 := by
+  decide +kernel
+
+end Erdos23RectangleCuts
+
+
+/- Transfer the finite neighborhood classification to a maximal triangle-free graph. -/
+namespace Erdos23RectangleBridge
+open Finset SimpleGraph
+open scoped Classical
+
+theorem neighbor_type (G : SimpleGraph (Fin 22)) [DecidableRel G.Adj]
+    (maximal : Maximal (fun K : SimpleGraph (Fin 22) => K.CliqueFree 3) G)
+    (v : Fin 22)
+    (e : ↥(↑((insert v (G.neighborFinset v))ᶜ : Finset (Fin 22)) : Set (Fin 22)) ≃ Fin 10)
+    (iso : ∀ x y, G.Adj x.val y.val ↔ Erdos23RectangleTypes.edge (e x) (e y))
+    (u : Fin 22) (hu : u ∈ G.neighborFinset v) :
+    let T : Finset (Fin 10) := univ.filter (fun j => G.Adj u (e.symm j).val)
+    T = Erdos23RectangleTypes.left ∨ T = Erdos23RectangleTypes.right ∨
+      T = Erdos23RectangleTypes.rectangle := by
+  classical
+  let U := ↥(↑((insert v (G.neighborFinset v))ᶜ : Finset (Fin 22)) : Set (Fin 22))
+  let T : Finset (Fin 10) := univ.filter (fun j => G.Adj u (e.symm j).val)
+  have uw : ∀ x : U, x.val ∉ G.neighborFinset v := by
+    intro x hx
+    have h := Finset.mem_compl.mp x.property
+    exact h (mem_insert_of_mem hx)
+  have independent : ∀ x ∈ T, ∀ y ∈ T, ¬ Erdos23RectangleTypes.edge x y := by
+    intro x hx y hy hxy
+    have ux : G.Adj u (e.symm x).val := (mem_filter.mp hx).2
+    have uy : G.Adj u (e.symm y).val := (mem_filter.mp hy).2
+    have xy : G.Adj (e.symm x).val (e.symm y).val := by
+      apply (iso (e.symm x) (e.symm y)).mpr
+      simpa using hxy
+    exact maximal.1 _ (is3Clique_triple_iff.mpr ⟨ux, uy, xy⟩)
+  have dominate : ∀ x : Fin 10, x ∉ T → ∃ y ∈ T, Erdos23RectangleTypes.edge x y := by
+    intro x hx
+    let w : U := e.symm x
+    have nuw : ¬ G.Adj u w.val := by
+      intro h
+      exact hx (mem_filter.mpr ⟨mem_univ _, h⟩)
+    have une : u ≠ w.val := by
+      intro eq
+      exact uw w (eq ▸ hu)
+    obtain ⟨z, uz, wz⟩ := Erdos23LowDegree.common_neighbor maximal une nuw
+    have zv : z ≠ v := by
+      intro eq
+      apply uw w
+      apply (G.mem_neighborFinset v _).mpr
+      exact eq ▸ wz.symm
+    have zn : z ∉ G.neighborFinset v := by
+      intro hz
+      have vu : G.Adj v u := (G.mem_neighborFinset v _).mp hu
+      have vz : G.Adj v z := (G.mem_neighborFinset v _).mp hz
+      exact maximal.1 _ (is3Clique_triple_iff.mpr ⟨vu, vz, uz⟩)
+    have zw : z ∈ (insert v (G.neighborFinset v))ᶜ := by
+      simp [zv, zn]
+    let y : U := ⟨z, zw⟩
+    refine ⟨e y, ?_, ?_⟩
+    · apply mem_filter.mpr
+      exact ⟨mem_univ _, by simpa [y] using uz⟩
+    · have edge := (iso w y).mp wz
+      simpa [w, y] using edge
+  have nonempty : T.Nonempty := by
+    by_cases h : (0 : Fin 10) ∈ T
+    · exact ⟨0, h⟩
+    · obtain ⟨y, hy, _⟩ := dominate 0 h
+      exact ⟨y, hy⟩
+  have good : Erdos23RectangleTypes.good T := ⟨nonempty, independent, dominate⟩
+  exact Erdos23RectangleTypes.all_types T good
+
+end Erdos23RectangleBridge
+
+
+namespace Erdos23IndependentExtensionGeneral
+
+open Finset SimpleGraph
+open scoped BigOperators Classical
+
+private theorem row_split {V : Type*} [Fintype V] [DecidableEq V]
+    (S : Finset V) (f : V → ℕ) :
+    (∑ x, f x) = (∑ x∈S, f x) + ∑ x∈Sᶜ,f x :=
+  (sum_add_sum_compl S f).symm
+
+/-- Color the independent set one vertex at a time, starting from a proper
+coloring of the complement. The ordered loss is twice the chosen charges. -/
+theorem independent_extension_with_base {V : Type*} [Fintype V] [DecidableEq V]
+    (G : SimpleGraph V) [DecidableRel G.Adj] (N : Finset V)
+    (indep : ∀ i∈N, ∀ j∈N, ¬G.Adj i j) (base : V → Bool)
+    :
+    let charge (i : V) (b : Bool) := ∑ j∈Nᶜ,if G.Adj i j ∧ b=base j then (1:ℕ) else 0
+    ∃ c : V → Bool, (∑ i,∑ j,if G.Adj i j ∧ c i=c j then (1:ℕ) else 0)
+      = (∑ i∈Nᶜ, ∑ j∈Nᶜ, if G.Adj i j ∧ base i=base j then (1:ℕ) else 0) +
+        2*(∑ i∈N, min (charge i false) (charge i true)) := by
+  classical
+  intro charge
+  let selected (i : V) := if charge i false ≤ charge i true then false else true
+  let c (i : V) := if i∈N then selected i else base i
+  let terms (i j : V) := if G.Adj i j ∧ c i=c j then (1:ℕ) else 0
+  have chargeMin (i : V) : charge i (selected i) = min (charge i false) (charge i true) := by
+    unfold selected
+    split
+    · rw [min_eq_left (by assumption)]
+    · rw [min_eq_right (Nat.le_of_lt (Nat.lt_of_not_ge (by assumption)))]
+  have noNN {i j : V} (hi : i∈N) (hj : j∈N) : terms i j = 0 :=
+    if_neg fun e => indep i hi j hj e.1
+  have cross (i : V) (hi : i∈N) : (∑ j∈Nᶜ,terms i j) = min (charge i false) (charge i true) := by
+    rw [←chargeMin]
+    unfold charge
+    apply sum_congr rfl
+    intro j hj
+    simp only [terms,c,if_pos hi,if_neg (mem_compl.mp hj)]
+  have symmetry (i j : V) : terms i j = terms j i := by
+    unfold terms
+    apply if_congr
+    · exact ⟨fun e => ⟨e.1.symm,e.2.symm⟩,fun e => ⟨e.1.symm,e.2.symm⟩⟩
+    · rfl
+    · rfl
+  refine ⟨c,?_⟩
+  change (∑ i,∑ j,terms i j) = _
+  rw [row_split N]
+  simp_rw [row_split N (terms _),sum_add_distrib]
+  have nn : (∑ i∈N,∑ j∈N,terms i j)=0 := by
+    calc
+      _ = ∑ i∈N,∑ j∈N,0 := sum_congr rfl fun _ hi => sum_congr rfl fun _ hj => noNN hi hj
+      _ = 0 := by simp
+  have cc : (∑ i∈Nᶜ,∑ j∈Nᶜ,terms i j) =
+      ∑ i∈Nᶜ,∑ j∈Nᶜ,if G.Adj i j ∧ base i=base j then (1:ℕ) else 0 := by
+    apply sum_congr rfl
+    intro i hi
+    apply sum_congr rfl
+    intro j hj
+    simp only [terms, c, if_neg (mem_compl.mp hi), if_neg (mem_compl.mp hj)]
+  have swapped : (∑ i∈Nᶜ,∑ j∈N,terms i j) = (∑ i∈N,∑ j∈Nᶜ,terms i j) := by
+    rw [sum_comm]
+    apply sum_congr rfl
+    intro i hi
+    apply sum_congr rfl
+    intro j hj
+    exact symmetry j i
+  have charges := sum_congr rfl cross
+  rw [nn,cc,swapped,charges]
+  omega
+
+end Erdos23IndependentExtensionGeneral
+
+
+open Finset SimpleGraph
+open scoped BigOperators
+
+theorem charge_formula (G : SimpleGraph (Fin 22)) [DecidableRel G.Adj] (v : Fin 22)
+    (e : ↥(((insert v (G.neighborFinset v))ᶜ : Finset (Fin 22)) : Set (Fin 22)) ≃ Fin 10)
+    (f : Fin 10 → Bool) (u : Fin 22) (hu : u ∈ G.neighborFinset v) (b : Bool) :
+    let N := G.neighborFinset v
+    let W := (insert v N)ᶜ
+    let base : Fin 22 → Bool := fun x => if h : x ∈ W then f (e ⟨x, h⟩) else false
+    let T : Fin 22 → Finset (Fin 10) :=
+      fun w => Finset.univ.filter (fun j : Fin 10 => G.Adj w (e.symm j).val)
+    (∑ j ∈ Nᶜ, if G.Adj u j ∧ b = base j then (1:ℕ) else 0)
+      = (if b = false then 1 else 0) + ((T u).filter (fun j => b = f j)).card := by
+  intro N W base T
+  let U := ↥(W : Set (Fin 22))
+  have notN : v ∉ N := G.notMem_neighborFinset_self v
+  have vW : v ∉ W := by simp [W]
+  have adj : G.Adj u v := ((G.mem_neighborFinset v u).mp hu).symm
+  -- complement decomposition (same shape as the checked proof)
+  have outsideN : Nᶜ = insert v W := by
+    ext i
+    simp only [mem_compl, mem_insert]
+    constructor
+    · intro hi
+      by_cases h : i = v
+      · exact Or.inl h
+      · exact Or.inr (by simp [W, h, hi])
+    · rintro (h | h)
+      · exact h.symm ▸ notN
+      · exact fun hiN => (mem_compl.mp h) (mem_insert_of_mem hiN)
+  have hbv : base v = false := dif_neg vW
+  -- W-sum → U-sum; the expected type pins p := (· ∈ ↑W) and F := U's Fintype instance
+  have toSub : (∑ j ∈ W, if G.Adj u j ∧ b = base j then (1:ℕ) else 0)
+      = ∑ x : U, if G.Adj u x.val ∧ b = base x.val then (1:ℕ) else 0 :=
+    Finset.sum_subtype W (fun _ => Iff.rfl)
+      (fun j => if G.Adj u j ∧ b = base j then (1:ℕ) else 0)
+  -- U-sum → Fin 10-sum via e
+  let g : Fin 10 → ℕ := fun j => if G.Adj u (e.symm j).val ∧ b = f j then 1 else 0
+  have sub : ∀ x : U,
+      (if G.Adj u x.val ∧ b = base x.val then (1:ℕ) else 0) = g (e x) := by
+    intro x
+    have hx : x.val ∈ W := x.property          -- Finset.mem_coe is defeq
+    simp only [g, base, dif_pos hx, Subtype.coe_eta, Equiv.symm_apply_apply]
+  have reindex : (∑ x : U, if G.Adj u x.val ∧ b = base x.val then (1:ℕ) else 0)
+      = ∑ j : Fin 10, if G.Adj u (e.symm j).val ∧ b = f j then (1:ℕ) else 0 :=
+    (Fintype.sum_congr _ _ sub).trans (Equiv.sum_comp e g)
+  -- assemble
+  rw [outsideN, Finset.sum_insert vW, hbv]
+  simp only [adj, true_and]
+  rw [toSub, reindex, ← Finset.card_filter]
+  simp only [T, Finset.filter_filter]
+
+
+
+/- The optimal full-graph charge equals the finite labeled charge. -/
+namespace Erdos23MinChargeTransport
+open Finset SimpleGraph
+open scoped BigOperators Classical
+
+theorem min_charge (G : SimpleGraph (Fin 22)) [DecidableRel G.Adj]
+    (v u : Fin 22) (hu : u ∈ G.neighborFinset v)
+    (e : ↥(↑((insert v (G.neighborFinset v))ᶜ : Finset (Fin 22)) : Set (Fin 22)) ≃ Fin 10)
+    (f : Fin 10 → Bool) :
+    let N := G.neighborFinset v
+    let W := (insert v N)ᶜ
+    let base (x : Fin 22) := if h : x ∈ W then f (e ⟨x,h⟩) else false
+    let T := univ.filter (fun j : Fin 10 => G.Adj u (e.symm j).val)
+    let charge (b : Bool) := ∑ j ∈ Nᶜ, if G.Adj u j ∧ b = base j then (1 : ℕ) else 0
+    min (charge false) (charge true) = Erdos23RectangleCuts.charge T f := by
+  classical
+  have hfalse := charge_formula G v e f u hu false
+  have htrue := charge_formula G v e f u hu true
+  dsimp only at hfalse htrue ⊢
+  rw [hfalse, htrue]
+  simp only [Erdos23RectangleCuts.charge, Bool.false_eq_true, Bool.true_eq_false, if_true, if_false, Nat.zero_add, eq_comm]
+
+end Erdos23MinChargeTransport
+
+
+/- Restrict the base coloring loss to the non-neighborhood remainder. -/
+namespace Erdos23BaseLoss
+open Finset SimpleGraph
+open scoped BigOperators Classical
+
+theorem restrict_to_remainder (G : SimpleGraph (Fin 22)) [DecidableRel G.Adj]
+    (v : Fin 22) (base : Fin 22 → Bool) :
+    let N := G.neighborFinset v
+    let W := (insert v N)ᶜ
+    (∑ i ∈ Nᶜ, ∑ j ∈ Nᶜ, if G.Adj i j ∧ base i = base j then (1 : ℕ) else 0) =
+      ∑ i ∈ W, ∑ j ∈ W, if G.Adj i j ∧ base i = base j then (1 : ℕ) else 0 := by
+  classical
+  dsimp only
+  let N := G.neighborFinset v
+  let W := (insert v N)ᶜ
+  have notN : v ∉ N := G.notMem_neighborFinset_self v
+  have ivW : v ∉ W := by simp [W]
+  have outside : Nᶜ = insert v W := by
+    ext i
+    simp only [mem_compl, mem_insert]
+    constructor
+    · intro hi
+      by_cases e : i = v
+      · exact Or.inl e
+      · exact Or.inr (mem_compl.mpr (by simp [e, hi]))
+    · intro h
+      rcases h with rfl | iw
+      · exact notN
+      · intro inn
+        exact (mem_compl.mp iw) (mem_insert_of_mem inn)
+  have noEdge (j : Fin 22) (hj : j ∈ W) : ¬ G.Adj v j := by
+    intro h
+    exact (mem_compl.mp hj) (mem_insert_of_mem ((G.mem_neighborFinset v _).mpr h))
+  rw [show (G.neighborFinset v)ᶜ = insert v W from outside]
+  rw [sum_insert ivW]
+  have root : (∑ j ∈ insert v W, if G.Adj v j ∧ base v = base j then (1 : ℕ) else 0) = 0 := by
+    apply sum_eq_zero
+    intro j hj
+    rcases mem_insert.mp hj with rfl | hj
+    · simp
+    · simp [noEdge j hj]
+  rw [root, zero_add]
+  apply sum_congr rfl
+  intro i hi
+  rw [sum_insert ivW]
+  have h : ¬ G.Adj i v := fun h => noEdge i hi h.symm
+  simp only [h, false_and, if_false, zero_add]
+  rfl
+
+end Erdos23BaseLoss
+
+
+/- Transport the full graph's base loss to the labeled remainder. -/
+namespace Erdos23BaseLossTransport
+open Finset SimpleGraph
+open scoped BigOperators Classical
+
+theorem base_loss (G : SimpleGraph (Fin 22)) [DecidableRel G.Adj]
+    (v : Fin 22)
+    (e : ↥(↑((insert v (G.neighborFinset v))ᶜ : Finset (Fin 22)) : Set (Fin 22)) ≃ Fin 10)
+    (iso : ∀ x y, G.Adj x.val y.val ↔ Erdos23RectangleTypes.edge (e x) (e y))
+    (f : Fin 10 → Bool) :
+    let N := G.neighborFinset v
+    let W := (insert v N)ᶜ
+    let base (x : Fin 22) := if h : x ∈ W then f (e ⟨x,h⟩) else false
+    (∑ i ∈ Nᶜ, ∑ j ∈ Nᶜ, if G.Adj i j ∧ base i = base j then (1 : ℕ) else 0) =
+      Erdos23RectangleCuts.orderedLoss f := by
+  classical
+  intro N W base
+  let U := ↥(W : Set (Fin 22))
+  have toSub (g : Fin 22 → ℕ) : (∑ i ∈ W, g i) = ∑ x : U, g x.val :=
+    Finset.sum_subtype W (fun _ => Iff.rfl) g
+  have baseW (x : U) : base x.val = f (e x) := by
+    have hx : x.val ∈ W := x.property
+    simp only [base, dif_pos hx, Subtype.coe_eta]
+  calc
+    _ = ∑ i ∈ W, ∑ j ∈ W, if G.Adj i j ∧ base i = base j then (1 : ℕ) else 0 :=
+      Erdos23BaseLoss.restrict_to_remainder G v base
+    _ = ∑ x : U, ∑ y : U, if Erdos23RectangleTypes.edge (e x) (e y) ∧ f (e x) = f (e y) then (1 : ℕ) else 0 := by
+      rw [toSub]
+      apply sum_congr rfl
+      intro x hx
+      rw [toSub]
+      apply sum_congr rfl
+      intro y hy
+      simp only [baseW x, baseW y, iso x y]
+    _ = ∑ x : U, ∑ j : Fin 10, if Erdos23RectangleTypes.edge (e x) j ∧ f (e x) = f j then (1 : ℕ) else 0 := by
+      apply sum_congr rfl
+      intro x hx
+      exact e.sum_comp (fun j => if Erdos23RectangleTypes.edge (e x) j ∧ f (e x) = f j then (1 : ℕ) else 0)
+    _ = Erdos23RectangleCuts.orderedLoss f := by
+      exact e.sum_comp (fun i => ∑ j : Fin 10, if Erdos23RectangleTypes.edge i j ∧ f i = f j then (1 : ℕ) else 0)
+
+end Erdos23BaseLossTransport
+
+
+/- Arithmetic closing the three explicit cuts in the balanced rectangle case. -/
+namespace Erdos23BalancedArithmetic
+
+theorem one_of_three_cuts (a b m : ℕ) (total : a + b + m = 11) :
+    a + 2 * m ≤ 17 ∨ b + 2 * m ≤ 17 ∨ 9 + 3 * (a + b) ≤ 17 := by
+  omega
+
+/-- The pair of original and rotated cut families has loss at most 13. -/
+theorem one_of_four_cuts (p q r : ℕ) (total : p + q + r = 11) :
+    p + 2 * r ≤ 13 ∨ q + 2 * r ≤ 13 ∨ 6 + 3 * p ≤ 13 ∨ 6 + 3 * q ≤ 13 := by
+  omega
+
+end Erdos23BalancedArithmetic
+
+
+/- Aggregate three neighborhood types without enumerating all assignments. -/
+namespace Erdos23FiberCosts
+open Finset
+open scoped BigOperators Classical
+
+theorem sum_three {α : Type*} [DecidableEq α] (s : Finset α) (tag : α → Fin 3)
+    (a b c : ℕ) :
+    (∑ x ∈ s, if tag x = 0 then a else if tag x = 1 then b else c) =
+      (s.filter (fun x => tag x = 0)).card * a +
+      (s.filter (fun x => tag x = 1)).card * b +
+      (s.filter (fun x => tag x = 2)).card * c := by
+  classical
+  have sum0 : (∑ x ∈ s.filter (fun x => tag x = 0),
+      if tag x = 0 then a else if tag x = 1 then b else c) =
+      (s.filter (fun x => tag x = 0)).card * a := by
+    calc
+      _ = ∑ _x ∈ s.filter (fun x => tag x = 0), a := by
+        apply sum_congr rfl
+        intro x hx
+        simp [(mem_filter.mp hx).2]
+      _ = _ := by simp
+  have sum1 : (∑ x ∈ s.filter (fun x => tag x = 1),
+      if tag x = 0 then a else if tag x = 1 then b else c) =
+      (s.filter (fun x => tag x = 1)).card * b := by
+    calc
+      _ = ∑ _x ∈ s.filter (fun x => tag x = 1), b := by
+        apply sum_congr rfl
+        intro x hx
+        simp [(mem_filter.mp hx).2]
+      _ = _ := by simp
+  have sum2 : (∑ x ∈ s.filter (fun x => tag x = 2),
+      if tag x = 0 then a else if tag x = 1 then b else c) =
+      (s.filter (fun x => tag x = 2)).card * c := by
+    calc
+      _ = ∑ _x ∈ s.filter (fun x => tag x = 2), c := by
+        apply sum_congr rfl
+        intro x hx
+        simp [(mem_filter.mp hx).2]
+      _ = _ := by simp
+  rw [← Finset.sum_fiberwise s tag (fun x => if tag x = 0 then a else if tag x = 1 then b else c)]
+  simp only [Fin.sum_univ_succ, Fin.sum_univ_zero, Fin.succ_zero_eq_one, Fin.succ_one_eq_two]
+  rw [sum0,sum1,sum2]
+  omega
+
+/-- Four aggregate charges contain a coloring with ordered loss at most 26,
+provided their base losses are respectively 0, 0, 12, 12. -/
+theorem one_aggregate_cut {α : Type*} [DecidableEq α] (s : Finset α)
+    (tag : α → Fin 3) (hs : s.card = 11) :
+    2 * (∑ x ∈ s, if tag x = 0 then 0 else if tag x = 1 then 1 else 2) ≤ 26 ∨
+    2 * (∑ x ∈ s, if tag x = 0 then 1 else if tag x = 1 then 0 else 2) ≤ 26 ∨
+    12 + 2 * (∑ x ∈ s, if tag x = 0 then 3 else if tag x = 1 then 0 else 0) ≤ 26 ∨
+    12 + 2 * (∑ x ∈ s, if tag x = 0 then 0 else if tag x = 1 then 3 else 0) ≤ 26 := by
+  classical
+  let p := (s.filter (fun x => tag x = 0)).card
+  let q := (s.filter (fun x => tag x = 1)).card
+  let r := (s.filter (fun x => tag x = 2)).card
+  have count : p + q + r = 11 := by
+    have h := sum_three s tag 1 1 1
+    simp only [ite_self, sum_const_zero, sum_const, nsmul_eq_mul, mul_one] at h
+    change s.card = p + q + r at h
+    omega
+  have ha : (∑ x ∈ s, if tag x = 0 then 0 else if tag x = 1 then 1 else 2) = q + 2 * r := by
+    simpa [p, q, r, Nat.mul_comm] using sum_three s tag 0 1 2
+  have hb : (∑ x ∈ s, if tag x = 0 then 1 else if tag x = 1 then 0 else 2) = p + 2 * r := by
+    simpa [p, q, r, Nat.mul_comm] using sum_three s tag 1 0 2
+  have hc : (∑ x ∈ s, if tag x = 0 then 3 else if tag x = 1 then 0 else 0) = 3 * p := by
+    simpa [p, q, r, Nat.mul_comm] using sum_three s tag 3 0 0
+  have hd : (∑ x ∈ s, if tag x = 0 then 0 else if tag x = 1 then 3 else 0) = 3 * q := by
+    simpa [p, q, r, Nat.mul_comm] using sum_three s tag 0 3 0
+  rw [ha, hb, hc, hd]
+  have bound := Erdos23BalancedArithmetic.one_of_four_cuts p q r count
+  omega
+
+
+end Erdos23FiberCosts
+
+
+/- Construct labeled cut costs in the balanced rectangle case. -/
+namespace Erdos23RectangleConstruction
+open Finset SimpleGraph
+open scoped BigOperators Classical
+
+theorem construct (G : SimpleGraph (Fin 22)) [DecidableRel G.Adj]
+    (tri : G.CliqueFree 3) (v : Fin 22)
+    (e : ↥(↑((insert v (G.neighborFinset v))ᶜ : Finset (Fin 22)) : Set (Fin 22)) ≃ Fin 10)
+    (iso : ∀ x y, G.Adj x.val y.val ↔ Erdos23RectangleTypes.edge (e x) (e y))
+    (f : Fin 10 → Bool) :
+    ∃ c : Fin 22 → Bool,
+      (∑ i, ∑ j, if G.Adj i j ∧ c i = c j then (1 : ℕ) else 0) =
+        Erdos23RectangleCuts.orderedLoss f +
+          2 * (∑ u ∈ G.neighborFinset v,
+            Erdos23RectangleCuts.charge (univ.filter (fun j : Fin 10 => G.Adj u (e.symm j).val)) f) := by
+  classical
+  let N := G.neighborFinset v
+  let W := (insert v N)ᶜ
+  let base (x : Fin 22) := if h : x ∈ W then f (e ⟨x,h⟩) else false
+  have indep (i : Fin 22) (hi : i ∈ N) (j : Fin 22) (hj : j ∈ N) : ¬ G.Adj i j :=
+    fun ij => tri _ (is3Clique_triple_iff.mpr
+      ⟨(G.mem_neighborFinset v _).mp hi, (G.mem_neighborFinset v _).mp hj, ij⟩)
+  obtain ⟨c, hc⟩ := Erdos23IndependentExtensionGeneral.independent_extension_with_base G N indep base
+  have hloss := Erdos23BaseLossTransport.base_loss G v e iso f
+  have hsum : (∑ u ∈ N, min
+      (∑ j ∈ Nᶜ, if G.Adj u j ∧ false = base j then (1 : ℕ) else 0)
+      (∑ j ∈ Nᶜ, if G.Adj u j ∧ true = base j then (1 : ℕ) else 0)) =
+      ∑ u ∈ N, Erdos23RectangleCuts.charge (univ.filter (fun j : Fin 10 => G.Adj u (e.symm j).val)) f := by
+    apply sum_congr rfl
+    intro u hu
+    exact Erdos23MinChargeTransport.min_charge G v u hu e f
+  refine ⟨c, ?_⟩
+  dsimp only at hloss
+  dsimp only at hc
+  rw [hloss, hsum] at hc
+  exact hc
+
+end Erdos23RectangleConstruction
+
+
+/- Four explicit cut families resolve the labeled missing-rectangle case. -/
+namespace Erdos23RectangleGraphCut
+open Finset SimpleGraph
+open scoped BigOperators Classical
+open Erdos23RectangleTypes Erdos23RectangleCuts
+
+private def tag (S : Finset (Fin 10)) : Fin 3 :=
+  if S = left then 0 else if S = right then 1 else 2
+
+theorem costA (S : Finset (Fin 10)) (h : S = left ∨ S = right ∨ S = rectangle) :
+    charge S baseA = if tag S = 0 then 0 else if tag S = 1 then 1 else 2 := by
+  rcases h with rfl | rfl | rfl <;> decide +kernel
+
+theorem costB (S : Finset (Fin 10)) (h : S = left ∨ S = right ∨ S = rectangle) :
+    charge S baseB = if tag S = 0 then 1 else if tag S = 1 then 0 else 2 := by
+  rcases h with rfl | rfl | rfl <;> decide +kernel
+
+theorem costC (S : Finset (Fin 10)) (h : S = left ∨ S = right ∨ S = rectangle) :
+    charge S baseC = if tag S = 0 then 3 else if tag S = 1 then 0 else 0 := by
+  rcases h with rfl | rfl | rfl <;> decide +kernel
+
+theorem costD (S : Finset (Fin 10)) (h : S = left ∨ S = right ∨ S = rectangle) :
+    charge S baseD = if tag S = 0 then 0 else if tag S = 1 then 3 else 0 := by
+  rcases h with rfl | rfl | rfl <;> decide +kernel
+
+/-- For a labeled K5,5-minus-K2,2 remainder, a cut loses at most 13 edges. -/
+theorem cut_of_labeled_rectangle (G : SimpleGraph (Fin 22)) [DecidableRel G.Adj]
+    (maximal : Maximal (fun K : SimpleGraph (Fin 22) => K.CliqueFree 3) G)
+    (v : Fin 22) (deg : G.degree v = 11)
+    (e : ↥(↑((insert v (G.neighborFinset v))ᶜ : Finset (Fin 22)) : Set (Fin 22)) ≃ Fin 10)
+    (iso : ∀ x y, G.Adj x.val y.val ↔ edge (e x) (e y)) :
+    ∃ c : Fin 22 → Bool, (∑ i, ∑ j, if G.Adj i j ∧ c i = c j then (1 : ℕ) else 0) ≤ 26 := by
+  classical
+  let N := G.neighborFinset v
+  let T (u : Fin 22) : Finset (Fin 10) := univ.filter (fun j => G.Adj u (e.symm j).val)
+  let t (u : Fin 22) : Fin 3 := tag (T u)
+  have hn : N.card = 11 := by simpa [N, card_neighborFinset_eq_degree] using deg
+  have typ (u : Fin 22) (hu : u ∈ N) : T u = left ∨ T u = right ∨ T u = rectangle :=
+    Erdos23RectangleBridge.neighbor_type G maximal v e iso u hu
+  have ha : (∑ u ∈ N, charge (T u) baseA) =
+      ∑ u ∈ N, if t u = 0 then 0 else if t u = 1 then 1 else 2 := by
+    apply sum_congr rfl; intro u hu; exact costA (T u) (typ u hu)
+  have hb : (∑ u ∈ N, charge (T u) baseB) =
+      ∑ u ∈ N, if t u = 0 then 1 else if t u = 1 then 0 else 2 := by
+    apply sum_congr rfl; intro u hu; exact costB (T u) (typ u hu)
+  have hc : (∑ u ∈ N, charge (T u) baseC) =
+      ∑ u ∈ N, if t u = 0 then 3 else if t u = 1 then 0 else 0 := by
+    apply sum_congr rfl; intro u hu; exact costC (T u) (typ u hu)
+  have hd : (∑ u ∈ N, charge (T u) baseD) =
+      ∑ u ∈ N, if t u = 0 then 0 else if t u = 1 then 3 else 0 := by
+    apply sum_congr rfl; intro u hu; exact costD (T u) (typ u hu)
+  obtain ⟨cA, hA⟩ := Erdos23RectangleConstruction.construct G maximal.1 v e iso baseA
+  obtain ⟨cB, hB⟩ := Erdos23RectangleConstruction.construct G maximal.1 v e iso baseB
+  obtain ⟨cC, hC⟩ := Erdos23RectangleConstruction.construct G maximal.1 v e iso baseC
+  obtain ⟨cD, hD⟩ := Erdos23RectangleConstruction.construct G maximal.1 v e iso baseD
+  rcases cut_values with ⟨_, _, _, lossA, _, _, _, lossB, _, _, _, lossC, _, _, _, lossD⟩
+  have bound := Erdos23FiberCosts.one_aggregate_cut N t hn
+  change (∑ u ∈ N, charge (T u) baseA) = _ at ha
+  change (∑ u ∈ N, charge (T u) baseB) = _ at hb
+  change (∑ u ∈ N, charge (T u) baseC) = _ at hc
+  change (∑ u ∈ N, charge (T u) baseD) = _ at hd
+  change _ = orderedLoss baseA + 2 * (∑ u ∈ N, charge (T u) baseA) at hA
+  change _ = orderedLoss baseB + 2 * (∑ u ∈ N, charge (T u) baseB) at hB
+  change _ = orderedLoss baseC + 2 * (∑ u ∈ N, charge (T u) baseC) at hC
+  change _ = orderedLoss baseD + 2 * (∑ u ∈ N, charge (T u) baseD) at hD
+  rw [ha, lossA] at hA
+  rw [hb, lossB] at hB
+  rw [hc, lossC] at hC
+  rw [hd, lossD] at hD
+  rcases bound with bound | bound | bound | bound
+  · exact ⟨cA, by omega⟩
+  · exact ⟨cB, by omega⟩
+  · exact ⟨cC, by omega⟩
+  · exact ⟨cD, by omega⟩
+
+end Erdos23RectangleGraphCut
+
+
+/- A missing rectangle is necessary for a degree-eleven cut obstruction. -/
+namespace Erdos23BalancedRectangle
+open Finset SimpleGraph
+open scoped BigOperators Classical
+
+theorem missing_rectangle_of_no_cut (G : SimpleGraph (Fin 22)) [DecidableRel G.Adj]
+    (tri : G.CliqueFree 3) (v : Fin 22) (deg : G.degree v = 11)
+    (f : ↥(↑((insert v (G.neighborFinset v))ᶜ : Finset (Fin 22)) : Set (Fin 22)) → Bool)
+    (proper : ∀ i j, (G.induce (↑((insert v (G.neighborFinset v))ᶜ :
+      Finset (Fin 22)) : Set (Fin 22))).Adj i j → f i ≠ f j)
+    (obstruction : ¬ ∃ c : Fin 22 → Bool,
+      (∑ i, ∑ j, if G.Adj i j ∧ c i = c j then (1 : ℕ) else 0) ≤ 32) :
+    ∃ a a' b b', f a = false ∧ f a' = false ∧ f b = true ∧ f b' = true ∧
+      a ≠ a' ∧ b ≠ b' ∧ ¬ G.Adj a.val b.val ∧ ¬ G.Adj a.val b'.val ∧
+      ¬ G.Adj a'.val b.val ∧ ¬ G.Adj a'.val b'.val := by
+  classical
+  by_contra! no
+  apply obstruction
+  apply Erdos23SmallSides.cut_of_no_missing_rectangle G tri v deg f proper
+  intro a a' b b' ha ha' hb hb' haa hbb
+  by_contra! missing
+  exact missing.2.2.2 (no a a' b b' ha ha' hb hb' haa hbb missing.1 missing.2.1 missing.2.2.1)
+
+end Erdos23BalancedRectangle
+
+
+/- A balanced 21-edge bipartite graph containing a missing rectangle is exactly K5,5 minus that rectangle. -/
+namespace Erdos23RectangleCharacterization
+open Finset SimpleGraph
+open scoped BigOperators Classical
+open Erdos23RectangleTypes
+
+theorem edge_iff (G : SimpleGraph (Fin 10)) [DecidableRel G.Adj]
+    (proper : ∀ i j, G.Adj i j → (i.val < 5 ∧ 5 ≤ j.val) ∨ (j.val < 5 ∧ 5 ≤ i.val))
+    (dense : ((left.product right).filter (fun p => G.Adj p.1 p.2)).card = 21)
+    (missing : ∀ a b : Fin 10, a.val < 2 → 5 ≤ b.val → b.val < 7 → ¬ G.Adj a b) :
+    ∀ i j, G.Adj i j ↔ edge i j := by
+  classical
+  let cross : Finset (Fin 10 × Fin 10) := left.product right
+  let absent := cross.filter (fun p => ¬ G.Adj p.1 p.2)
+  let rect : Finset (Fin 10 × Fin 10) := (univ.product univ).filter
+    (fun p => p.1.val < 2 ∧ 5 ≤ p.2.val ∧ p.2.val < 7)
+  have crossCard : cross.card = 25 := by decide +kernel
+  have rectCard : rect.card = 4 := by decide +kernel
+  have partition := card_filter_add_card_filter_not (s := cross) (fun p => G.Adj p.1 p.2)
+  have absentCard : absent.card = 4 := by
+    change (cross.filter (fun p => ¬ G.Adj p.1 p.2)).card = 4
+    change (cross.filter (fun p => G.Adj p.1 p.2)).card = 21 at dense
+    omega
+  have sub : rect ⊆ absent := by
+    intro p hp
+    have hrect := (Finset.mem_filter.mp hp).2
+    apply Finset.mem_filter.mpr
+    constructor
+    · change p ∈ left.product right
+      apply Finset.mem_product.mpr
+      constructor
+      · simp only [left, mem_filter, mem_univ, true_and]; omega
+      · simp only [right, mem_filter, mem_univ, true_and]; exact hrect.2.1
+    · exact missing p.1 p.2 hrect.1 hrect.2.1 hrect.2.2
+  have equal : rect = absent := eq_of_subset_of_card_le sub (by omega)
+  have missingIff (a b : Fin 10) (ha : a.val < 5) (hb : 5 ≤ b.val) :
+      ¬ G.Adj a b ↔ a.val < 2 ∧ b.val < 7 := by
+    have h : (a,b) ∈ absent ↔ (a,b) ∈ rect := by rw [equal]
+    simpa [absent, cross, rect, left, right, ha, hb] using h
+  intro i j
+  constructor
+  · intro hij
+    rcases proper i j hij with ⟨hi,hj⟩ | ⟨hj,hi⟩
+    · left
+      exact ⟨hi,hj,fun h => (missingIff i j hi hj).mpr h hij⟩
+    · right
+      exact ⟨hj,hi,fun h => (missingIff j i hj hi).mpr h hij.symm⟩
+  · intro hij
+    rcases hij with ⟨hi,hj,hnot⟩ | ⟨hj,hi,hnot⟩
+    · by_contra h
+      exact hnot ((missingIff i j hi hj).mp h)
+    · by_contra h
+      have h' : ¬ G.Adj j i := fun h' => h h'.symm
+      exact hnot ((missingIff j i hj hi).mp h')
+
+end Erdos23RectangleCharacterization
+
+
+open Equiv
+
+/-- Permutation of `Fin 5` sending `x ↦ 0`, `y ↦ 1` (when `x ≠ y`). -/
+private def pairPerm (x y : Fin 5) : Perm (Fin 5) :=
+  (swap x 0).trans (swap ((swap x 0) y) 1)
+
+lemma pairPerm_left {x y : Fin 5} (h : x ≠ y) : pairPerm x y x = 0 := by
+  have h0 : (swap x 0) y ≠ 0 := fun h' =>
+    h ((swap x 0).injective (h'.trans (swap_apply_left x 0).symm)).symm
+  rw [pairPerm, Equiv.trans_apply, swap_apply_left]
+  exact swap_apply_of_ne_of_ne (Ne.symm h0) (by decide)
+
+lemma pairPerm_right (x y : Fin 5) : pairPerm x y y = 1 := by
+  rw [pairPerm, Equiv.trans_apply, swap_apply_left]
+
+theorem exists_equiv {U : Type*} [Fintype U] (hU : Fintype.card U = 10)
+    (f : U → Bool) (hF : Fintype.card {x // f x = false} = 5)
+    (a a' b b' : U) (ha : f a = false) (ha' : f a' = false)
+    (hb : f b = true) (hb' : f b' = true) (haa : a ≠ a') (hbb : b ≠ b') :
+    ∃ e : U ≃ Fin 10, (∀ x, f x = false ↔ (e x).val < 5) ∧
+      e a = 0 ∧ e a' = 1 ∧ e b = 5 ∧ e b' = 6 := by
+  have hT : Fintype.card {x // ¬ f x = false} = 5 := by
+    rw [Fintype.card_subtype_compl, hU, hF]        -- fallback: simp [Fintype.card_subtype_compl, hU, hF]
+  have nb  : ¬ f b  = false := by simp [hb]
+  have nb' : ¬ f b' = false := by simp [hb']
+  let e0F := Fintype.equivFinOfCardEq hF
+  let e0T := Fintype.equivFinOfCardEq hT
+  have hneF : e0F ⟨a, ha⟩ ≠ e0F ⟨a', ha'⟩ :=
+    e0F.injective.ne fun h => haa (congrArg Subtype.val h)
+  have hneT : e0T ⟨b, nb⟩ ≠ e0T ⟨b', nb'⟩ :=
+    e0T.injective.ne fun h => hbb (congrArg Subtype.val h)
+  let eF := e0F.trans (pairPerm (e0F ⟨a, ha⟩) (e0F ⟨a', ha'⟩))
+  let eT := e0T.trans (pairPerm (e0T ⟨b, nb⟩) (e0T ⟨b', nb'⟩))
+  let e : U ≃ Fin 10 :=
+    (Equiv.sumCompl (fun x => f x = false)).symm.trans
+      ((Equiv.sumCongr eF eT).trans (finSumFinEquiv.trans (finCongr (by norm_num))))
+  have hpos : ∀ x (h : f x = false), (e x).val = (eF ⟨x, h⟩).val := by
+    intro x h
+    simp only [e, Equiv.trans_apply]
+    rw [Equiv.sumCompl_symm_apply_of_pos (p := fun x : U => f x = false) h]
+    simp only [
+      Equiv.sumCongr_apply, Sum.map_inl, finSumFinEquiv_apply_left,
+      finCongr_apply, Fin.coe_cast, Fin.coe_castAdd]
+  have hneg : ∀ x (h : ¬ f x = false), (e x).val = 5 + (eT ⟨x, h⟩).val := by
+    intro x h
+    simp only [e, Equiv.trans_apply]
+    rw [Equiv.sumCompl_symm_apply_of_neg (p := fun x : U => f x = false) h]
+    simp only [
+      Equiv.sumCongr_apply, Sum.map_inr, finSumFinEquiv_apply_right,
+      finCongr_apply, Fin.coe_cast, Fin.coe_natAdd]
+  refine ⟨e, ?_, ?_, ?_, ?_, ?_⟩
+  · intro x
+    by_cases hx : f x = false
+    · rw [iff_true_intro hx, true_iff, hpos x hx]; exact (eF _).isLt
+    · rw [iff_false_intro hx, false_iff, not_lt, hneg x hx]; omega
+  · apply Fin.ext; rw [hpos a ha]
+    show (pairPerm _ _ (e0F ⟨a, ha⟩)).val = _; rw [pairPerm_left hneF]; rfl
+  · apply Fin.ext; rw [hpos a' ha']
+    show (pairPerm _ _ (e0F ⟨a', ha'⟩)).val = _; rw [pairPerm_right]; rfl
+  · apply Fin.ext; rw [hneg b nb]
+    show 5 + (pairPerm _ _ (e0T ⟨b, nb⟩)).val = _; rw [pairPerm_left hneT]; rfl
+  · apply Fin.ext; rw [hneg b' nb']
+    show 5 + (pairPerm _ _ (e0T ⟨b', nb'⟩)).val = _; rw [pairPerm_right]; rfl
+
+
+namespace Erdos23RectangleCount
+open Finset
+open scoped Classical
+open Erdos23RectangleTypes
+
+ theorem transport {U : Type*} [Fintype U] (f : U → Bool) (e : U ≃ Fin 10)
+    (side : ∀ x, f x = false ↔ (e x).val < 5) (R : U → U → Prop)
+    [DecidableRel R]
+    (dense : ((univ.product univ).filter (fun p : U × U =>
+      f p.1 = false ∧ f p.2 = true ∧ R p.1 p.2)).card = 21) :
+    ((left.product right).filter (fun p => R (e.symm p.1) (e.symm p.2))).card = 21 := by
+  classical
+  rw [← dense]
+  symm
+  apply Finset.card_bij (fun p _ => (e p.1, e p.2))
+  · intro p hp
+    have hp' := (Finset.mem_filter.mp hp).2
+    apply Finset.mem_filter.mpr
+    constructor
+    · apply Finset.mem_product.mpr
+      constructor
+      · simp only [left, mem_filter, mem_univ, true_and]; exact (side p.1).mp hp'.1
+      · simp only [right, mem_filter, mem_univ, true_and]
+        have hn : ¬ f p.2 = false := by simp [hp'.2.1]
+        have hn' : ¬ (e p.2).val < 5 := fun h => hn ((side p.2).mpr h)
+        omega
+    · simpa using hp'.2.2
+  · intro p hp q hq heq
+    have h1 := congrArg Prod.fst heq
+    have h2 := congrArg Prod.snd heq
+    exact Prod.ext (e.injective h1) (e.injective h2)
+  · intro q hq
+    have hq' := Finset.mem_filter.mp hq
+    have hqside := Finset.mem_product.mp hq'.1
+    have hl : q.1.val < 5 := by simpa [left] using hqside.1
+    have hr : 5 ≤ q.2.val := by simpa [right] using hqside.2
+    refine ⟨(e.symm q.1, e.symm q.2), ?_, by simp⟩
+    apply Finset.mem_filter.mpr
+    constructor
+    · exact Finset.mem_product.mpr ⟨Finset.mem_univ _, Finset.mem_univ _⟩
+    · refine ⟨(side _).mpr (by simpa using hl), ?_, hq'.2⟩
+      have hn : ¬ f (e.symm q.2) = false := by
+        intro hf
+        have hh := (side (e.symm q.2)).mp hf
+        simp only [Equiv.apply_symm_apply] at hh
+        omega
+      cases hval : f (e.symm q.2) <;> simp_all
+
+end Erdos23RectangleCount
+
+
+namespace Erdos23Balanced21Final
+open Finset SimpleGraph
+open scoped Classical BigOperators
+open Erdos23RectangleTypes
+
+theorem cut (G : SimpleGraph (Fin 22)) [DecidableRel G.Adj]
+    (maximal : Maximal (fun K : SimpleGraph (Fin 22) => K.CliqueFree 3) G)
+    (v : Fin 22) (deg : G.degree v = 11)
+    (f : ↥(↑((insert v (G.neighborFinset v))ᶜ : Finset (Fin 22)) : Set (Fin 22)) → Bool)
+    (proper : ∀ i j, (G.induce (↑((insert v (G.neighborFinset v))ᶜ :
+      Finset (Fin 22)) : Set (Fin 22))).Adj i j → f i ≠ f j)
+    (balanced : (univ.filter (fun i => f i = false)).card = 5)
+    (dense : ((univ.product univ).filter (fun p => f p.1 = false ∧ f p.2 = true ∧
+      G.Adj p.1.val p.2.val)).card = 21) :
+    ∃ c : Fin 22 → Bool, (∑ i, ∑ j, if G.Adj i j ∧ c i = c j then (1 : ℕ) else 0) ≤ 32 := by
+  classical
+  by_contra obstruction
+  obtain ⟨a,a',b,b',ha,ha',hb,hb',haa,hbb,m1,m2,m3,m4⟩ :=
+    Erdos23BalancedRectangle.missing_rectangle_of_no_cut G maximal.1 v deg f proper obstruction
+  let U := ↥(↑((insert v (G.neighborFinset v))ᶜ : Finset (Fin 22)) : Set (Fin 22))
+  have hv : v ∉ G.neighborFinset v := G.notMem_neighborFinset_self v
+  have hn : (insert v (G.neighborFinset v)).card = 12 := by
+    rw [card_insert_of_notMem hv, card_neighborFinset_eq_degree, deg]
+  have hu : Fintype.card U = 10 := by
+    have heq : (univ.filter (fun x : Fin 22 => ¬ x = v ∧ ¬ G.Adj v x)) =
+        (insert v (G.neighborFinset v))ᶜ := by
+      ext x
+      simp [G.mem_neighborFinset]
+    have hW : (univ.filter (fun x : Fin 22 => ¬ x = v ∧ ¬ G.Adj v x)).card = 10 := by
+      rw [heq, card_compl, Fintype.card_fin, hn]
+    simpa [U, Fintype.card_subtype] using hW
+  have hF : Fintype.card {x : U // f x = false} = 5 := by
+    rw [Fintype.card_subtype]
+    exact balanced
+  obtain ⟨e, side, ea, ea', eb, eb'⟩ := exists_equiv hu f hF a a' b b' ha ha' hb hb' haa hbb
+  let H : SimpleGraph (Fin 10) := G.comap (fun i => (e.symm i).val)
+  have hproper : ∀ i j, H.Adj i j → (i.val < 5 ∧ 5 ≤ j.val) ∨ (j.val < 5 ∧ 5 ≤ i.val) := by
+    intro i j hij
+    have hne := proper (e.symm i) (e.symm j) hij
+    have si := side (e.symm i)
+    have sj := side (e.symm j)
+    simp only [Equiv.apply_symm_apply] at si sj
+    cases fi : f (e.symm i) <;> cases fj : f (e.symm j) <;> simp_all <;> omega
+  have hdense : ((left.product right).filter (fun p => H.Adj p.1 p.2)).card = 21 := by
+    exact Erdos23RectangleCount.transport f e side (fun x y => G.Adj x.val y.val) dense
+  have hmissing : ∀ i j : Fin 10, i.val < 2 → 5 ≤ j.val → j.val < 7 → ¬ H.Adj i j := by
+    intro i j hi hj hj'
+    have hsa : e.symm 0 = a := e.symm_apply_eq.mpr ea.symm
+    have hsa' : e.symm 1 = a' := e.symm_apply_eq.mpr ea'.symm
+    have hsb : e.symm 5 = b := e.symm_apply_eq.mpr eb.symm
+    have hsb' : e.symm 6 = b' := e.symm_apply_eq.mpr eb'.symm
+    have hA : e.symm i = a ∨ e.symm i = a' := by
+      rcases (by omega : i.val = 0 ∨ i.val = 1) with h | h
+      · left; rw [show i = 0 from Fin.ext h]; exact hsa
+      · right; rw [show i = 1 from Fin.ext h]; exact hsa'
+    have hB : e.symm j = b ∨ e.symm j = b' := by
+      rcases (by omega : j.val = 5 ∨ j.val = 6) with h | h
+      · left; rw [show j = 5 from Fin.ext h]; exact hsb
+      · right; rw [show j = 6 from Fin.ext h]; exact hsb'
+    show ¬ G.Adj (e.symm i).val (e.symm j).val
+    rcases hA with h | h <;> rcases hB with k | k <;> rw [h, k] <;> assumption
+
+  have iso' := Erdos23RectangleCharacterization.edge_iff H hproper hdense hmissing
+  have iso : ∀ x y, G.Adj x.val y.val ↔ edge (e x) (e y) := by
+    intro x y
+    simpa [H] using iso' (e x) (e y)
+  obtain ⟨c,hc⟩ := Erdos23RectangleGraphCut.cut_of_labeled_rectangle G maximal v deg e iso
+  exact obstruction ⟨c, by omega⟩
+end Erdos23Balanced21Final
+
+namespace Erdos23TwoResiduals
+open Erdos23OriginalReduction
+open Finset SimpleGraph
+open scoped Classical BigOperators
+
+theorem balanced_H3 : ParentH3 := by
+  classical
+  intro G maximal loss best extremal classes minimum sparse dense maximum eleven h
+  obtain ⟨v, deg, f, proper, balanced, edges⟩ := h
+  obtain ⟨c, hc⟩ := Erdos23Balanced21Final.cut G maximal v deg f proper balanced edges
+  exact ⟨c, by omega⟩
+
+theorem result : ParentH1 → ParentH2 → OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R3_H1_R2.H2 :=
+  fun h1 h2 => main h1 h2 balanced_H3
+end Erdos23TwoResiduals
+
 namespace OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R3_H1_R2_H2_R3
 open Finset SimpleGraph
 open scoped Classical BigOperators
@@ -1838,27 +2765,8 @@ def H2 : Prop := ∀ G : SimpleGraph (Fin 22),
         G.Adj p.1.val p.2.val)).card ≤ 20) →
   ∃ c : Fin 22 → Bool, (∑ i, ∑ j, if G.Adj i j ∧ c i = c j then (1 : ℕ) else 0) ≤ 34
 
-def H3 : Prop := ∀ G : SimpleGraph (Fin 22),
-  Maximal (fun K : SimpleGraph (Fin 22) => K.CliqueFree 3) G →
-  let loss (K : SimpleGraph (Fin 22)) (c : Fin 22 → Bool) :=
-    ∑ i, ∑ j, if K.Adj i j ∧ c i = c j then (1 : ℕ) else 0
-  let best (K : SimpleGraph (Fin 22)) := (univ.image (loss K)).min' (univ_nonempty.image _)
-  (∀ K : SimpleGraph (Fin 22), K.CliqueFree 3 → best K ≤ best G) →
-  11 ≤ (univ.image (fun i => G.neighborFinset i)).card →
-  (∀ v, 3 ≤ ((G.neighborFinset v).image fun i => G.neighborFinset i).card) →
-  43 ≤ G.edgeFinset.card → G.edgeFinset.card ≤ 99 →
-  (∀ v, G.degree v ≤ 11) → (∃ v, G.degree v = 11) →
-  (∃ (v : Fin 22), G.degree v = 11 ∧
-    ∃ (f : ↥(↑((insert v (G.neighborFinset v))ᶜ : Finset (Fin 22)) : Set (Fin 22)) → Bool),
-      (∀ i j, (G.induce (↑((insert v (G.neighborFinset v))ᶜ :
-        Finset (Fin 22)) : Set (Fin 22))).Adj i j → f i ≠ f j) ∧
-      (univ.filter (fun i => f i = false)).card = 5 ∧
-      ((univ.product univ).filter (fun p => f p.1 = false ∧ f p.2 = true ∧
-        G.Adj p.1.val p.2.val)).card = 21) →
-  ∃ c : Fin 22 → Bool, (∑ i, ∑ j, if G.Adj i j ∧ c i = c j then (1 : ℕ) else 0) ≤ 34
 
-theorem main : H1 → H2 → H3 → OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R3_H1_R2.H2 := by
-  intro h1 h2 h3
-  exact Erdos23CombinedParent.parent h1 (Erdos23CombinedChild.child h2 h3)
-
+theorem main : H1 → H2 → OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R3_H1_R2.H2 := by
+  intro h1 h2
+  exact Erdos23OriginalReduction.main h1 h2 Erdos23TwoResiduals.balanced_H3
 end OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R3_H1_R2_H2_R3
