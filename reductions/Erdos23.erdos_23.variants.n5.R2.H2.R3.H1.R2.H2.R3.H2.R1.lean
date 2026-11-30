@@ -70,9 +70,14 @@ def H1 : Prop := ∀ G : SimpleGraph (Fin 22),
         Finset (Fin 22)) : Set (Fin 22))).Adj i j → f i ≠ f j) →
       ((univ.product univ).filter (fun p => f p.1 = false ∧ f p.2 = true ∧
         G.Adj p.1.val p.2.val)).card ≤ 20) →
-  (∃ w : Fin 22,
-    (∑ i, ∑ j, if i ∈ (insert w (G.neighborFinset w))ᶜ ∧
-      j ∈ (insert w (G.neighborFinset w))ᶜ ∧ G.Adj i j then (1 : ℕ) else 0) ≤ 34) →
+  (∀ w : Fin 22,
+    34 < ∑ i, ∑ j, if i ∈ (insert w (G.neighborFinset w))ᶜ ∧
+      j ∈ (insert w (G.neighborFinset w))ᶜ ∧ G.Adj i j then (1 : ℕ) else 0) →
+  (∃ (v : Fin 22) (f : ↥(↑((insert v (G.neighborFinset v))ᶜ :
+      Finset (Fin 22)) : Set (Fin 22)) → Bool),
+    G.degree v = 11 ∧
+    (∀ i j, (G.induce (↑((insert v (G.neighborFinset v))ᶜ :
+      Finset (Fin 22)) : Set (Fin 22))).Adj i j → f i ≠ f j)) →
   ∃ c : Fin 22 → Bool, (∑ i,∑ j,if G.Adj i j ∧ c i=c j then (1:ℕ) else 0) ≤ 34
 
 def H2 : Prop := ∀ G : SimpleGraph (Fin 22),
@@ -94,17 +99,29 @@ def H2 : Prop := ∀ G : SimpleGraph (Fin 22),
   (∀ w : Fin 22,
     34 < ∑ i, ∑ j, if i ∈ (insert w (G.neighborFinset w))ᶜ ∧
       j ∈ (insert w (G.neighborFinset w))ᶜ ∧ G.Adj i j then (1 : ℕ) else 0) →
+  (¬ ∃ (v : Fin 22) (f : ↥(↑((insert v (G.neighborFinset v))ᶜ :
+      Finset (Fin 22)) : Set (Fin 22)) → Bool),
+    G.degree v = 11 ∧
+    (∀ i j, (G.induce (↑((insert v (G.neighborFinset v))ᶜ :
+      Finset (Fin 22)) : Set (Fin 22))).Adj i j → f i ≠ f j)) →
   ∃ c : Fin 22 → Bool, (∑ i,∑ j,if G.Adj i j ∧ c i=c j then (1:ℕ) else 0) ≤ 34
 
 theorem main : H1 → H2 →
     OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R3_H1_R2_H2_R3.H2 := by
-  intro sparseResidual denseResidual G maximal loss best extremal classes minimum sparse dense maximum eleven low
+  intro bipartiteResidual nonbipartiteResidual G maximal loss best extremal classes minimum sparse dense maximum eleven low
   by_cases allDense : ∀ w : Fin 22,
       34 < ∑ i, ∑ j, if i ∈ (insert w (G.neighborFinset w))ᶜ ∧
         j ∈ (insert w (G.neighborFinset w))ᶜ ∧ G.Adj i j then (1 : ℕ) else 0
-  · exact denseResidual G maximal extremal classes minimum sparse dense maximum eleven low allDense
+  · by_cases bipartite : ∃ (v : Fin 22) (f : ↥(↑((insert v (G.neighborFinset v))ᶜ :
+        Finset (Fin 22)) : Set (Fin 22)) → Bool),
+      G.degree v = 11 ∧
+      (∀ i j, (G.induce (↑((insert v (G.neighborFinset v))ᶜ :
+        Finset (Fin 22)) : Set (Fin 22))).Adj i j → f i ≠ f j)
+    · exact bipartiteResidual G maximal extremal classes minimum sparse dense maximum eleven low allDense bipartite
+    · exact nonbipartiteResidual G maximal extremal classes minimum sparse dense maximum eleven low allDense bipartite
   · push Not at allDense
     obtain ⟨w, hw⟩ := allDense
-    exact sparseResidual G maximal extremal classes minimum sparse dense maximum eleven low ⟨w, hw⟩
+    refine ⟨fun x => decide (G.Adj w x), ?_⟩
+    exact (Erdos23RemainderColoring.mono_neighbor_le_remainder G maximal.1 w).trans (by omega)
 
 end OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R3_H1_R2_H2_R3_H2_R1
