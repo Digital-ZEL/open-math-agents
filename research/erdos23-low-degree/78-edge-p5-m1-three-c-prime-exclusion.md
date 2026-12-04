@@ -5,9 +5,11 @@ Paper research note, 2026-12-04 UTC. This continues the
 [`|C′|=2` exclusion](78-edge-p5-m1-two-c-prime.md), and the
 [`|C′|=3` preliminary count](78-edge-p5-m1-three-c-prime-partial.md).
 The argument below excludes **only** `|C′|=3` under their stated graph
-hypotheses. It is a checked paper argument, not a Lean theorem or a
-hosted checker verdict. The `|C′|≥4` branch and the full Erdős 23
-problem remain open.
+hypotheses. An exact Opus 5.5 skeptical review found the local steps
+sound relative to the inherited premises and identified one missing
+justification, supplied below. This remains a paper argument, not a
+Lean theorem or a hosted checker verdict. The `|C′|≥4` branch and the
+full Erdős 23 problem remain open.
 
 Assume a triangle-free graph on 22 vertices with 78 edges, maximum
 degree 10, and at least 18 monochromatic edges in every two-coloring.
@@ -45,9 +47,11 @@ every other `Y` vertex has `a=2,δ=3`. Write `y=|Y|`. Then
 
 The exact edge identity from the preceding note is
 `Σ_Yδ=19-e_D(H,L₀)-e_D(L₀)`. Here `L₀={x}`, so
-`e_D(H,L₀)≤δ(x)=3` and `Σ_Yδ≥16`. The cut separating `Y` from
-`D∖Y`, with one `a=1` vertex and the others `a=2`, gives
-`Σ_Yδ≤10+Σ_Y(a-1)=9+y`. Hence `3y≥16` forces `y≥6`, while
+`e_D(H,L₀)≤δ(x)=3` and `Σ_Yδ≥16`. Color `Y∪T` against
+`(D∖Y)∪{m}`. Its monochromatic-edge count is
+`Σ_Y a+(19-Σ_Yδ)+(9-y)`. Requiring at least 18 gives the cut
+`Σ_Yδ≤10+Σ_Y(a-1)`. With one `a=1` vertex and the others `a=2`,
+this is at most `9+y`. Hence `3y≥16` forces `y≥6`, while
 `3y≤9+y` forces `y≤4`, a contradiction.
 
 Thus every vertex of `L` has `a=2`. Any vertex with `a≥4` is
@@ -91,7 +95,8 @@ From `l≥7` and (1), `w+2f≥6`. Since `w≤3`, this forces `f≥2`.
 If `f≥3`, the left side of (2) is at least `36-8=28`, impossible.
 Thus `f=2` and `w≥2`. If `q=1`, the left side is at least
 `8+24-4=28`, impossible. Thus `q=2`, and (2) gives
-`4w+v≤10`, so `w=2` and `v∈{0,1}`. Equation (1) now fixes
+`4w+v≤10`, so `w=2`. Since `u+v+w=3`, this also gives
+`v∈{0,1}`. Equation (1) now fixes
 
 `l=7`, `y=5`, `r=4`, and `r_μ=2-v`. (3)
 
