@@ -4,7 +4,7 @@ Paper research note, 2026-12-04 UTC. This continues the
 [`|C′|=4` exclusion](78-edge-p5-m1-four-c-prime-exclusion.md) but
 uses only the general cut and potential premises from the
 [`p=5, |M|=1` reduction](78-edge-p5-m1-partial.md).
-It excludes one low-side vertex type when **`|C′|=5`**. It does not
+It excludes one low-side vertex type and bounds another when **`|C′|=5`**. It does not
 exclude all five-compensator graphs and has no Lean or hosted checker
 verdict.
 
@@ -92,7 +92,49 @@ there is no `a=0` vertex. Their total `D` degree is therefore
 at most 16, a contradiction.
 
 Thus **every `L₀` vertex has `a=2`** when `|C′|=5`.
-The possible `Y` vertices with `a=1`, other low-side patterns,
+
+## At most one `Y` vertex has `a=1`
+
+Let `y₁,y₂` count the vertices of `Y` with `a=1,2`, respectively;
+`a=0` was excluded above. Write `q=|L₀|`, let `s₁,s₂` be the
+corresponding `Y` degree sums, and put `σ=Σ_{L₀}δ`.
+Let `t₁,t₀` count tight vertices in `Y:a=1` and `L₀`.
+Since `Y` is independent, `b+t₁≤1`; the total tight-vertex rule
+also gives `b+t₁+t₀≤2`. Degree caps imply
+
+`s₁≤2y₁+t₁`, `σ≤2q+t₀`, and `t₀≤q`. (1)
+
+The three low-side positive potential masses are
+
+`M₁=8y₁-2s₁`, `M₂=3y₂-s₂+b`, `M₀=4q-σ`.
+
+The `+b` removes the single negative unit of a tight `Y:a=2`
+vertex. All three masses are nonnegative and their sum is at most
+`P_+≤7+b`. The split cut gives `s₁+s₂≤10+y₂`.
+The exact edge identity and `σ≥e_D(H,L₀)+e_D(L₀)` give
+`y₂≥9-σ`. Combining these inequalities yields
+
+`8y₁-s₁+2y₂+4q-σ≤17`, hence
+`8y₁-s₁+1≤3σ-4q≤2q+3t₀`. (2)
+
+Using only `M₁+M₀≤7+b` gives
+`2q≤7+b+t₀+2s₁-8y₁`. (3)
+
+Equations (1)–(3) imply
+
+`10y₁≤6+b+3t₁+4t₀`. (4)
+
+Indeed, substitute (3) into (2) and then use
+`s₁≤2y₁+t₁`. Under `b+t₁≤1` and `b+t₁+t₀≤2`, the right
+side of (4) is at most 14: its maximum occurs at
+`(b,t₁,t₀)=(0,0,2)`. Therefore `y₁≤1`. If `y₁=1`,
+equation (4) forces `t₀≥1`, because with `t₀=0` its right
+side is at most nine.
+
+Thus **at most one `Y` vertex has `a=1`, and its presence
+requires a tight `L₀` vertex**. This is another paper necessary
+condition, independently checked algebraically but not refereed by
+Opus 5.5. The possible single `Y:a=1` vertex, other low-side patterns,
 and the full five-compensator graph case remain open. This note
 does not change the status of other 78-edge degree patterns or
 the full Erdős 23 problem.
