@@ -37,4 +37,5 @@ subcase with six degree-10 vertices by forcing a rigid degree pattern and a
 The [78-edge `p=5, |M|=1` partial note](78-edge-p5-m1-partial.md) proves a
 necessary low-degree vertex class and excludes the subcase where it has
 exactly one vertex. Configurations with at least two such vertices remain
-open.
+open in that note. A [follow-up paper argument](78-edge-p5-m1-two-c-prime.md)
+also excludes exactly two; configurations with at least three remain open.

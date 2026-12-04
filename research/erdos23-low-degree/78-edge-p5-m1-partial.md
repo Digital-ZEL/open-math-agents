@@ -127,3 +127,6 @@ alone do not prove the full case; inequality (1) detects it.
 
 The remaining `|C′|≥2` branch needs a cut or a sharper structural
 classification. Neither Opus call supplied a complete exclusion.
+
+A [later paper cut](78-edge-p5-m1-two-c-prime.md) excludes `|C′|=2`;
+the current residual has `|C′|≥3`.
