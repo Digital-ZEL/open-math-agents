@@ -41,4 +41,7 @@ open in that note. A [follow-up paper argument](78-edge-p5-m1-two-c-prime.md)
 also excludes exactly two; configurations with at least three remain open.
 For exactly three, a [further paper reduction](78-edge-p5-m1-three-c-prime-partial.md)
 forces one or two low-side vertices and a short necessary degree list;
-the graph case remains open.
+the [follow-up paper argument](78-edge-p5-m1-three-c-prime-exclusion.md)
+excludes that three-vertex case. The residual for this degree pattern
+now requires at least four compensating vertices. No Lean or hosted
+checker verdict is claimed for these notes.

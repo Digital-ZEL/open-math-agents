@@ -80,3 +80,7 @@ satisfy
 The one- or two-vertex `L₀` cases and this cut still need a graph-level
 exclusion or a coloring with at most 17 monochromatic edges. No full
 78-edge or Erdős 23 theorem follows from this note.
+
+A [later paper argument](78-edge-p5-m1-three-c-prime-exclusion.md)
+uses these restrictions to exclude `|C′|=3`; that later result is
+still not a Lean or hosted checker verdict.
