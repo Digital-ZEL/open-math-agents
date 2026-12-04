@@ -24,3 +24,8 @@ The linked note restricts its M-neighborhood sizes but leaves graph cases
 open. The complete 91-edge exclusion is **not** claimed. More broadly, these
 notes do not close all lower-edge cases or the high-degree residuals of the
 original conjecture.
+
+The [84-edge integer audit](84-edge-integer-audit.md) corrects an Opus case
+count: 26 necessary integer rows remain when the degree-9 set is independent.
+That independence is unproved for `2≤p≤4`, so the 84-edge graph case remains
+open.
