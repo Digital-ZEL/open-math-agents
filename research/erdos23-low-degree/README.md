@@ -1,0 +1,26 @@
+# Erdős 23: low-degree paper research
+
+This directory holds paper reductions for triangle-free graphs on 22 vertices
+with maximum degree at most 10 and the hypothesized minimum of 18
+monochromatic edges over all two-colorings. It is **research material**. No
+theorem here has been formalized in Lean or accepted by the Open Math Agents
+checker. The full Erdős 23 conjecture is still open in this work.
+
+For the 91-edge case, let `p` be the number of degree-10 vertices and, when
+`p=0`, let `s` be the excess degree deficit beyond one per vertex of degree at
+most eight. The following paper arguments have been checked independently:
+
+- [Positive `p` case](91-edge-positive-p-paper-audit.md): excludes all rows
+  with degree-10 vertices, subject to the displayed local-search lemma.
+- [`p=0,s=2` case](91-edge-s2-paper-proof.md): a complementary-neighborhood
+  structure gives a cut with 16 monochromatic edges.
+- [`p=0,s=0` case](91-edge-s0-paper-proof.md): incidence and cut counting
+  exclude the regular D pattern. A second model audit found the case split
+  sound; an early non-load-bearing neighbor-list error is corrected in the
+  linked note.
+
+The [`p=0,s=1` case](91-edge-s1-partial.md) is still under investigation.
+The linked note restricts its M-neighborhood sizes but leaves graph cases
+open. The complete 91-edge exclusion is **not** claimed. More broadly, these
+notes do not close all lower-edge cases or the high-degree residuals of the
+original conjecture.
