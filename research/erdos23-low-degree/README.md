@@ -62,4 +62,5 @@ pattern is `|C′|≥6`. Neither note has a Lean or hosted checker verdict.
 For exactly six compensators, a [partial low-side paper and finite-count
 restriction](78-edge-p5-m1-six-c-prime-low-side.md) excludes vertices
 with zero degree-10 neighbors and allows at most one vertex with
-exactly one. The six-compensator graph case remains open.
+exactly one; it also excludes the `(1,0,1)` low-side type.
+The six-compensator graph case remains open.

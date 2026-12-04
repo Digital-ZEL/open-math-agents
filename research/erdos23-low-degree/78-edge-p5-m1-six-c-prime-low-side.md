@@ -3,8 +3,9 @@
 Paper and finite-count research note, 2026-12-04 UTC. This continues the
 [`p=5, |M|=1` reduction](78-edge-p5-m1-partial.md) after the
 [`|C′|=5` paper exclusion](78-edge-p5-m1-five-c-prime-exclusion.md).
-It concerns **exactly `|C′|=6`** and proves only that no vertex
-has zero degree-10 neighbors and at most one vertex has exactly one.
+It concerns **exactly `|C′|=6`** and proves that no vertex
+has zero degree-10 neighbors, at most one vertex has exactly one,
+and that vertex cannot have type `(1,0,1)`.
 The six-compensator graph case remains open. Exact Claude Opus 5.5
 reviewed the zero-neighbor proof and proposed the necessary inequality
 below; Codex checked its algebra and enumerated its low-side integer
@@ -81,6 +82,50 @@ number of `a=1` vertices is one. The script does not impose
 all incidence counts or construct graphs, so these are only
 necessary rows. Consequently **at most one `D` vertex has `a=1`**
 when `|C′|=6`.
+
+## Excluding `(a,μ,δ)=(1,0,1)`
+
+Suppose the one possible `a=1` vertex `v` has type
+`(1,0,1)`. Its positive mass is eight and its summand
+on the right of (4) is `2δ−m=−6`. There is no `Y₁`
+vertex. Equation (4) requires the other `L₀` vertices
+to contribute at least five. Only `w=(2,0,3)` can supply
+five within the remaining positive-mass allowance `1+b`.
+Two such vertices would be tight alongside the `b` vertex
+when `b=1`, violating the two-tight-vertex bound; when
+`b=0`, the mass allowance permits only one. No further
+`L₀` vertex fits. Thus `L₀={v,w}`, `σ=1+3=4`, and
+`M₀=8+1=9`.
+
+The inequalities used to derive (4) now read
+
+`8+b≤2E₀+M₂≤2σ+M₂≤2σ+9+b−M₀=8+b`.
+
+Every inequality is equality. In particular `E₀=σ`.
+Writing `A=e_D(H,L₀)`, `B=e_D(L₀)` and
+`E=e_D(L₀,Y)`, we have `E₀=A+B` and
+`σ=A+2B+E`, so `B=E=0`.
+
+If `b=1`, then `w` and the tight `Y` vertex are the
+two tight vertices and must be adjacent. That would give
+`E≥1`, a contradiction.
+
+If `b=0`, the nine units of `M₀` exhaust the positive
+allowance, so `M₂=0` and every `Y` vertex has type
+`(2,1,3)`. The edge identity gives
+`3y=Σ_Yδ=19−E₀=15`, hence `y=5`.
+There are seven low vertices and nine high vertices.
+Since `P_+=9`, the potential bound gives `W_C≥12`;
+all six `C′` vertices have weight two. Their only
+possible types are `(4,0,0)` and `(5,0,0)`, so none
+meets `m`. But `m` has five neighbors in `Y`, none
+in `L₀`, and needs four in `H`; only three vertices
+of `H` lie outside `C′`. This is impossible.
+
+Thus **the single `a=1` vertex cannot have type
+`(1,0,1)`**. This equality-chain proof corrects an
+incomplete degree-sum argument in an Opus response;
+it is checked on paper but has no Lean or hosted checker verdict.
 
 The remaining `a=1` types, the `a≥2` branch, larger values of
 `|C′|`, other degree patterns, and the full theorem remain open.
