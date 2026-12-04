@@ -63,4 +63,8 @@ For exactly six compensators, a [partial low-side paper and finite-count
 restriction](78-edge-p5-m1-six-c-prime-low-side.md) excludes vertices
 with zero degree-10 neighbors and allows at most one vertex with
 exactly one; it also excludes the `(1,0,1)` low-side type.
+A [follow-up paper exclusion](78-edge-p5-m1-six-c-prime-all-a2-exclusion.md)
+rules out the branch where every low vertex meets exactly two
+degree-10 vertices. Any surviving six-compensator graph therefore
+has exactly one low vertex with one degree-10 neighbor.
 The six-compensator graph case remains open.

@@ -129,3 +129,8 @@ it is checked on paper but has no Lean or hosted checker verdict.
 
 The remaining `a=1` types, the `a≥2` branch, larger values of
 `|C′|`, other degree patterns, and the full theorem remain open.
+
+A [subsequent paper proof](78-edge-p5-m1-six-c-prime-all-a2-exclusion.md)
+excludes the `a≥2` branch when `|C′|=6`. Thus any surviving
+six-compensator graph in this degree pattern has exactly one
+`a=1` vertex. It has no Lean or hosted checker verdict.
