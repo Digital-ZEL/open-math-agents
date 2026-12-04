@@ -83,3 +83,10 @@ zero- through six-compensator paper exclusions, this closes the
 78-edge pattern with five degree-10 vertices and one degree-9
 vertex **on paper**. Other degree patterns and the full Erdős 23
 conjecture remain open. No Lean or hosted checker verdict is claimed.
+
+For the separate 78-edge pattern with five degree-10 vertices and
+**no degree-9 vertex**, a [partial paper
+reduction](78-edge-p5-m0-partial.md) derives local overlap and degree
+bounds from explicit two-colorings. It forces at least six vertices
+with at most two degree-10 neighbors. This pattern remains open;
+the note has no Lean or hosted checker verdict.
