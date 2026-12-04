@@ -58,3 +58,8 @@ forces every low vertex to meet exactly two degree-10 vertices.
 A [follow-up paper proof](78-edge-p5-m1-five-c-prime-exclusion.md)
 excludes the five-compensator case. The residual for this degree
 pattern is `|C′|≥6`. Neither note has a Lean or hosted checker verdict.
+
+For exactly six compensators, a [partial low-side paper and finite-count
+restriction](78-edge-p5-m1-six-c-prime-low-side.md) excludes vertices
+with zero degree-10 neighbors and allows at most one vertex with
+exactly one. The six-compensator graph case remains open.
