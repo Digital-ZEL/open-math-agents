@@ -131,8 +131,38 @@ side of (4) is at most 14: its maximum occurs at
 equation (4) forces `t₀≥1`, because with `t₀=0` its right
 side is at most nine.
 
-Thus **at most one `Y` vertex has `a=1`, and its presence
-requires a tight `L₀` vertex**. This is another paper necessary
+## The single `Y:a=1` vertex requires two tight vertices
+
+Suppose `y₁=1` but exactly one vertex is tight. The preceding result
+gives `t₀=1` and `b=t₁=0`. Then (1) gives `s₁≤2`, while (2)
+and (3) reduce to
+
+`9-s₁≤2q+3`, `2q≤2s₁`.
+
+These force `s₁=2` and `q=2`: otherwise `q≤s₁≤2` and
+`2q≥6-s₁` cannot both hold. Equality throughout gives
+`σ=2q+t₀=5` and `y₂=9-σ=4`.
+Now `M₁=4` and `M₀=3` exhaust `P_+≤7`, so `M₂=0` and
+`s₂=3y₂=12`. The `Y` degree sum is therefore 14. The edge
+identity gives `A+B=19-14=5`, where
+`A=e_D(H,L₀)` and `B=e_D(L₀)`. But
+`σ=A+2B+e_D(L₀,Y)=5`; hence `B=e_D(L₀,Y)=0`.
+
+There are `q+y₁+y₂=7` low vertices and nine high vertices.
+The five `C′` vertices each have weight two, since
+`W_C≥3+P_+-b=10` and `W_C≤10`. Their only possible types
+are `(a,μ,δ)=(4,0,0)` and `(5,0,0)`, so they are isolated
+in `D`. Exactly five low vertices meet `m`; its other four
+neighbors lie in `H`. Thus the four high vertices outside `C′`
+all meet `m`. They cannot have a `D` edge to any `Y` vertex,
+which also meets `m`, by triangle-freeness. No `C′` vertex
+has a `D` edge, no `L₀`–`Y` edge exists, and `Y` is independent.
+Every `Y` vertex would have `δ=0`, contradicting its degree
+sum 14.
+
+Thus **at most one `Y` vertex has `a=1`; if it exists, exactly
+two vertices are tight, including at least one `L₀` vertex**.
+This is another paper necessary
 condition, independently checked algebraically but not refereed by
 Opus 5.5. The possible single `Y:a=1` vertex, other low-side patterns,
 and the full five-compensator graph case remain open. This note

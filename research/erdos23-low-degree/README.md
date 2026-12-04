@@ -56,5 +56,6 @@ hosted checker verdict.
 For exactly five compensators, a [further low-side paper restriction](78-edge-p5-m1-five-c-prime-low-side.md)
 excludes `L₀` vertices meeting only one degree-10 vertex. It also
 allows at most one `Y` vertex meeting only one degree-10 vertex;
-that possibility requires a tight `L₀` vertex. The five-compensator
+that possibility requires exactly two tight vertices, including one
+in `L₀`. The five-compensator
 graph case remains open.
