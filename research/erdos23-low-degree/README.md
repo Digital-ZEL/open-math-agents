@@ -54,8 +54,7 @@ at least five compensating vertices. Neither note has a Lean or
 hosted checker verdict.
 
 For exactly five compensators, a [further low-side paper restriction](78-edge-p5-m1-five-c-prime-low-side.md)
-excludes `L₀` vertices meeting only one degree-10 vertex. It also
-allows at most one `Y` vertex meeting only one degree-10 vertex;
-that possibility requires exactly two tight vertices, including one
-in `L₀`. The five-compensator
-graph case remains open.
+forces every low vertex to meet exactly two degree-10 vertices.
+A [follow-up paper proof](78-edge-p5-m1-five-c-prime-exclusion.md)
+excludes the five-compensator case. The residual for this degree
+pattern is `|C′|≥6`. Neither note has a Lean or hosted checker verdict.

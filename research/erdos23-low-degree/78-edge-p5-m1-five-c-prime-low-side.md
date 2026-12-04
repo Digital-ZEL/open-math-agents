@@ -52,12 +52,19 @@ If `b=1`, the only possible additional `L₀` vertex is a
 nontight `(a,μ,δ)=(2,0,2)` vertex of positive mass two.
 Indeed, a mass-one vertex would be a third tight vertex, and all
 other types exceed the two remaining positive units.
-Therefore the total `L₀` degree sum is at most four. The tight
-`Y` vertex has `δ=4`, and all other `Y` vertices have `δ=3`,
-so `Σ_Yδ=3y+1`. The split cut gives `y≤4` and
-`Σ_Yδ≤13`. The edge identity gives
-`Σ_Yδ≥19-Σ_{L₀}δ≥15`, since every `L₀`-internal edge is
-counted at least once in `Σ_{L₀}δ`. This is impossible.
+If `L₀={u}`, the two unused positive units can lower the
+degree sum of the nontight `Y` vertices by at most two. Hence
+`Σ_Yδ≥3y−1`. The split cut gives `y≤5` and then
+`Σ_Yδ≤10+y≤15`, whereas the edge identity gives
+`Σ_Yδ≥19−δ(u)=17`, a contradiction.
+
+If `L₀={u,x}`, the positive-mass allowance is exhausted.
+The tight `Y` vertex has `δ=4`, and every other `Y` vertex
+has `δ=3`, so `Σ_Yδ=3y+1`. The split cut gives `y≤4`
+and `Σ_Yδ≤13`. The total `L₀` degree sum is four, and
+the edge identity gives `Σ_Yδ≥19−Σ_{L₀}δ≥15`, since
+every `L₀`-internal edge is counted at least once in
+`Σ_{L₀}δ`. This is impossible.
 
 Finally let `b=0`. If `L₀={u}`, the remaining positive-mass
 allowance is at most one. Thus all `Y` vertices have `a=2`,
@@ -131,10 +138,10 @@ side of (4) is at most 14: its maximum occurs at
 equation (4) forces `t₀≥1`, because with `t₀=0` its right
 side is at most nine.
 
-## The single `Y:a=1` vertex requires two tight vertices
+## The single `Y:a=1` vertex forces a second low-side tight vertex
 
-Suppose `y₁=1` but exactly one vertex is tight. The preceding result
-gives `t₀=1` and `b=t₁=0`. Then (1) gives `s₁≤2`, while (2)
+Suppose `y₁=1` and `(b,t₁,t₀)=(0,0,1)`, allowing a tight
+vertex in `H` as well. Then (1) gives `s₁≤2`, while (2)
 and (3) reduce to
 
 `9-s₁≤2q+3`, `2q≤2s₁`.
@@ -162,9 +169,77 @@ sum 14.
 
 Thus **at most one `Y` vertex has `a=1`; if it exists, exactly
 two vertices are tight, including at least one `L₀` vertex**.
-This is another paper necessary
-condition, independently checked algebraically but not refereed by
-Opus 5.5. The possible single `Y:a=1` vertex, other low-side patterns,
+An exact Opus 5.5 referee identified the degree-sum gap repaired above
+and proposed the following further exclusion. Codex checked its
+inequalities and case split independently.
+
+## Excluding the single `Y:a=1` vertex
+
+Suppose `y₁=1`. The preceding sections leave exactly three tightness
+triples `(b,t₁,t₀)`: `(1,0,1)`, `(0,1,1)`, and `(0,0,2)`.
+Write `A=e_D(H,L₀)`, `B=e_D(L₀)`, and `E=e_D(L₀,Y)`.
+Then `σ=A+2B+E` and `s₁+s₂=19−A−B`.
+
+In the first two triples, the tight pair straddles `Y` and `L₀`.
+The pair must be adjacent, so `E≥1`. Consequently
+`s₁+s₂≥20−σ`, and the split cut implies `y₂≥10−σ`.
+Using this in the earlier inequality
+`8y₁−s₁+2y₂+4q−σ≤17`, with `y₁=1`, yields
+
+`11−s₁≤3σ−4q≤2q+3`. (5)
+
+If `(b,t₁,t₀)=(1,0,1)`, then `s₁≤2` and (3) gives
+`2q≤1+2s₁`, so `q≤s₁`. Equation (5) now requires
+`11−s₁≤2s₁+3`, or `s₁≥3`, impossible.
+
+If `(b,t₁,t₀)=(0,1,1)`, then `s₁=3`. Equation (3)
+gives `q≤3`, while (5) forces `q=3` and `σ≥7`.
+The degree cap gives `σ≤2q+1=7`, hence `σ=7`.
+The potential/cut inequality gives `10+2y₂≤17`, so
+`y₂≤3`; the strengthened split cut gives `y₂≥10−σ=3`.
+Thus `y₂=3`. But `s₁+s₂≥20−σ=13` requires
+`s₂≥10`, whereas `b=0` gives `s₂≤3y₂=9`.
+
+Finally suppose `(b,t₁,t₀)=(0,0,2)`. Equation (3),
+`s₁≤2`, and `t₀≤q` force `q=2`, `s₁=2`.
+Both `L₀` vertices are tight, so `σ=6`; they are adjacent,
+so `B=1` and `A+E=4`. Here `M₁=4` and `M₀=2`,
+leaving `M₂=3y₂−s₂≤1`. The split cut gives
+`s₂≤8+y₂`; together these imply `y₂≤4`.
+The edge identity gives `s₁+s₂=18−A≥14`, since
+`A≤4`, hence `s₂≥12`. With `b=0`, also
+`s₂≤3y₂≤12`, so `y₂=4`, `s₂=12`, `A=4`, and
+`E=0`.
+
+There are seven low vertices, hence nine in `H`, of which five
+are in `C′`. The five `Y` vertices meet `m`, so exactly four
+high vertices meet `m`. As `P_+≥M₁+M₀=6`, the potential bound
+gives `W_C≥9`: at most one `C′` vertex has weight one.
+All 14 `Y`-edges go to `H`, because `Y` is independent and
+`E=0`. Triangle-freeness makes their high endpoints avoid
+`m`, as every `Y` vertex meets `m`.
+
+If `W_C=10`, all five `C′` vertices have type `(4,0,0)`
+or `(5,0,0)`, and are isolated. The four other high vertices
+all meet `m`, leaving no high endpoint for the 14 edges.
+If `W_C=9`, the unique weight-one `C′` vertex is either
+`(4,1,0)` or `(4,0,1)`; the other four are isolated.
+In the first case, only one high vertex outside `C′` can
+avoid `m`. Its `D` degree is at most four: if `a=3`, use
+`δ≤a+μ+1=4`; if `a=4`, it can meet only the one `a=1`
+low vertex; if `a=5`, it has no `D` neighbor. This is
+below 14.
+In the second case, all four high vertices outside `C′`
+meet `m`, and the only high vertex available to `Y` has
+`D` degree one. Both are impossible.
+
+Therefore **every low vertex has `a=2` when `|C′|=5`**.
+This is a paper reduction; it does not exclude the entire
+five-compensator graph case. Other low-side patterns
 and the full five-compensator graph case remain open. This note
 does not change the status of other 78-edge degree patterns or
 the full Erdős 23 problem.
+
+A [subsequent paper exclusion](78-edge-p5-m1-five-c-prime-exclusion.md)
+uses this low-side lemma to rule out exactly five compensating
+vertices in this degree pattern. It has no Lean or hosted checker verdict.
