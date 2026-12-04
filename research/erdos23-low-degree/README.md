@@ -39,3 +39,6 @@ necessary low-degree vertex class and excludes the subcase where it has
 exactly one vertex. Configurations with at least two such vertices remain
 open in that note. A [follow-up paper argument](78-edge-p5-m1-two-c-prime.md)
 also excludes exactly two; configurations with at least three remain open.
+For exactly three, a [further paper reduction](78-edge-p5-m1-three-c-prime-partial.md)
+forces one or two low-side vertices and a short necessary degree list;
+the graph case remains open.
