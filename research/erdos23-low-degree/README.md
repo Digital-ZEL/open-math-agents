@@ -29,3 +29,7 @@ The [84-edge integer audit](84-edge-integer-audit.md) corrects an Opus case
 count: 26 necessary integer rows remain when the degree-9 set is independent.
 That independence is unproved for `2≤p≤4`, so the 84-edge graph case remains
 open.
+
+The [78-edge `p=6` paper proof](78-edge-p6-paper-proof.md) excludes the
+subcase with six degree-10 vertices by forcing a rigid degree pattern and a
+16-monochromatic-edge coloring. Other 78-edge cases remain open.
