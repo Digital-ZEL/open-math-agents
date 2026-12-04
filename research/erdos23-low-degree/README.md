@@ -52,3 +52,7 @@ vertices and lists necessary `L₀` count rows. A [follow-up paper proof](78-edg
 excludes the four-compensator case. This degree pattern now requires
 at least five compensating vertices. Neither note has a Lean or
 hosted checker verdict.
+
+For exactly five compensators, a [further low-side paper restriction](78-edge-p5-m1-five-c-prime-low-side.md)
+excludes `L₀` vertices meeting only one degree-10 vertex. The
+five-compensator graph case remains open.
