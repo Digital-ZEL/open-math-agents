@@ -48,5 +48,7 @@ checker verdict is claimed for these notes.
 
 For exactly four compensators, a [low-side paper reduction](78-edge-p5-m1-four-c-prime-low-side.md)
 forces every low vertex to meet exactly two of the five degree-10
-vertices and lists necessary `L₀` count rows. The four-compensator
-graph case remains open.
+vertices and lists necessary `L₀` count rows. A [follow-up paper proof](78-edge-p5-m1-four-c-prime-exclusion.md)
+excludes the four-compensator case. This degree pattern now requires
+at least five compensating vertices. Neither note has a Lean or
+hosted checker verdict.

@@ -126,3 +126,7 @@ realizable graphs. The next obligation is to analyze the edges
 between `a=3` vertices and the complementary `T`-pair classes of
 the `a=2` vertices. The `|C′|=4` case and the full theorem remain
 open.
+
+A [later paper argument](78-edge-p5-m1-four-c-prime-exclusion.md)
+uses this low-side restriction to exclude `|C′|=4`; it is not a Lean
+or hosted checker result.
