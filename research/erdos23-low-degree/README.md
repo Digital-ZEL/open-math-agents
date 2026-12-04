@@ -71,3 +71,15 @@ A [further paper proof](78-edge-p5-m1-six-c-prime-exclusion.md)
 excludes that last six-compensator branch. The residual for
 this degree pattern is `|C′|≥7`. No Lean or hosted checker
 verdict is claimed for these six-compensator notes.
+
+For seven compensators, a [paper slack and charging
+argument](78-edge-p5-m1-seven-plus-c-prime-exclusion.md) forces a
+tight vertex whose three `D` neighbors all lie in `C′`, while the
+slack sum requires a second tight neighbor outside `C′`.
+The same slack bound excludes eight or more compensators directly.
+An exact Opus 5.5 skeptical audit found no gap in the seven case,
+conditional on the base reduction. Together with the earlier
+zero- through six-compensator paper exclusions, this closes the
+78-edge pattern with five degree-10 vertices and one degree-9
+vertex **on paper**. Other degree patterns and the full Erdős 23
+conjecture remain open. No Lean or hosted checker verdict is claimed.
