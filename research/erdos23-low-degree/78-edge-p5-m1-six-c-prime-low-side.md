@@ -134,3 +134,7 @@ A [subsequent paper proof](78-edge-p5-m1-six-c-prime-all-a2-exclusion.md)
 excludes the `a≥2` branch when `|C′|=6`. Thus any surviving
 six-compensator graph in this degree pattern has exactly one
 `a=1` vertex. It has no Lean or hosted checker verdict.
+
+A [later paper exclusion](78-edge-p5-m1-six-c-prime-exclusion.md)
+also rules out that unique-`a=1` branch. It does not settle
+larger compensator sizes or the full theorem.

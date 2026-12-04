@@ -67,4 +67,7 @@ A [follow-up paper exclusion](78-edge-p5-m1-six-c-prime-all-a2-exclusion.md)
 rules out the branch where every low vertex meets exactly two
 degree-10 vertices. Any surviving six-compensator graph therefore
 has exactly one low vertex with one degree-10 neighbor.
-The six-compensator graph case remains open.
+A [further paper proof](78-edge-p5-m1-six-c-prime-exclusion.md)
+excludes that last six-compensator branch. The residual for
+this degree pattern is `|C′|≥7`. No Lean or hosted checker
+verdict is claimed for these six-compensator notes.

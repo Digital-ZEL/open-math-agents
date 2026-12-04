@@ -110,3 +110,7 @@ Consequently `|C′|=6` can survive this degree pattern only
 if **exactly one low vertex has `a=1`**. The earlier
 low-side note excludes `a=0` and allows at most one
 `a=1`, but does not yet exclude its remaining types.
+
+A [subsequent paper proof](78-edge-p5-m1-six-c-prime-exclusion.md)
+excludes the unique-`a=1` branch as well. It has no Lean
+or hosted checker verdict.
