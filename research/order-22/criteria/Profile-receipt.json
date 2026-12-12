@@ -1,0 +1,47 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "CutToHalf",
+      "sha256": "030ecb4ce267f07c8dea9a1c575976258a9f9bcab96d6f0c9f8c731704e5edda",
+      "replay": "replaying CutToHalf"
+    },
+    {
+      "name": "Ten",
+      "sha256": "6a8167346b7d056e2365e26a09a7e917b420d739c0f566e70f911f4b8403a98c",
+      "replay": "replaying Ten"
+    },
+    {
+      "name": "Six",
+      "sha256": "5fe7f47310f83fd3434fcba4c12deda234e2e7d60c643ddd49aa5ad805aa5338",
+      "replay": "replaying Six"
+    },
+    {
+      "name": "Eight",
+      "sha256": "b48b64acd51c9d8d5626d4e3060fe3699b024fdfe3115c02ce2c012f749e289b",
+      "replay": "replaying Eight"
+    },
+    {
+      "name": "Profile",
+      "sha256": "7e87b6729965361baca61c246db41d627aeb2c7edf2a70d1b925e73732c81fe1",
+      "replay": "replaying Profile"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "3738d318c063f6607832452421fe7e1396caa9873acf2a87449013e2ffee1cec",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "SparseHalf.necessary",
+  "statement": "SparseHalf.necessary.{u_1} {V : Type u_1} {G : SimpleGraph V} {W : Finset V} (size : W.card = 22) (tri : G.CliqueFree 3)\n  (bad : ¬SparseHalf.Half G W) : SparseHalf.Profile G W",
+  "statement_sha256": "8cd7b96d3983573b3ca747fe6e48d57adc64a02a27dd45c2391376d9a73d5209",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}

@@ -1,0 +1,25 @@
+weight multisets 1528 phase A survivors [(0, 0, 15, 0), (0, 1, 13, 1), (1, 0, 12, 2), (1, 2, 8, 4)]
+A01 105 32500 11256 verified empty clause
+A02 78 13166 17292 verified empty clause
+A03 66 10291 7784 verified empty clause
+A04 55 9637 2874 verified empty clause
+A05 45 9912 3520 verified empty clause
+A06 36 9936 174 verified empty clause
+A07 28 8741 38 verified empty clause
+A08 28 11878 298 verified empty clause
+A10 91 25973 306 verified empty clause
+A11 66 13351 6442 verified empty clause
+A12 66 19873 317 verified empty clause
+A13 45 12001 158 verified empty clause
+A14 36 10900 76 verified empty clause
+A15 28 8659 42 verified empty clause
+A16 21 5086 28 verified empty clause
+A20 55 15281 146 verified empty clause
+A21 45 13659 143 verified empty clause
+A22 36 11511 74 verified empty clause
+A23 28 8489 55 verified empty clause
+A24 21 4704 19 verified empty clause
+A25 21 4874 32 verified empty clause
+B10 105 39865 19439 verified empty clause
+B12 105 49174 7513 verified empty clause
+verified additions 78026

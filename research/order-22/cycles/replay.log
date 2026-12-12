@@ -1,0 +1,8 @@
+Candidate.lean:27:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+replaying Candidate
+'OMA.R_Erdos128_erdos_128_R1_H2_R3_H1_R1_H2_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:2:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`

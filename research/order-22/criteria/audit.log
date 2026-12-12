@@ -1,0 +1,57 @@
+def SparseHalf.Half.{u_1} : {V : Type u_1} → SimpleGraph V → Finset V → Prop :=
+fun {V} G W => ∃ H ⊆ W, H.card = 11 ∧ (SimpleGraph.induce (↑H) G).edgeFinset.card ≤ 9
+def SparseHalf.Profile.{u_1} : {V : Type u_1} → SimpleGraph V → Finset V → Prop :=
+fun {V} G W =>
+  SparseHalf.FloorAt G W 10 6 ∧
+    (∀ A ⊆ W,
+        A.card = 8 →
+          (∀ i ∈ A, ∀ j ∈ A, ¬G.Adj i j) →
+            51 + SparseHalf.excess G (W \ A) A ≤ SparseHalf.e G (W \ A) A ∧
+              ∀ x ∈ W \ A, SparseHalf.d G A x = 2 → 52 + SparseHalf.excess G (W \ A) A ≤ SparseHalf.e G (W \ A) A) ∧
+      (∀ v ∈ W, SparseHalf.d G W v = 8 → 55 ≤ ∑ i ∈ SparseHalf.near G W v, SparseHalf.d G W i) ∧
+        ((∀ i ∈ W, SparseHalf.d G W i ≤ 6) →
+          SparseHalf.FloorAt G W 8 1 ∧
+            SparseHalf.FloorAt G W 9 3 ∧
+              ((∀ i ∈ W, SparseHalf.d G W i = 6) ∨ SparseHalf.FloorAt G W 10 7 ∧ SparseHalf.FloorAt G W 9 4))
+def Rings22.RefinedRemaining : Prop :=
+∀ (G : Rings22.Graph) (W : Rings22.Bag),
+  Finset.card W = 22 →
+    SimpleGraph.CliqueFree G 3 →
+      PivotCover.Supported G W →
+        PivotCover.Saturated G W →
+          ∀ v ∈ W,
+            (∀ i ∈ W, Bridge.deg G W i ≤ Bridge.deg G W v) →
+              6 ≤ Bridge.deg G W v →
+                Bridge.deg G W v ≤ 8 →
+                  (Bridge.deg G W v ≤ 7 → ∀ i ∈ W, 4 ≤ Bridge.deg G W i) →
+                    (∀ A ⊆ W, Finset.card A = 9 → 2 ≤ (SimpleGraph.induce (↑A) G).edgeFinset.card) →
+                      SparseHalf.Profile G W → SparseHalf.Half G W
+SparseHalf.ten_to_half.{u_1} {V : Type u_1} {G : SimpleGraph V} {W A : Finset V} (size : W.card = 22)
+  (tri : G.CliqueFree 3) (aw : A ⊆ W) (a10 : A.card = 10) (few : (SimpleGraph.induce (↑A) G).edgeFinset.card ≤ 5) :
+  SparseHalf.Half G W
+SparseHalf.eight_to_half.{u_1} {V : Type u_1} {G : SimpleGraph V} {W A : Finset V} (size : W.card = 22)
+  (tri : G.CliqueFree 3) (aw : A ⊆ W) (a8 : A.card = 8) (free : ∀ i ∈ A, ∀ j ∈ A, ¬G.Adj i j)
+  (budget : ∑ i ∈ A, SparseHalf.d G W i ≤ 50) : SparseHalf.Half G W
+SparseHalf.eightBudget.{u_1} {V : Type u_1} {G : SimpleGraph V} {W A : Finset V} (size : W.card = 22)
+  (tri : G.CliqueFree 3) (bad : ¬SparseHalf.Half G W) (aw : A ⊆ W) (a8 : A.card = 8)
+  (free : ∀ i ∈ A, ∀ j ∈ A, ¬G.Adj i j) :
+  51 + SparseHalf.excess G (W \ A) A ≤ SparseHalf.e G (W \ A) A ∧
+    ∀ x ∈ W \ A, SparseHalf.d G A x = 2 → 52 + SparseHalf.excess G (W \ A) A ≤ SparseHalf.e G (W \ A) A
+SparseHalf.eightNeighborhood.{u_1} {V : Type u_1} {G : SimpleGraph V} {W : Finset V} (size : W.card = 22)
+  (tri : G.CliqueFree 3) (bad : ¬SparseHalf.Half G W) (v : V) (vw : v ∈ W) (deg : SparseHalf.d G W v = 8) :
+  55 ≤ ∑ i ∈ SparseHalf.near G W v, SparseHalf.d G W i
+SparseHalf.sixProfile.{u_1} {V : Type u_1} {G : SimpleGraph V} {W : Finset V} (size : W.card = 22)
+  (tri : G.CliqueFree 3) (cap : ∀ i ∈ W, SparseHalf.d G W i ≤ 6) (bad : ¬SparseHalf.Half G W) :
+  SparseHalf.FloorAt G W 9 3 ∧
+    ((∀ i ∈ W, SparseHalf.d G W i = 6) ∨ SparseHalf.FloorAt G W 10 7 ∧ SparseHalf.FloorAt G W 9 4)
+SparseHalf.necessary.{u_1} {V : Type u_1} {G : SimpleGraph V} {W : Finset V} (size : W.card = 22) (tri : G.CliqueFree 3)
+  (bad : ¬SparseHalf.Half G W) : SparseHalf.Profile G W
+Rings22.refinedReduction (pending : Rings22.RefinedRemaining) {G : Rings22.Graph} {W : Rings22.Bag}
+  (size : Finset.card W = 22) (tri : SimpleGraph.CliqueFree G 3) (supp : PivotCover.Supported G W) : SparseHalf.Half G W
+'SparseHalf.ten_to_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseHalf.eight_to_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseHalf.eightBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseHalf.eightNeighborhood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseHalf.sixProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseHalf.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rings22.refinedReduction' depends on axioms: [propext, Classical.choice, Quot.sound]

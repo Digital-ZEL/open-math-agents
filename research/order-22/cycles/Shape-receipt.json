@@ -1,0 +1,42 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "CutToHalf",
+      "sha256": "030ecb4ce267f07c8dea9a1c575976258a9f9bcab96d6f0c9f8c731704e5edda",
+      "replay": "replaying CutToHalf"
+    },
+    {
+      "name": "Ten",
+      "sha256": "6a8167346b7d056e2365e26a09a7e917b420d739c0f566e70f911f4b8403a98c",
+      "replay": "replaying Ten"
+    },
+    {
+      "name": "Six",
+      "sha256": "5fe7f47310f83fd3434fcba4c12deda234e2e7d60c643ddd49aa5ad805aa5338",
+      "replay": "replaying Six"
+    },
+    {
+      "name": "Shape",
+      "sha256": "bb7d92bc600064d40131d02c1b6408a1f27d41325bf2201b6e78c56ec28ad21c",
+      "replay": "replaying Shape"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "2dbcd583b6148d50b7acec3e6a109ebaec14e78f1b9c02c4e13954a2e67f1d29",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "SparseHalf.sixShape",
+  "statement": "SparseHalf.sixShape.{u_1} {V : Type u_1} {G : SimpleGraph V} {W A : Finset V} (size : W.card = 22)\n  (tri : G.CliqueFree 3) (bad : ¬SparseHalf.Half G W) (cap : ∀ i ∈ W, SparseHalf.d G W i ≤ 6) (aw : A ⊆ W)\n  (a10 : A.card = 10) (a6 : SparseHalf.e G A A = 12) :\n  have B := W \\ A;\n  B.card = 12 ∧\n    SparseHalf.e G B B = 24 ∧\n      SparseHalf.e G B A = 48 ∧\n        (∀ i ∈ B, SparseHalf.d G B i = 2 ∧ SparseHalf.d G A i = 4) ∧\n          ∀ i ∈ A, SparseHalf.d G A i ≤ 2 ∧ SparseHalf.d G A i + SparseHalf.d G B i = 6",
+  "statement_sha256": "3cb2fb0aaeba399e7b2f0daae4c84432c0aad3e44c624a97a74ab1681f757e38",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}

@@ -1,0 +1,67 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "CutToHalf",
+      "sha256": "030ecb4ce267f07c8dea9a1c575976258a9f9bcab96d6f0c9f8c731704e5edda",
+      "replay": "replaying CutToHalf"
+    },
+    {
+      "name": "Ten",
+      "sha256": "6a8167346b7d056e2365e26a09a7e917b420d739c0f566e70f911f4b8403a98c",
+      "replay": "replaying Ten"
+    },
+    {
+      "name": "Six",
+      "sha256": "5fe7f47310f83fd3434fcba4c12deda234e2e7d60c643ddd49aa5ad805aa5338",
+      "replay": "replaying Six"
+    },
+    {
+      "name": "Eight",
+      "sha256": "b48b64acd51c9d8d5626d4e3060fe3699b024fdfe3115c02ce2c012f749e289b",
+      "replay": "replaying Eight"
+    },
+    {
+      "name": "Profile",
+      "sha256": "7e87b6729965361baca61c246db41d627aeb2c7edf2a70d1b925e73732c81fe1",
+      "replay": "replaying Profile"
+    },
+    {
+      "name": "LowVertex",
+      "sha256": "0ac401a4cbb1b6a9e65708e3ac2692ebc1a333e6f6a9c1b38732b6b0a052b3e8",
+      "replay": "replaying LowVertex"
+    },
+    {
+      "name": "Low",
+      "sha256": "e4a68206ebb33f38b014f20f32fe7018ce99242640a6a5eafa402ad4428484d9",
+      "replay": "replaying Low"
+    },
+    {
+      "name": "Verify",
+      "sha256": "a9132ef5dbd114b485b16cfb04af15058c51d5cfe92c0d0dcbb80b5a85d533af",
+      "replay": "replaying Verify"
+    },
+    {
+      "name": "Reduction",
+      "sha256": "d3f9663842cc8ab96d4d599e7a8e7a068736c886c0e48d969fef573cad9bec34",
+      "replay": "replaying Reduction"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "136cd060e528d0b668b7af187d6e1763dcea0bec7a7b62d9accbfd2f99381164",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Rings22.refinedReduction",
+  "statement": "Rings22.refinedReduction (pending : Rings22.RefinedRemaining) {G : Rings22.Graph} {W : Rings22.Bag}\n  (size : Finset.card W = 22) (tri : SimpleGraph.CliqueFree G 3) (supp : PivotCover.Supported G W) : SparseHalf.Half G W",
+  "statement_sha256": "8514ed6ca068f6f2c28a8eca7a80c1a56703d487b5630247d6e074d812514d41",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}

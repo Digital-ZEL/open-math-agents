@@ -1,0 +1,43 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "CutToHalf",
+      "sha256": "030ecb4ce267f07c8dea9a1c575976258a9f9bcab96d6f0c9f8c731704e5edda"
+    },
+    {
+      "name": "Ten",
+      "sha256": "6a8167346b7d056e2365e26a09a7e917b420d739c0f566e70f911f4b8403a98c"
+    },
+    {
+      "name": "Six",
+      "sha256": "5fe7f47310f83fd3434fcba4c12deda234e2e7d60c643ddd49aa5ad805aa5338"
+    },
+    {
+      "name": "Eight",
+      "sha256": "b48b64acd51c9d8d5626d4e3060fe3699b024fdfe3115c02ce2c012f749e289b"
+    },
+    {
+      "name": "Profile",
+      "sha256": "7e87b6729965361baca61c246db41d627aeb2c7edf2a70d1b925e73732c81fe1"
+    },
+    {
+      "name": "LowVertex",
+      "sha256": "0ac401a4cbb1b6a9e65708e3ac2692ebc1a333e6f6a9c1b38732b6b0a052b3e8"
+    },
+    {
+      "name": "Low",
+      "sha256": "e4a68206ebb33f38b014f20f32fe7018ce99242640a6a5eafa402ad4428484d9"
+    },
+    {
+      "name": "Verify",
+      "sha256": "a9132ef5dbd114b485b16cfb04af15058c51d5cfe92c0d0dcbb80b5a85d533af"
+    },
+    {
+      "name": "Reduction",
+      "sha256": "d3f9663842cc8ab96d4d599e7a8e7a068736c886c0e48d969fef573cad9bec34"
+    }
+  ],
+  "theorem": "Rings22.refinedReduction",
+  "statement_sha256": "8514ed6ca068f6f2c28a8eca7a80c1a56703d487b5630247d6e074d812514d41"
+}

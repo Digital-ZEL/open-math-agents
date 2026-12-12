@@ -1,0 +1,47 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "CutToHalf",
+      "sha256": "030ecb4ce267f07c8dea9a1c575976258a9f9bcab96d6f0c9f8c731704e5edda",
+      "replay": "replaying CutToHalf"
+    },
+    {
+      "name": "Ten",
+      "sha256": "6a8167346b7d056e2365e26a09a7e917b420d739c0f566e70f911f4b8403a98c",
+      "replay": "replaying Ten"
+    },
+    {
+      "name": "Six",
+      "sha256": "5fe7f47310f83fd3434fcba4c12deda234e2e7d60c643ddd49aa5ad805aa5338",
+      "replay": "replaying Six"
+    },
+    {
+      "name": "Eight",
+      "sha256": "b48b64acd51c9d8d5626d4e3060fe3699b024fdfe3115c02ce2c012f749e289b",
+      "replay": "replaying Eight"
+    },
+    {
+      "name": "Neighborhood",
+      "sha256": "3de8a3fe391166839f17824deaf1844cb6615afc97986b0890bddce506cb381f",
+      "replay": "replaying Neighborhood"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "38644c98e3992a1830c65f9f7624d88a24461596addc52ad81b1004611c76c24",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "SparseHalf.pivotBudget",
+  "statement": "SparseHalf.pivotBudget.{u_1} {V : Type u_1} {G : SimpleGraph V} {W : Finset V} (sz : W.card = 22) (tri : G.CliqueFree 3)\n  (bad : ¬SparseHalf.Half G W) (cap : ∀ i ∈ W, SparseHalf.d G W i ≤ 6) {v : V} (vw : v ∈ W)\n  (deg : SparseHalf.d G W v = 6) :\n  have A := SparseHalf.near G W v;\n  have T := (W \\ A).erase v;\n  T.card = 15 ∧\n    SparseHalf.e G T A ≤ 30 ∧\n      {i ∈ T | SparseHalf.d G A i = 0}.card ≤ 2 ∧\n        (∀ i ∈ T, SparseHalf.d G T i + SparseHalf.d G A i = SparseHalf.d G W i) ∧\n          (∀ U ⊆ T, U.card = 5 → 20 ≤ SparseHalf.e G U U + 2 * SparseHalf.e G U A) ∧\n            (SparseHalf.e G T A = 30 → ∀ i ∈ A, SparseHalf.d G W i = 6)",
+  "statement_sha256": "dcc10096bb7437bf156844b8749dd60a21bcde4dfd4f511c2fb496e61cee46f6",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}

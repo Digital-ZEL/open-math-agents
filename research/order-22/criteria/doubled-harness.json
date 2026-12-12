@@ -1,0 +1,126 @@
+{
+  "9": {
+    "scope": "one supplied simple conflict graph",
+    "subset_size": 9,
+    "subset": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "induced_edges": [
+      [
+        8,
+        0
+      ],
+      [
+        8,
+        1
+      ]
+    ],
+    "minimum_induced_edges": 2,
+    "search_nodes": 81,
+    "twin_classes": 11,
+    "lower_bound_prunes": 49
+  },
+  "10": {
+    "scope": "one supplied simple conflict graph",
+    "subset_size": 10,
+    "subset": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "induced_edges": [
+      [
+        8,
+        0
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        9,
+        0
+      ],
+      [
+        9,
+        1
+      ]
+    ],
+    "minimum_induced_edges": 4,
+    "search_nodes": 98,
+    "twin_classes": 11,
+    "lower_bound_prunes": 56
+  },
+  "11": {
+    "subset_size": 11,
+    "subset": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "induced_edges": [
+      [
+        8,
+        0
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        9,
+        0
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        10,
+        3
+      ]
+    ],
+    "minimum_induced_edges": 8,
+    "search_nodes": 171,
+    "twin_classes": 11,
+    "lower_bound_prunes": 98,
+    "scope": "one supplied simple triangle-free graph",
+    "limit": 9,
+    "meets_bound": true
+  }
+}

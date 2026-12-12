@@ -1,0 +1,15 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "CutToHalf",
+      "sha256": "030ecb4ce267f07c8dea9a1c575976258a9f9bcab96d6f0c9f8c731704e5edda"
+    },
+    {
+      "name": "Ten",
+      "sha256": "6a8167346b7d056e2365e26a09a7e917b420d739c0f566e70f911f4b8403a98c"
+    }
+  ],
+  "theorem": "SparseHalf.ten_to_half",
+  "statement_sha256": "0ecf03a09527cf0b887c942eda659b89a81942ecd984d4241aa67d9093cb83c3"
+}

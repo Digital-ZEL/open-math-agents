@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "TwinBound",
+      "sha256": "2d1637e245e89d2e10261535c399db847a49fe14ec54ec7d6172446049f632f3",
+      "replay": "replaying TwinBound"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "cd1cf527995f591a87d34f7f530f6bf40e1d7e921f119a7721e607f74ccc99c8",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Selection.round_pair",
+  "statement": "Selection.round_pair (A B a b w x y : ℤ) (hx : 0 ≤ x) (hA : x ≤ A) (hy : 0 ≤ y) (hB : y ≤ B) (hw : 0 ≤ w) :\n  ∃ u v,\n    0 ≤ u ∧\n      u ≤ A ∧\n        0 ≤ v ∧\n          v ≤ B ∧\n            u + v = x + y ∧ (u = 0 ∨ u = A ∨ v = 0 ∨ v = B) ∧ Selection.price a b w u v ≤ Selection.price a b w x y",
+  "statement_sha256": "00b186288479ddd8fed85a6ffb530d5f267712cc91404831334cb8359d1b2f8c",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}

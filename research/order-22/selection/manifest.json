@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "TwinBound",
+      "sha256": "2d1637e245e89d2e10261535c399db847a49fe14ec54ec7d6172446049f632f3"
+    }
+  ],
+  "theorem": "Selection.round_pair",
+  "statement_sha256": "00b186288479ddd8fed85a6ffb530d5f267712cc91404831334cb8359d1b2f8c"
+}

@@ -1,0 +1,32 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "CutToHalf",
+      "sha256": "030ecb4ce267f07c8dea9a1c575976258a9f9bcab96d6f0c9f8c731704e5edda",
+      "replay": "replaying CutToHalf"
+    },
+    {
+      "name": "Ten",
+      "sha256": "6a8167346b7d056e2365e26a09a7e917b420d739c0f566e70f911f4b8403a98c",
+      "replay": "replaying Ten"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "1dea0840dcc956deb236983e4754a8b28339eafcf40aca2ea6c917c47afb36bd",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "SparseHalf.ten_to_half",
+  "statement": "SparseHalf.ten_to_half.{u_1} {V : Type u_1} {G : SimpleGraph V} {W A : Finset V} (size : W.card = 22)\n  (tri : G.CliqueFree 3) (aw : A ⊆ W) (a10 : A.card = 10) (few : (SimpleGraph.induce (↑A) G).edgeFinset.card ≤ 5) :\n  SparseHalf.Half G W",
+  "statement_sha256": "0ecf03a09527cf0b887c942eda659b89a81942ecd984d4241aa67d9093cb83c3",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}

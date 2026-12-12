@@ -1,0 +1,23 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "CutToHalf",
+      "sha256": "030ecb4ce267f07c8dea9a1c575976258a9f9bcab96d6f0c9f8c731704e5edda"
+    },
+    {
+      "name": "Ten",
+      "sha256": "6a8167346b7d056e2365e26a09a7e917b420d739c0f566e70f911f4b8403a98c"
+    },
+    {
+      "name": "Six",
+      "sha256": "5fe7f47310f83fd3434fcba4c12deda234e2e7d60c643ddd49aa5ad805aa5338"
+    },
+    {
+      "name": "Shape",
+      "sha256": "bb7d92bc600064d40131d02c1b6408a1f27d41325bf2201b6e78c56ec28ad21c"
+    }
+  ],
+  "theorem": "SparseHalf.sixShape",
+  "statement_sha256": "3cb2fb0aaeba399e7b2f0daae4c84432c0aad3e44c624a97a74ab1681f757e38"
+}
