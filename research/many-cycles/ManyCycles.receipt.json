@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "ManyCycles",
+        "sha256": "10f43847082a9666d8b746a9e202f40dbc5c8526731b0b23c8e9374bb878b20c",
+        "replay": "replaying ManyCycles"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "8cb893601438c0a25c6456cdb81a34026d1e8f0b35a0298934836a8c81ce0b7a",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.savings_lower",
+    "statement": "NumberCube.savings_lower {m k s : ℕ} {a : ℤ} (hs : s ∈ NumberCube.fixedSupport (3 * m) a)\n  (hsize : 9 * (↑k + 1) ≤ 3 * ↑(3 * m) ^ 2) (ha : 0 < NumberCube.endStart (3 * m) a)\n  (hgap : 6 * ↑(3 * m) ^ 2 + 1 < 2 * NumberCube.endStart (3 * m) a + 27 * (↑k + 1)) : 15 * m ^ 2 ≤ s + k",
+    "statement_sha256": "19714dbb33ce5e74e230545db83190766f36a6d0e68af3c894750403d1355587",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 12.069,
+  "indexed": true,
+  "library_id": 130,
+  "reviewed_source_bytes": 695,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

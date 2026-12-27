@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ManyCycles",
+      "sha256": "10f43847082a9666d8b746a9e202f40dbc5c8526731b0b23c8e9374bb878b20c"
+    }
+  ],
+  "theorem": "NumberCube.savings_lower",
+  "statement_sha256": "19714dbb33ce5e74e230545db83190766f36a6d0e68af3c894750403d1355587"
+}
