@@ -1,0 +1,121 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Tiles",
+        "sha256": "e6c58826c812a47fb7dd1de62b95ec7c21dbbc6bed383492b1cd3db79bad28cd",
+        "replay": "replaying Tiles"
+      },
+      {
+        "name": "Cube",
+        "sha256": "d45db8817b17b384000c19341e24d6e2721c81c8a93520cb2dba8808a84387bc",
+        "replay": "replaying Cube"
+      },
+      {
+        "name": "Density",
+        "sha256": "caee14ce7d88ee47f435dd5e646f4bf50f917ae530abac904b1b2098821128d0",
+        "replay": "replaying Density"
+      },
+      {
+        "name": "Masks",
+        "sha256": "59fff399080912c04187fe4590d4554535286208ac17d4154844a6e16435cc7f",
+        "replay": "replaying Masks"
+      },
+      {
+        "name": "Three",
+        "sha256": "4fe33fa6080134d2ef1f421819f6f39ba8039157070ae9b0e7e846712f850902",
+        "replay": "replaying Three"
+      },
+      {
+        "name": "Order2",
+        "sha256": "7a0627e9deb0f753f9ab23fb2e4b9891f2fb085b974a2cb1398679ca5209dd83",
+        "replay": "replaying Order2"
+      },
+      {
+        "name": "Order3",
+        "sha256": "5635ee260f8b6ff687a7beea745b7dd68f678d6e7b611a4da26f6e745b47d0f6",
+        "replay": "replaying Order3"
+      },
+      {
+        "name": "Order4",
+        "sha256": "9074d5b6f5e782cab87ffa171818de80427e35863685d92271a6756ef88a130d",
+        "replay": "replaying Order4"
+      },
+      {
+        "name": "Order5",
+        "sha256": "6a2b718acd602bb342521ee878396149bb0db81056c1e9f16e5afa9c1f8823e6",
+        "replay": "replaying Order5"
+      },
+      {
+        "name": "Order6",
+        "sha256": "b00ed5aee1d2c1ab8be2082e31877925d8a6ede3d6e1eb0906ab4d9b0e335e1b",
+        "replay": "replaying Order6"
+      },
+      {
+        "name": "Order7",
+        "sha256": "f3e8be317ab4c81d22634412fc811919ecac726d41caef462ff13450f78440a2",
+        "replay": "replaying Order7"
+      },
+      {
+        "name": "Order8",
+        "sha256": "55907c8096591d7c6b257a92ae594fa5f61d430fdae7be9ef643086bdd6ea179",
+        "replay": "replaying Order8"
+      },
+      {
+        "name": "Order9",
+        "sha256": "b25db0562f556d5a071fcf25c1b5bf7f26179c8680954054f2efe9e6cf4347cb",
+        "replay": "replaying Order9"
+      },
+      {
+        "name": "Order10",
+        "sha256": "b78555b6d80df4d3e35ea6bc5029ee15dba5dec9e44c0d2ccea63f12cab04203",
+        "replay": "replaying Order10"
+      },
+      {
+        "name": "Order12",
+        "sha256": "2f1183d0b0ef3d89c42b84e77bab9bf239a82a5711a0c54cb9f096c5a6218c3b",
+        "replay": "replaying Order12"
+      },
+      {
+        "name": "Minima",
+        "sha256": "b68c801213c6eede5c814639fca8427c41ea6c028033facf7404532d95d7a9ea",
+        "replay": "replaying Minima"
+      },
+      {
+        "name": "Order11",
+        "sha256": "2e216453f0d8d4a712300914dda02be4193abcff3e3bb0623b400efba19c381e",
+        "replay": "replaying Order11"
+      },
+      {
+        "name": "Twelve",
+        "sha256": "00d915a352b4183e9a036047a98914abcdf7cdd437a90a15b28d1817b260a057",
+        "replay": "replaying Twelve"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "f2abf6694339b2d918a4d7876e783ef25fd5f9ced4b98df9f0598f5567cf56ef",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.to_twelve",
+    "statement": "NumberCube.to_twelve (n : ℕ) (hl : 2 ≤ n) (hu : n ≤ 12) :\n  NumberCube.OptimalSize n (if n = 3 then 14 else (6 * n ^ 2 + 1) / 4)",
+    "statement_sha256": "99cd5c7d999e6ae9604eaa8e1bdd293dad14bf661984b8e717e7ed654c2daf0e",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 180.462,
+  "indexed": true,
+  "library_id": 64,
+  "reviewed_source_bytes": 181265,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

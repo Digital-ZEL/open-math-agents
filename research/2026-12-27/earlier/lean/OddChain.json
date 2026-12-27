@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "OddChain",
+      "sha256": "b2f23c52033795e3d1d9b7ac43234b690c23961782f006530d9e2eb048aac333"
+    }
+  ],
+  "theorem": "OddChain.results",
+  "statement_sha256": "c7799115601fc67aa5b7fc8d9b03d15a74d4285c7f4c2c93fa02f06b731a4870"
+}

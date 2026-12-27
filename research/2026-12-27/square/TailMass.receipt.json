@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "TailMass",
+        "sha256": "20800e8ff0b7410a2776cc124bcaba682cd4db0974f9c31d861122c64c7ba2ce",
+        "replay": "replaying TailMass"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "cdcf9d3430e273ca2209456c9542ae24eb1983d2028ca4547eb77d70c9791780",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NextSquare.Areas.residual_mass",
+    "statement": "NextSquare.Areas.residual_mass (a : ℝ) (ha : 0 < a) :\n  Filter.Tendsto\n    (fun N =>\n      ((a + 1 / 2) / 2 + (a - 1 / 6) / 4 + (2 * a - 29 / 15) / 8 + ∑ n ∈ Finset.range N, NextSquare.Areas.term n) /\n        (16 * a))\n    Filter.atTop (nhds (1 / 16))",
+    "statement_sha256": "26686546c0e7e11884ba171f91dc0532d294e12cee8b1ccc204505f6f7e28f2d",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 9.553,
+  "indexed": true,
+  "library_id": 67,
+  "reviewed_source_bytes": 3952,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

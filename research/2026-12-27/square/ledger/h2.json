@@ -1,0 +1,14 @@
+{
+  "through": 500000000000,
+  "blocks": 500,
+  "h2": 42298381334,
+  "lower_band": 1878650531,
+  "higher_value": 40419730803,
+  "steps": 782503512463,
+  "longest": 393,
+  "seed": 384468589745,
+  "witness": 192241430409,
+  "witness_checks": 500,
+  "covered": 11048566914,
+  "interrupted": 31249814420
+}

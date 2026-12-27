@@ -1,0 +1,15 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "FourTerms",
+      "sha256": "17edde271ac55f356e59661e7316fda6d1f43f19195d66c735887ae1bd2c5ba8"
+    },
+    {
+      "name": "Permutation",
+      "sha256": "b12a57bbf143cbd831f825d8359502a47ba48846526108b14770b06ad8741458"
+    }
+  ],
+  "theorem": "FourTerms.permutation",
+  "statement_sha256": "46d3911b3a292ca292484de5f5e155849ffc085561d44dd4508eea20f77f89a4"
+}

@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Square",
+        "sha256": "1b839692c5586b3cbb5b3382f5df6503a8b83bb2620674103dffea8d394ade07",
+        "replay": "replaying Square"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "b58bb8f54dd05512cc7a3aeb033be4d58b7e115b9bf86b3de88840dbbe4bdaa7",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NextSquare.first_drop",
+    "statement": "NextSquare.first_drop (x : ℕ) (ho : x % 2 = 1) (hq : x.sqrt % 2 = 0) (v u : ℕ) (hu : u % 2 = 1)\n  (e : x + 2 ^ v * u = (x.sqrt + 1) ^ 2) :\n  NextSquare.f^[2 * v + 1] x = ((x.sqrt + 1) ^ 2 - u) / 2 ∧\n    0 < NextSquare.f^[2 * v + 1] x ∧ NextSquare.f^[2 * v + 1] x < x ∧ ∀ j < 2 * v + 1, x ≤ NextSquare.f^[j] x",
+    "statement_sha256": "1560657ff43d62319a3950a0d316c5412d1831036f6d03a4dcfc73e4d91f0530",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 11.84,
+  "indexed": true,
+  "library_id": 58,
+  "reviewed_source_bytes": 3492,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

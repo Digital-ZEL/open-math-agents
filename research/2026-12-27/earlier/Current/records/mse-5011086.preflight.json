@@ -1,0 +1,22 @@
+{
+  "candidate": "proofs/mse-5011086.lean",
+  "sha256": "b21cde4c1f6ec5fbf9a50dbe86c0f30a5270ffbc9cb68bb98e7ea74ab1be2d86",
+  "bytes": 5858,
+  "lines": 166,
+  "forbidden_tokens": {
+    "sorry": false,
+    "admit": false,
+    "native_decide": false
+  },
+  "verdict": {
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "file": "proofs/mse-5011086.lean",
+    "theorem": "OMA.solution",
+    "target": "type_of% @OMA.S_mse_5011086.main"
+  },
+  "ok": true,
+  "errors": [],
+  "statement_sha256": "0831298138d5feaa8af69d6714cbd35e6daeeea1a46bcb5b4e03bb5a9111d6d4",
+  "scope": "local check against pinned main statement"
+}

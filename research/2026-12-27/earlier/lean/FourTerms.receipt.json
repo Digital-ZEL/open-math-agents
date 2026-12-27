@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "FourTerms",
+        "sha256": "17edde271ac55f356e59661e7316fda6d1f43f19195d66c735887ae1bd2c5ba8",
+        "replay": "replaying FourTerms"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "9e0650fb0c4c73b8a7f48407a5ea7a3801498ef0beefab91b7736adfb3f2e7fd",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "FourTerms.sequence",
+    "statement": "FourTerms.sequence :\n  (∀ (n : ℕ), ∃ k, FourTerms.a n = Nat.fib k) ∧ (∀ (B : ℕ), ∃ n, B < FourTerms.a n) ∧ FourTerms.allWindows FourTerms.a",
+    "statement_sha256": "00ecd58b47424f93b76f73e50b779c709174ef1e610a481ec93552a42953cfba",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 7.618,
+  "indexed": true,
+  "library_id": 52,
+  "reviewed_source_bytes": 3606,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

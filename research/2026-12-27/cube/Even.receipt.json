@@ -1,0 +1,61 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Tiles",
+        "sha256": "e6c58826c812a47fb7dd1de62b95ec7c21dbbc6bed383492b1cd3db79bad28cd",
+        "replay": "replaying Tiles"
+      },
+      {
+        "name": "Cube",
+        "sha256": "d45db8817b17b384000c19341e24d6e2721c81c8a93520cb2dba8808a84387bc",
+        "replay": "replaying Cube"
+      },
+      {
+        "name": "Density",
+        "sha256": "caee14ce7d88ee47f435dd5e646f4bf50f917ae530abac904b1b2098821128d0",
+        "replay": "replaying Density"
+      },
+      {
+        "name": "Masks",
+        "sha256": "59fff399080912c04187fe4590d4554535286208ac17d4154844a6e16435cc7f",
+        "replay": "replaying Masks"
+      },
+      {
+        "name": "Distinct",
+        "sha256": "e60e88eb60111da7b3db0c81abd71cd43cf341afba2caedafce10be9cacb0ce5",
+        "replay": "replaying Distinct"
+      },
+      {
+        "name": "Even",
+        "sha256": "902ca00f59fcc3f96c9cfd25d9aaa437c1b3e983c6fca913bc638260941dac1d",
+        "replay": "replaying Even"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "3b17168669ef9afe074cce17c80bdf3793db14ad68b6f41d207468ded9f81a61",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Free.Even.all_even",
+    "statement": "NumberCube.Free.Even.all_even (m : ℕ) (hm : 1 ≤ m) :\n  (∃ C, NumberCube.Free.Distinct C ∧ NumberCube.Free.support C = 6 * m ^ 2) ∧\n    ∀ (C : NumberCube.Free.Array3 ℤ (m * 2)), NumberCube.Free.Distinct C → 6 * m ^ 2 ≤ NumberCube.Free.support C",
+    "statement_sha256": "d34c1b52fb0ef007eb554142b439d0dd318be359603ce047986f804dc8dee2b3",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 59.612,
+  "indexed": true,
+  "library_id": 69,
+  "reviewed_source_bytes": 36070,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

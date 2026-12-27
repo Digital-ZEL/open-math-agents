@@ -1,0 +1,41 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "FourTerms",
+        "sha256": "17edde271ac55f356e59661e7316fda6d1f43f19195d66c735887ae1bd2c5ba8",
+        "replay": "replaying FourTerms"
+      },
+      {
+        "name": "Permutation",
+        "sha256": "b12a57bbf143cbd831f825d8359502a47ba48846526108b14770b06ad8741458",
+        "replay": "replaying Permutation"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "a25c5e63d6bf27b04d9c08e5b29b9b51942e041303abae49b43780c77c94b136",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "FourTerms.permutation",
+    "statement": "FourTerms.permutation :\n  (∀ (n : ℕ), ∃ i, FourTerms.a n = Nat.fib i) ∧\n    (∀ (b : ℕ), ∃ n, b < FourTerms.a n) ∧\n      ∀ (n : ℕ),\n        ∃ p q r s,\n          [FourTerms.a n, FourTerms.a (n + 1), FourTerms.a (n + 2), FourTerms.a (n + 3)].Perm [p, q, r, s] ∧\n            p ≤ q ∧ q ≤ r ∧ r ≤ s ∧ s = p + q",
+    "statement_sha256": "46d3911b3a292ca292484de5f5e155849ffc085561d44dd4508eea20f77f89a4",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 19.771,
+  "indexed": true,
+  "library_id": 54,
+  "reviewed_source_bytes": 5015,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

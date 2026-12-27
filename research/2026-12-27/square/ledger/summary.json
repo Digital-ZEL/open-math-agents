@@ -1,0 +1,11 @@
+{
+  "through": 500000000000,
+  "blocks": 5000,
+  "odd_nonterminals": 249999999998,
+  "elementary_steps": 2663796989052,
+  "peak": 1010751904067488343984,
+  "peak_at": 470663494623,
+  "longest": 393,
+  "longest_at": 384468589745,
+  "witness_checks": 10000
+}

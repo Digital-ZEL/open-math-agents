@@ -1,0 +1,15 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Square",
+      "sha256": "1b839692c5586b3cbb5b3382f5df6503a8b83bb2620674103dffea8d394ade07"
+    },
+    {
+      "name": "Reduction",
+      "sha256": "81de2eec43a42dad6c393d97e52aa658eb29f851fe16fd96292874146c29c9fe"
+    }
+  ],
+  "theorem": "NextSquare.reduction",
+  "statement_sha256": "0d67196561529940ae80622bc5aee52e48051001cfe231ed43aa10e6e3082add"
+}

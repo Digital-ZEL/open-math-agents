@@ -1,0 +1,46 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Square",
+        "sha256": "1b839692c5586b3cbb5b3382f5df6503a8b83bb2620674103dffea8d394ade07",
+        "replay": "replaying Square"
+      },
+      {
+        "name": "Reduction",
+        "sha256": "81de2eec43a42dad6c393d97e52aa658eb29f851fe16fd96292874146c29c9fe",
+        "replay": "replaying Reduction"
+      },
+      {
+        "name": "Stronger",
+        "sha256": "b5260c0870a266eafff6e87d15dbd6557b03e03c27e247a2a60359980a9ae773",
+        "replay": "replaying Stronger"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "cf81aa8716050219bf8656e35906aa770806c3854cca600cf07779c7c0121f97",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NextSquare.reduced_sources",
+    "statement": "NextSquare.reduced_sources :\n  (∀ (x : ℕ), 1 ≤ x → ∃ i, NextSquare.f^[i] x = 1 ∨ NextSquare.f^[i] x = 11) ↔\n    ∀ (x : ℕ),\n      5 ≤ x.sqrt →\n        x % 2 = 1 →\n          x.sqrt % 2 = 1 →\n            (NextSquare.f x).sqrt % 2 = 1 →\n              (∀ (m : ℕ), 0 < m → m < x → NextSquare.f m ≠ x) →\n                ∃ i,\n                  0 < NextSquare.f^[i] x ∧ NextSquare.f^[i] x < x.sqrt ^ 2 ∨\n                    x < NextSquare.f^[i] x ∧ NextSquare.f^[i] x < (x.sqrt + 2) ^ 2",
+    "statement_sha256": "c2c2af9db05d3ce4bd326474aa8f62b99d224e6b0b922db3e215fe3e58ad7a6d",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 21.715,
+  "indexed": true,
+  "library_id": 60,
+  "reviewed_source_bytes": 12926,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

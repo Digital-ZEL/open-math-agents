@@ -1,0 +1,61 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Tiles",
+        "sha256": "e6c58826c812a47fb7dd1de62b95ec7c21dbbc6bed383492b1cd3db79bad28cd",
+        "replay": "replaying Tiles"
+      },
+      {
+        "name": "Cube",
+        "sha256": "d45db8817b17b384000c19341e24d6e2721c81c8a93520cb2dba8808a84387bc",
+        "replay": "replaying Cube"
+      },
+      {
+        "name": "Density",
+        "sha256": "caee14ce7d88ee47f435dd5e646f4bf50f917ae530abac904b1b2098821128d0",
+        "replay": "replaying Density"
+      },
+      {
+        "name": "Masks",
+        "sha256": "59fff399080912c04187fe4590d4554535286208ac17d4154844a6e16435cc7f",
+        "replay": "replaying Masks"
+      },
+      {
+        "name": "Distinct",
+        "sha256": "e60e88eb60111da7b3db0c81abd71cd43cf341afba2caedafce10be9cacb0ce5",
+        "replay": "replaying Distinct"
+      },
+      {
+        "name": "Rigid",
+        "sha256": "b2ba0019b4daa4d535f253e7f7025eca44f5adaa44f5aea003a5ba64f6fc8962",
+        "replay": "replaying Rigid"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "e692594af431b82ae5544b8183612dc3cb9daeaf2dad5131a379e94f4b00357c",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Free.Rigid.rigidity",
+    "statement": "NumberCube.Free.Rigid.rigidity.{u_1} {n : ℕ} {A : Type u_1} [AddCommMonoid A] [DecidableEq A]\n  (C : NumberCube.Free.Array3 A n) (he : NumberCube.Free.Distinct C)\n  (h : 4 * NumberCube.Free.support C + 2 = 6 * n ^ 2) :\n  (∀ (p : NumberCube.Free.Rigid.Point n),\n      NumberCube.Free.Rigid.atCell C p ≠ 0 →\n        ∃ l t,\n          NumberCube.Free.Rigid.onLine l t = p ∧\n            NumberCube.Free.line C l = NumberCube.Free.Rigid.atCell C p ∧\n              ∀ (j : Fin n), j ≠ t → NumberCube.Free.Rigid.atCell C (NumberCube.Free.Rigid.onLine l j) = 0) ∧\n    ∀ (p q : NumberCube.Free.Rigid.Point n),\n      NumberCube.Free.Rigid.atCell C p ≠ 0 → NumberCube.Free.Rigid.atCell C p = NumberCube.Free.Rigid.atCell C q → p = q",
+    "statement_sha256": "12153ae7ba65f8677bbbd33b500049ec653ddb12315ca09af081c0a5ba340b32",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 72.582,
+  "indexed": true,
+  "library_id": 71,
+  "reviewed_source_bytes": 35824,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

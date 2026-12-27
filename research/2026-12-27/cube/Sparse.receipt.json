@@ -1,0 +1,56 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Tiles",
+        "sha256": "e6c58826c812a47fb7dd1de62b95ec7c21dbbc6bed383492b1cd3db79bad28cd",
+        "replay": "replaying Tiles"
+      },
+      {
+        "name": "Cube",
+        "sha256": "d45db8817b17b384000c19341e24d6e2721c81c8a93520cb2dba8808a84387bc",
+        "replay": "replaying Cube"
+      },
+      {
+        "name": "Density",
+        "sha256": "caee14ce7d88ee47f435dd5e646f4bf50f917ae530abac904b1b2098821128d0",
+        "replay": "replaying Density"
+      },
+      {
+        "name": "Packed",
+        "sha256": "da5e57934e1cbadef4a07ae323e5930844761892ac6bb4e07a665a8df2dbbe8f",
+        "replay": "replaying Packed"
+      },
+      {
+        "name": "Sparse",
+        "sha256": "4834b013fb6dacfbb90f071e2a45430b4f52bf7553ea4a8af9c464276999d363",
+        "replay": "replaying Sparse"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "935e4688660157e9415aae3496fce880d64e84b3ad4c48ea3bccf68d12a6848c",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.bounds",
+    "statement": "NumberCube.bounds :\n  (∀ (n : ℕ) (C : NumberCube.Box n), NumberCube.Exact C → 6 * n ^ 2 ≤ 4 * NumberCube.support C + 2) ∧\n    ∀ (n : ℕ), 6 ≤ n → ∃ C, NumberCube.Exact C ∧ NumberCube.support C + n * (n / 3) < 2 * n ^ 2",
+    "statement_sha256": "f753a150e539b207b4b2cc38ed8c55d0a3a2910e9533909381f7b6130a362735",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 52.138,
+  "indexed": true,
+  "library_id": 61,
+  "reviewed_source_bytes": 24264,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

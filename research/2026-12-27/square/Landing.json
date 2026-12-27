@@ -1,0 +1,27 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Square",
+      "sha256": "1b839692c5586b3cbb5b3382f5df6503a8b83bb2620674103dffea8d394ade07"
+    },
+    {
+      "name": "Reduction",
+      "sha256": "81de2eec43a42dad6c393d97e52aa658eb29f851fe16fd96292874146c29c9fe"
+    },
+    {
+      "name": "Stronger",
+      "sha256": "b5260c0870a266eafff6e87d15dbd6557b03e03c27e247a2a60359980a9ae773"
+    },
+    {
+      "name": "Runs",
+      "sha256": "90e382eb2cb42b9c1b4b53bcff64dd16317cd23024cb174ae7e12141609c4aea"
+    },
+    {
+      "name": "Landing",
+      "sha256": "b04a072a61073f5f91ceab390cfa6feb3d52ff2250e1968cb9ca284da45464db"
+    }
+  ],
+  "theorem": "NextSquare.reduced_interrupted",
+  "statement_sha256": "ccbeeb27b858be884ed44cc43c4e63f95a33e3a168a03a35f36c826521115338"
+}

@@ -1,0 +1,22 @@
+{
+  "initial/direct": {
+    "source": "dc9794540ab4226644006eb5f4ee110b3110b4600d147836e33f5b0cda3e35b8",
+    "binary": "51c1e3a56665c5047540366725f0e511bfd41e4c63a73ebacbf98c58fc89409e",
+    "block": 100000000
+  },
+  "extended/direct": {
+    "source": "1da0473015f541dc73197b6ef80914fe554ec64d8916d627af8cb46d5b864f45",
+    "binary": "c4a1e280b2a1f8c911def082fabed0ab1fa14393efa56b9c87a75459180d597d",
+    "block": 100000000
+  },
+  "initial/reverse": {
+    "source": "63ccb8e08fccab5925de5ecac482039ca113939c563bfb56a01eff332c37a07b",
+    "binary": "14cb4bfc21463dbd027ab623880b8b3c74958c819f7a13367c26a5c5f3c281a3",
+    "block": 100000000
+  },
+  "extended/reverse": {
+    "source": "24d0c661fc0f97a64da931aa26ea0ffb2b0fe6c3076ff785f40da6d6a4a637d1",
+    "binary": "bf0c659c6c0f5526fec61f17cbf79dc7760204bf4753a2cab7ae341522a74059",
+    "block": 100000000
+  }
+}

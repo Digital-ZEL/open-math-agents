@@ -1,0 +1,22 @@
+{
+  "candidate": "proofs/oeis-a327035.lean",
+  "sha256": "ea02aff0445984b63ccde38fef825d351b1a8f110a934e176f5abf7eefa4a707",
+  "bytes": 5162,
+  "lines": 140,
+  "forbidden_tokens": {
+    "sorry": false,
+    "admit": false,
+    "native_decide": false
+  },
+  "verdict": {
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "file": "proofs/oeis-a327035.lean",
+    "theorem": "OMA.solution",
+    "target": "type_of% @OMA.S_oeis_a327035.main"
+  },
+  "ok": true,
+  "errors": [],
+  "statement_sha256": "dba2f22fc2cbaa31042efd89d4c801a4693225064959b5f885369b16a51a9778",
+  "scope": "local check against PR 331001 proposed statement"
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "FourTerms",
+      "sha256": "17edde271ac55f356e59661e7316fda6d1f43f19195d66c735887ae1bd2c5ba8"
+    }
+  ],
+  "theorem": "FourTerms.sequence",
+  "statement_sha256": "00ecd58b47424f93b76f73e50b779c709174ef1e610a481ec93552a42953cfba"
+}

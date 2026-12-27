@@ -1,0 +1,4 @@
+Levin: 494 cases at 7..500. Equality only at 7. Fails at 6.
+OEIS: 10001 source terms matched the formula.
+FourTerms: 9998 windows. Normalized table SHA-256 56357e664fd7b85d135df7dc858d4dc0eb3ae94cfe2fb9eee654660842ca645f
+OddChain: 55987 lists including empty. 96 accepted and forward-verified.

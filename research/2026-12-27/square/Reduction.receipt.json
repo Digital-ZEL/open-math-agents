@@ -1,0 +1,41 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Square",
+        "sha256": "1b839692c5586b3cbb5b3382f5df6503a8b83bb2620674103dffea8d394ade07",
+        "replay": "replaying Square"
+      },
+      {
+        "name": "Reduction",
+        "sha256": "81de2eec43a42dad6c393d97e52aa658eb29f851fe16fd96292874146c29c9fe",
+        "replay": "replaying Reduction"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "33cd3eb7a8415f8910907cdef413e9e75c205cf05ca1214c2017583547b91cf7",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NextSquare.reduction",
+    "statement": "NextSquare.reduction :\n  (∀ (x : ℕ), 1 ≤ x → ∃ i, NextSquare.f^[i] x = 1 ∨ NextSquare.f^[i] x = 11) ↔\n    ∀ (x : ℕ),\n      5 ≤ x.sqrt →\n        x % 2 = 1 →\n          x.sqrt % 2 = 1 →\n            (NextSquare.f x).sqrt % 2 = 1 →\n              ∃ i,\n                0 < NextSquare.f^[i] x ∧ NextSquare.f^[i] x < x.sqrt ^ 2 ∨\n                  x < NextSquare.f^[i] x ∧ NextSquare.f^[i] x < (x.sqrt + 2) ^ 2",
+    "statement_sha256": "0d67196561529940ae80622bc5aee52e48051001cfe231ed43aa10e6e3082add",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 18.7,
+  "indexed": true,
+  "library_id": 59,
+  "reviewed_source_bytes": 8960,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

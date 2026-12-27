@@ -1,0 +1,110 @@
+{
+  "through": 500000000000,
+  "odd_root": 125000077356,
+  "two_odd_roots": 62499919194,
+  "h2": 42298381334,
+  "covered": 11048566914,
+  "interrupted": 31249814420,
+  "by_k": [
+    {
+      "k": 2,
+      "covered": 7365668697,
+      "interrupted": 7365672161
+    },
+    {
+      "k": 3,
+      "covered": 1947084971,
+      "interrupted": 5841096795
+    },
+    {
+      "k": 4,
+      "covered": 1400998825,
+      "interrupted": 9806840607
+    },
+    {
+      "k": 5,
+      "covered": 229586038,
+      "interrupted": 3443797040
+    },
+    {
+      "k": 6,
+      "covered": 81870720,
+      "interrupted": 2537906628
+    },
+    {
+      "k": 7,
+      "covered": 17167681,
+      "interrupted": 1081566955
+    },
+    {
+      "k": 8,
+      "covered": 4688298,
+      "interrupted": 595367068
+    },
+    {
+      "k": 9,
+      "covered": 1120525,
+      "interrupted": 285740597
+    },
+    {
+      "k": 10,
+      "covered": 286450,
+      "interrupted": 146402116
+    },
+    {
+      "k": 11,
+      "covered": 70799,
+      "interrupted": 72420349
+    },
+    {
+      "k": 12,
+      "covered": 17944,
+      "interrupted": 36664740
+    },
+    {
+      "k": 13,
+      "covered": 4476,
+      "interrupted": 18220552
+    },
+    {
+      "k": 14,
+      "covered": 1122,
+      "interrupted": 9220096
+    },
+    {
+      "k": 15,
+      "covered": 282,
+      "interrupted": 4551604
+    },
+    {
+      "k": 16,
+      "covered": 70,
+      "interrupted": 2199066
+    },
+    {
+      "k": 17,
+      "covered": 13,
+      "interrupted": 1311967
+    },
+    {
+      "k": 18,
+      "covered": 2,
+      "interrupted": 311262
+    },
+    {
+      "k": 19,
+      "covered": 1,
+      "interrupted": 322727
+    },
+    {
+      "k": 20,
+      "covered": 0,
+      "interrupted": 161566
+    },
+    {
+      "k": 21,
+      "covered": 0,
+      "interrupted": 40524
+    }
+  ]
+}

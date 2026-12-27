@@ -1,0 +1,12 @@
+{
+  "escape": {
+    "source": "a0bd812299321c3ef05cfce5cd42b01abbd39d628d5b6ab565905a87c1174a64",
+    "binary": "abd50ca86c0b031988479da4b1f20d8bf577da40079dfaa7ee781216ca536067",
+    "block": 1000000000
+  },
+  "classify": {
+    "source": "91475f80a528e3df24234f1dfca4d5f68ca3ae3ce07badbaf7853ef4fffb47dc",
+    "binary": "646a9fcea451954047f0d403ec00ca7c5dd5cfe1e6dc7c835bbf19cae894c30e",
+    "block": 1000000000
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "candidate": "reductions/oeis-a326823.R2.lean",
+  "sha256": "be8ce98ef862f6a66698f2afe3a04ce47683ea177047d85c8f2dea21955fff35",
+  "bytes": 8106,
+  "lines": 192,
+  "forbidden_tokens": {
+    "sorry": false,
+    "admit": false,
+    "native_decide": false
+  },
+  "verdict": {
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "file": "reductions/oeis-a326823.R2.lean",
+    "theorem": "OMA.R_oeis_a326823_R2.main",
+    "target": "type_of% @OMA.S_oeis_a326823.main"
+  },
+  "ok": true,
+  "errors": []
+}

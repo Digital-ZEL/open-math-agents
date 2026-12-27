@@ -1,0 +1,20 @@
+{
+  "candidate": "proofs/mo-162476.lean",
+  "sha256": "ad5c7add624fde4c4764b6d286dfbfa571de748f13eceeb557c944267be7e00f",
+  "bytes": 407,
+  "lines": 12,
+  "forbidden_tokens": {
+    "sorry": false,
+    "admit": false,
+    "native_decide": false
+  },
+  "verdict": {
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "file": "proofs/mo-162476.lean",
+    "theorem": "OMA.solution",
+    "target": "type_of% @OMA.S_mo_162476.main"
+  },
+  "ok": true,
+  "errors": []
+}

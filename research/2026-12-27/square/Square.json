@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Square",
+      "sha256": "1b839692c5586b3cbb5b3382f5df6503a8b83bb2620674103dffea8d394ade07"
+    }
+  ],
+  "theorem": "NextSquare.first_drop",
+  "statement_sha256": "1560657ff43d62319a3950a0d316c5412d1831036f6d03a4dcfc73e4d91f0530"
+}

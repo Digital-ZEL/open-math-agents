@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Levin",
+        "sha256": "c951e5583e1e25165f2c22e42582d51a974ac458b6a7217c7497ff056b1c2014",
+        "replay": "replaying Levin"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "518c5c43211631bf89e8bc2d74f831146e25d8f2e733f4fb8fea318338b038e3",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Levin.all_sizes",
+    "statement": "Levin.all_sizes (n : ℕ) (hn : 7 ≤ n) :\n  ((2 * Levin.E (n / 3) fun k => (n - 1 - 2 * k).choose k) ≥ Levin.E (n / 3) fun k => (n - 2 * k).choose k) ∧\n    (((2 * Levin.E (n / 3) fun k => (n - 1 - 2 * k).choose k) = Levin.E (n / 3) fun k => (n - 2 * k).choose k) ↔ n = 7)",
+    "statement_sha256": "e674e62cb5946eb44493b48ad4145e45927554b71d8a24a9ea83bf684b38032c",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 11.566,
+  "indexed": true,
+  "library_id": 51,
+  "reviewed_source_bytes": 9433,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

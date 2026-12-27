@@ -1,0 +1,56 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Square",
+        "sha256": "1b839692c5586b3cbb5b3382f5df6503a8b83bb2620674103dffea8d394ade07",
+        "replay": "replaying Square"
+      },
+      {
+        "name": "Reduction",
+        "sha256": "81de2eec43a42dad6c393d97e52aa658eb29f851fe16fd96292874146c29c9fe",
+        "replay": "replaying Reduction"
+      },
+      {
+        "name": "Stronger",
+        "sha256": "b5260c0870a266eafff6e87d15dbd6557b03e03c27e247a2a60359980a9ae773",
+        "replay": "replaying Stronger"
+      },
+      {
+        "name": "Runs",
+        "sha256": "90e382eb2cb42b9c1b4b53bcff64dd16317cd23024cb174ae7e12141609c4aea",
+        "replay": "replaying Runs"
+      },
+      {
+        "name": "Landing",
+        "sha256": "b04a072a61073f5f91ceab390cfa6feb3d52ff2250e1968cb9ca284da45464db",
+        "replay": "replaying Landing"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "d3e659de18fa60473c02897b22ab4c7e20f35a8cc132ffa3e8dc1c8a9d0ff1fb",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NextSquare.reduced_interrupted",
+    "statement": "NextSquare.reduced_interrupted :\n  (∀ (x : ℕ), 1 ≤ x → ∃ i, NextSquare.f^[i] x = 1 ∨ NextSquare.f^[i] x = 11) ↔\n    ∀ (x : ℕ),\n      5 ≤ x.sqrt →\n        x % 2 = 1 →\n          x.sqrt % 2 = 1 →\n            (NextSquare.f x).sqrt % 2 = 1 →\n              (∀ (m : ℕ), 0 < m → m < x → NextSquare.f m ≠ x) →\n                NextSquare.Interrupted x →\n                  ∃ i,\n                    0 < NextSquare.f^[i] x ∧ NextSquare.f^[i] x < x.sqrt ^ 2 ∨\n                      x < NextSquare.f^[i] x ∧ NextSquare.f^[i] x < (x.sqrt + 2) ^ 2",
+    "statement_sha256": "ccbeeb27b858be884ed44cc43c4e63f95a33e3a168a03a35f36c826521115338",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 32.0,
+  "indexed": true,
+  "library_id": 66,
+  "reviewed_source_bytes": 22953,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

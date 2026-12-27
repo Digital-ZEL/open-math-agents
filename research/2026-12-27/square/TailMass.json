@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "TailMass",
+      "sha256": "20800e8ff0b7410a2776cc124bcaba682cd4db0974f9c31d861122c64c7ba2ce"
+    }
+  ],
+  "theorem": "NextSquare.Areas.residual_mass",
+  "statement_sha256": "26686546c0e7e11884ba171f91dc0532d294e12cee8b1ccc204505f6f7e28f2d"
+}
