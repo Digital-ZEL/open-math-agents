@@ -1,0 +1,15 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Joining",
+      "sha256": "84f9f261c87041e1cba90785fb488a16f32c2a93eb093861e47b3f3cda7c7c74"
+    },
+    {
+      "name": "Recipe",
+      "sha256": "ae7a4f9180492b02838c662901783b75de7395110a21d5bb540fde15dbacdf23"
+    }
+  ],
+  "theorem": "NumberCube.odd_parameters",
+  "statement_sha256": "d5c5afd1c1087b8ebe752779ce4a2a0aa48d3db407dd2f8ba72cec6a103ff8f8"
+}

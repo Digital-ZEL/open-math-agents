@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Families",
+      "sha256": "e2046c7ef790ea053ec95ed43db482e87e996c434b152d028b10d3ea5aa3da55"
+    }
+  ],
+  "theorem": "NumberCube.OddLabels.all_labels",
+  "statement_sha256": "8bb061a65fcd0c1bb6d03dd23f8c4e5420c9769defbc139ff76ec422ab9bd1d2"
+}

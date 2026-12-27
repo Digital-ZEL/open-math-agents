@@ -1,0 +1,35 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Interval",
+        "sha256": "8d01928396c8b49769adcc4f91f9357f5a858207d2d9569abbb3e987994e03c8",
+        "replay": "replaying Interval"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "1cd752b3517018031aea51701c6779ae742ab3b2a6ae3479d41c1eceae7b7762",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.OddLabels.fill",
+    "statement": "NumberCube.OddLabels.fill (p : NumberCube.OddLabels.Pattern) (j : ℕ) (h : NumberCube.OddLabels.Fits p j) (Q k : ℕ)\n  (lo : 1 ≤ k) (hi : k ≤ 12 * Q + 74 + 24 * j) : NumberCube.OddLabels.Attained p Q k",
+    "statement_sha256": "ac7813f003089db2888850011594323fa7d317a6d44224a44faf609a51e6ab6a",
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 142.349,
+  "indexed": true,
+  "library_id": 90,
+  "reviewed_source_bytes": 5727,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,66 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Tiles",
+        "sha256": "e6c58826c812a47fb7dd1de62b95ec7c21dbbc6bed383492b1cd3db79bad28cd",
+        "replay": "replaying Tiles"
+      },
+      {
+        "name": "Cube",
+        "sha256": "d45db8817b17b384000c19341e24d6e2721c81c8a93520cb2dba8808a84387bc",
+        "replay": "replaying Cube"
+      },
+      {
+        "name": "Density",
+        "sha256": "caee14ce7d88ee47f435dd5e646f4bf50f917ae530abac904b1b2098821128d0",
+        "replay": "replaying Density"
+      },
+      {
+        "name": "Masks",
+        "sha256": "59fff399080912c04187fe4590d4554535286208ac17d4154844a6e16435cc7f",
+        "replay": "replaying Masks"
+      },
+      {
+        "name": "Distinct",
+        "sha256": "e60e88eb60111da7b3db0c81abd71cd43cf341afba2caedafce10be9cacb0ce5",
+        "replay": "replaying Distinct"
+      },
+      {
+        "name": "Sparse",
+        "sha256": "903e55c8ba7761e271ec89136553afc012a8a4ae59111c84a15c9b7e7ff65b95",
+        "replay": "replaying Sparse"
+      },
+      {
+        "name": "Packed",
+        "sha256": "a9b0cf654303f22e881518b4de3b5dd2646607eec1d9219e79474fcfae030634",
+        "replay": "replaying Packed"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "c625dc5ccb9e38bab3f9cff78a31b586f1df18962c77debcdf90274860e1bbf4",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Sparse.certified",
+    "statement": "NumberCube.Sparse.certified (n s : ℕ) [NeZero n] [NeZero s] (D : NumberCube.Sparse.Data) (d : ℕ)\n  (h : NumberCube.Sparse.check n s D d = true) (hs : s = if n = 3 then 14 else (6 * n ^ 2 + 1) / 4) :\n  NumberCube.Exact (NumberCube.Sparse.build (NumberCube.Sparse.points n s D)) ∧\n    NumberCube.support (NumberCube.Sparse.build (NumberCube.Sparse.points n s D)) = s",
+    "statement_sha256": "c531b69ad4dc09ff50d1ed02279ffd66a680f0240312615627f4dd8133bebd9d",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 108.681,
+  "indexed": true,
+  "library_id": 84,
+  "reviewed_source_bytes": 39177,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

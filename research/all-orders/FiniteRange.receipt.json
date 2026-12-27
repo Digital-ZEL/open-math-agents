@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "FiniteRange",
+        "sha256": "87b40baf7a4362154737756271244beb74cade4f6617a1e23c7d385a4a500698",
+        "replay": "replaying FiniteRange"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "bc52a1f7010526bd64ef09a69541f28f33172e6419a124ed9aad100f454a7f2c",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.sharp_finite",
+    "statement": "NumberCube.sharp_finite (n : ℕ) (lo : 2 ≤ n) (hi : n ≤ 46 ∨ n % 2 = 0) :\n  (∃ C, NumberCube.Exact C ∧ NumberCube.support C = if n = 3 then 14 else (6 * n ^ 2 + 1) / 4) ∧\n    ∀ (C : NumberCube.Free.Array3 ℤ n),\n      NumberCube.Free.Distinct C → (if n = 3 then 14 else (6 * n ^ 2 + 1) / 4) ≤ NumberCube.Free.support C",
+    "statement_sha256": "5c862039e5d96d836d43b66d68b93786ab0cc35140162b94d50287119aacf740",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 11.88,
+  "indexed": true,
+  "library_id": 92,
+  "reviewed_source_bytes": 1923,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

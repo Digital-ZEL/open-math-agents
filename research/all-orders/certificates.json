@@ -1,0 +1,219 @@
+[
+  {
+    "order": 3,
+    "support": 14,
+    "lines": 27,
+    "largest_sum": 26,
+    "total_entries": 117
+  },
+  {
+    "order": 5,
+    "support": 37,
+    "lines": 75,
+    "largest_sum": 74,
+    "total_entries": 925
+  },
+  {
+    "order": 7,
+    "support": 73,
+    "lines": 147,
+    "largest_sum": 146,
+    "total_entries": 3577
+  },
+  {
+    "order": 9,
+    "support": 121,
+    "lines": 243,
+    "largest_sum": 242,
+    "total_entries": 9801
+  },
+  {
+    "order": 11,
+    "support": 181,
+    "lines": 363,
+    "largest_sum": 362,
+    "total_entries": 21901
+  },
+  {
+    "order": 13,
+    "support": 253,
+    "lines": 507,
+    "largest_sum": 506,
+    "total_entries": 42757
+  },
+  {
+    "order": 15,
+    "support": 337,
+    "lines": 675,
+    "largest_sum": 674,
+    "total_entries": 75825
+  },
+  {
+    "order": 17,
+    "support": 433,
+    "lines": 867,
+    "largest_sum": 866,
+    "total_entries": 125137
+  },
+  {
+    "order": 19,
+    "support": 541,
+    "lines": 1083,
+    "largest_sum": 1082,
+    "total_entries": 195301
+  },
+  {
+    "order": 21,
+    "support": 661,
+    "lines": 1323,
+    "largest_sum": 1322,
+    "total_entries": 291501
+  },
+  {
+    "order": 23,
+    "support": 793,
+    "lines": 1587,
+    "largest_sum": 1586,
+    "total_entries": 419497
+  },
+  {
+    "order": 25,
+    "support": 937,
+    "lines": 1875,
+    "largest_sum": 1874,
+    "total_entries": 585625
+  },
+  {
+    "order": 27,
+    "support": 1093,
+    "lines": 2187,
+    "largest_sum": 2186,
+    "total_entries": 796797
+  },
+  {
+    "order": 29,
+    "support": 1261,
+    "lines": 2523,
+    "largest_sum": 2522,
+    "total_entries": 1060501
+  },
+  {
+    "order": 31,
+    "support": 1441,
+    "lines": 2883,
+    "largest_sum": 2882,
+    "total_entries": 1384801
+  },
+  {
+    "order": 33,
+    "support": 1633,
+    "lines": 3267,
+    "largest_sum": 3266,
+    "total_entries": 1778337
+  },
+  {
+    "order": 35,
+    "support": 1837,
+    "lines": 3675,
+    "largest_sum": 3674,
+    "total_entries": 2250325
+  },
+  {
+    "order": 37,
+    "support": 2053,
+    "lines": 4107,
+    "largest_sum": 4106,
+    "total_entries": 2810557
+  },
+  {
+    "order": 39,
+    "support": 2281,
+    "lines": 4563,
+    "largest_sum": 4562,
+    "total_entries": 3469401
+  },
+  {
+    "order": 41,
+    "support": 2521,
+    "lines": 5043,
+    "largest_sum": 5042,
+    "total_entries": 4237801
+  },
+  {
+    "order": 43,
+    "support": 2773,
+    "lines": 5547,
+    "largest_sum": 5546,
+    "total_entries": 5127277
+  },
+  {
+    "order": 45,
+    "support": 3037,
+    "lines": 6075,
+    "largest_sum": 6074,
+    "total_entries": 6149925
+  },
+  {
+    "order": 47,
+    "support": 3313,
+    "lines": 6627,
+    "largest_sum": 6626,
+    "total_entries": 7318417
+  },
+  {
+    "order": 49,
+    "support": 3601,
+    "lines": 7203,
+    "largest_sum": 7202,
+    "total_entries": 8646001
+  },
+  {
+    "order": 51,
+    "support": 3901,
+    "lines": 7803,
+    "largest_sum": 7802,
+    "total_entries": 10146501
+  },
+  {
+    "order": 53,
+    "support": 4213,
+    "lines": 8427,
+    "largest_sum": 8426,
+    "total_entries": 11834317
+  },
+  {
+    "order": 55,
+    "support": 4537,
+    "lines": 9075,
+    "largest_sum": 9074,
+    "total_entries": 13724425
+  },
+  {
+    "order": 57,
+    "support": 4873,
+    "lines": 9747,
+    "largest_sum": 9746,
+    "total_entries": 15832377
+  },
+  {
+    "order": 59,
+    "support": 5221,
+    "lines": 10443,
+    "largest_sum": 10442,
+    "total_entries": 18174301
+  },
+  {
+    "order": 61,
+    "support": 5581,
+    "lines": 11163,
+    "largest_sum": 11162,
+    "total_entries": 20766901
+  },
+  {
+    "order": 63,
+    "support": 5953,
+    "lines": 11907,
+    "largest_sum": 11906,
+    "total_entries": 23627457
+  }
+]

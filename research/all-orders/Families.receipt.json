@@ -1,0 +1,35 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Families",
+        "sha256": "e2046c7ef790ea053ec95ed43db482e87e996c434b152d028b10d3ea5aa3da55",
+        "replay": "replaying Families"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "4fbdb633f36072745c2014c1042158bbd181f7fa612fedbec69960b49f299f16",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.OddLabels.all_labels",
+    "statement": "NumberCube.OddLabels.all_labels (j Q : ℕ) (hj : j ≤ 9) :\n  List.map List.length (NumberCube.OddLabels.family j).rows = [22, 15] ++ List.replicate (3 * j) 4 ∧\n    ∀ (k : ℕ), 1 ≤ k → k ≤ 12 * Q + 74 + 24 * j → NumberCube.OddLabels.Attained (NumberCube.OddLabels.family j) Q k",
+    "statement_sha256": "8bb061a65fcd0c1bb6d03dd23f8c4e5420c9769defbc139ff76ec422ab9bd1d2",
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 77.586,
+  "indexed": true,
+  "library_id": 91,
+  "reviewed_source_bytes": 8980,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

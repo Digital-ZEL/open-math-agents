@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "FiniteRange",
+      "sha256": "87b40baf7a4362154737756271244beb74cade4f6617a1e23c7d385a4a500698"
+    }
+  ],
+  "theorem": "NumberCube.sharp_finite",
+  "statement_sha256": "5c862039e5d96d836d43b66d68b93786ab0cc35140162b94d50287119aacf740"
+}

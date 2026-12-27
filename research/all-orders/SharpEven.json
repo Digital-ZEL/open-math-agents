@@ -1,0 +1,35 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Tiles",
+      "sha256": "e6c58826c812a47fb7dd1de62b95ec7c21dbbc6bed383492b1cd3db79bad28cd"
+    },
+    {
+      "name": "Cube",
+      "sha256": "d45db8817b17b384000c19341e24d6e2721c81c8a93520cb2dba8808a84387bc"
+    },
+    {
+      "name": "Density",
+      "sha256": "caee14ce7d88ee47f435dd5e646f4bf50f917ae530abac904b1b2098821128d0"
+    },
+    {
+      "name": "Masks",
+      "sha256": "59fff399080912c04187fe4590d4554535286208ac17d4154844a6e16435cc7f"
+    },
+    {
+      "name": "Distinct",
+      "sha256": "e60e88eb60111da7b3db0c81abd71cd43cf341afba2caedafce10be9cacb0ce5"
+    },
+    {
+      "name": "Affine",
+      "sha256": "3c3e8efbf6f74f53d46f269dac6ea3bc5f3219d9cf36d9b6ba9db3348b3c0cdd"
+    },
+    {
+      "name": "SharpEven",
+      "sha256": "c524246b9e2c8721aadc4ef1ea84ac9c89c82a51a909893605cef47453c62b08"
+    }
+  ],
+  "theorem": "NumberCube.Affine.optimum",
+  "statement_sha256": "e8177485f7ff7e50cd979ab668e0800dacb73275fdf2f5daf391dd9568a30432"
+}

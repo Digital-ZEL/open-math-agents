@@ -1,0 +1,51 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Case39",
+        "sha256": "dff3ec10b985db9004b4d1eef18a57dc4ae27f594d6d3a6ee17bcb172d1df56d",
+        "replay": "replaying Case39"
+      },
+      {
+        "name": "Case41",
+        "sha256": "49089917385010986b755c3a31c660487215412a3108b225a2ae49a2642533bd",
+        "replay": "replaying Case41"
+      },
+      {
+        "name": "Case43",
+        "sha256": "c5d74cc3484730e2af2c728a21603a06e03ac6640e5fbaf74c12e4bd3ceb14b0",
+        "replay": "replaying Case43"
+      },
+      {
+        "name": "Case45",
+        "sha256": "6f061a69b913c478f09df5d36e3c8e334265a7ef47dbde7b13044e5f16558e95",
+        "replay": "replaying Case45"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "5189da3a623223370f3cacbd2be6cb8bef3f246020c2a4774f20807dda2c5aea",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Sparse.verified45",
+    "statement": "NumberCube.Sparse.verified45 :\n  NumberCube.Exact (NumberCube.Sparse.build (NumberCube.Sparse.points 45 3037 NumberCube.Sparse.data45)) ∧\n    NumberCube.support (NumberCube.Sparse.build (NumberCube.Sparse.points 45 3037 NumberCube.Sparse.data45)) = 3037",
+    "statement_sha256": "798e2b327cced09d08633986a10ca373e79da9fa8afc4f56deeab3a1c32b5877",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 124.644,
+  "indexed": true,
+  "library_id": 88,
+  "reviewed_source_bytes": 415521,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
