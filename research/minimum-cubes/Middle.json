@@ -1,0 +1,39 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Tiles",
+      "sha256": "e6c58826c812a47fb7dd1de62b95ec7c21dbbc6bed383492b1cd3db79bad28cd"
+    },
+    {
+      "name": "Cube",
+      "sha256": "d45db8817b17b384000c19341e24d6e2721c81c8a93520cb2dba8808a84387bc"
+    },
+    {
+      "name": "Density",
+      "sha256": "caee14ce7d88ee47f435dd5e646f4bf50f917ae530abac904b1b2098821128d0"
+    },
+    {
+      "name": "Masks",
+      "sha256": "59fff399080912c04187fe4590d4554535286208ac17d4154844a6e16435cc7f"
+    },
+    {
+      "name": "Distinct",
+      "sha256": "e60e88eb60111da7b3db0c81abd71cd43cf341afba2caedafce10be9cacb0ce5"
+    },
+    {
+      "name": "Order17",
+      "sha256": "4d3f09d8a687a0b824dfb10d5a5abe6ea62592c6858f0b544a2ae7f20275cc22"
+    },
+    {
+      "name": "Order19",
+      "sha256": "fe59b26d9ec52e97f4e06b1146d4ceb5285767697f0b3600a1fe22ea4ed526af"
+    },
+    {
+      "name": "Middle",
+      "sha256": "d8493592e6b3805cb1c490de6ec9d0bd26870c4a46adab5692c43d8ad1ae32e2"
+    }
+  ],
+  "theorem": "NumberCube.middle",
+  "statement_sha256": "83655a841882359afe569229d05fa0c8246fb06da6414cb76cd50d92ba8a66d2"
+}

@@ -1,0 +1,135 @@
+[
+  {
+    "order": 3,
+    "support": 14,
+    "lines": 27,
+    "largest_sum": 26,
+    "total_entries": 117
+  },
+  {
+    "order": 5,
+    "support": 37,
+    "lines": 75,
+    "largest_sum": 74,
+    "total_entries": 925
+  },
+  {
+    "order": 7,
+    "support": 73,
+    "lines": 147,
+    "largest_sum": 146,
+    "total_entries": 3577
+  },
+  {
+    "order": 9,
+    "support": 121,
+    "lines": 243,
+    "largest_sum": 242,
+    "total_entries": 9801
+  },
+  {
+    "order": 11,
+    "support": 181,
+    "lines": 363,
+    "largest_sum": 362,
+    "total_entries": 21901
+  },
+  {
+    "order": 13,
+    "support": 253,
+    "lines": 507,
+    "largest_sum": 506,
+    "total_entries": 42757
+  },
+  {
+    "order": 15,
+    "support": 337,
+    "lines": 675,
+    "largest_sum": 674,
+    "total_entries": 75825
+  },
+  {
+    "order": 17,
+    "support": 433,
+    "lines": 867,
+    "largest_sum": 866,
+    "total_entries": 125137
+  },
+  {
+    "order": 19,
+    "support": 541,
+    "lines": 1083,
+    "largest_sum": 1082,
+    "total_entries": 195301
+  },
+  {
+    "order": 21,
+    "support": 661,
+    "lines": 1323,
+    "largest_sum": 1322,
+    "total_entries": 291501
+  },
+  {
+    "order": 23,
+    "support": 793,
+    "lines": 1587,
+    "largest_sum": 1586,
+    "total_entries": 419497
+  },
+  {
+    "order": 25,
+    "support": 937,
+    "lines": 1875,
+    "largest_sum": 1874,
+    "total_entries": 585625
+  },
+  {
+    "order": 27,
+    "support": 1093,
+    "lines": 2187,
+    "largest_sum": 2186,
+    "total_entries": 796797
+  },
+  {
+    "order": 29,
+    "support": 1261,
+    "lines": 2523,
+    "largest_sum": 2522,
+    "total_entries": 1060501
+  },
+  {
+    "order": 31,
+    "support": 1441,
+    "lines": 2883,
+    "largest_sum": 2882,
+    "total_entries": 1384801
+  },
+  {
+    "order": 33,
+    "support": 1633,
+    "lines": 3267,
+    "largest_sum": 3266,
+    "total_entries": 1778337
+  },
+  {
+    "order": 35,
+    "support": 1837,
+    "lines": 3675,
+    "largest_sum": 3674,
+    "total_entries": 2250325
+  },
+  {
+    "order": 37,
+    "support": 2053,
+    "lines": 4107,
+    "largest_sum": 4106,
+    "total_entries": 2810557
+  },
+  {
+    "order": 39,
+    "support": 2281,
+    "lines": 4563,
+    "largest_sum": 4562,
+    "total_entries": 3469401
+  }
+]

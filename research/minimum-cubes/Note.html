@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Minimum support of a number cube</title>
+<style>
+@page{size:letter;margin:0}*{box-sizing:border-box}body{margin:0;background:#ebf0ec;color:#142e32;font:15.5px/1.47 system-ui,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+section{margin:20px auto;background:#fff;width:816px;height:1056px;position:relative;padding:42px 54px 40px;break-after:page}
+@media print{section{margin:0}}
+section:last-child{break-after:auto}header,footer{display:flex;align-items:center;justify-content:space-between;font-weight:680;text-transform:uppercase;color:#20655f;letter-spacing:1.2px;font-size:11px}
+header{border-bottom:2px solid #163536;padding-bottom:12px}
+footer{position:absolute;left:54px;right:54px;bottom:30px;border-top:1px solid #a8bdb8;padding-top:12px}
+h1,h2{font:normal 36px/1.08 Georgia,serif;letter-spacing:-.55px;color:#102f33;margin:24px 0 15px}
+h2{font-size:23px;margin:20px 0 9px;letter-spacing:-.25px}
+p{margin:10px 0}blockquote{background:#e9f3ef;border-left:4px solid #177263;padding:12px 16px;margin:14px 0;font-size:16px;line-height:1.5}blockquote p{margin:0}
+em{font:italic 1.06em Georgia,serif}strong{font-weight:680}a{color:#126354}code{font-size:.9em}table{border-collapse:collapse;width:100%;font-size:14px;margin:16px 0}
+td,th{text-align:left;padding:6px 10px;border-bottom:1px solid #d5dedc}th{background:#153e3c;color:white;font-weight:620}td:first-child{font-weight:610;color:#17594f}
+section:nth-child(2){font-size:15px;line-height:1.40}section:nth-child(2) h2{margin-top:14px}section:nth-child(2) td{padding-block:4px}section:nth-child(2) table{margin:12px 0}section:nth-child(2) blockquote{padding:10px 14px}
+</style><section><header><span>Digital-ZEL &nbsp; / &nbsp; Number cubes</span><span>Results</span></header><main><h1>The minimum support of a number cube</h1>
+<p>Place integers in an <em>n</em> × <em>n</em> × <em>n</em> cube. The <strong>support</strong> is the number of nonzero cells. Fixing two coordinates gives one line, so there are 3<em>n</em>² axis-parallel lines. How little support can distinguish all their sums?</p>
+<blockquote>
+<p><strong>Every even order.</strong> For <em>n</em> = 2<em>m</em> with <em>m</em> ≥ 1, exactly 6<em>m</em>² nonzero cells suffice to give the sums 0 through 3<em>n</em>² − 1 once each. Even allowing signed entries and arbitrary distinct sums cannot lower this minimum.</p>
+</blockquote>
+<p>For every order <em>n</em> ≥ 2, the minimum when gaps are allowed is 14 at <em>n</em> = 3 and ⌊(6<em>n</em>² + 1)/4⌋ otherwise. The construction can use nonnegative entries. We also attain these same minima with consecutive sums at every order from 2 to <strong>40</strong>. The unrestricted odd-order question with consecutive sums remains open in this work.</p>
+<h2>Why the bound holds</h2>
+<p>Write <em>s</em> for support and <em>u</em> for the number of lines with a single nonzero entry. At most one line can be empty. No cell is alone on two lines, since both sums would equal its value. Hence <em>u</em> ≤ <em>s</em>. Count incidences of nonzero cells and lines.</p>
+<blockquote>
+<p>3<em>s</em> ≥ <em>u</em> + 2(3<em>n</em>² − 1 − <em>u</em>) ≥ 6<em>n</em>² − 2 − <em>s</em>.</p>
+</blockquote>
+<p>This gives the claimed rounded bound. For <em>n</em> = 3, equality would force one empty line and 13 nonzero cells. Slice perpendicular to that line. In every layer all rows and columns must be occupied, and no cell can be alone in both its row and column. The only possible layer sizes are then 4, 4 and 5 in some order.</p>
+<p>Each cell alone in its row or column needs a companion at the same position in a different layer. The three layers together must cover at least eight positions. The nine possible four-cell patterns fail these conditions in combination with a five-cell layer. The file <code>Masks.lean</code> checks this finite obstruction, and <code>Distinct.lean</code> proves the resulting lower bound. The order-three data attain 14.</p>
+<h2>A worked example</h2>
+<p>Order 14 has 2,744 cells and 588 lines. The theorem needs only 294 nonzero cells. In the atlas, find sum <strong>586</strong>. The line at <em>x</em> = 13, <em>y</em> = 12 contains 243 and 343 at <em>z</em> = 10 and 11, with all other entries zero. Sum zero identifies the one empty line.</p></main><footer><span>27 December 2026</span><span>Research note &nbsp; · &nbsp; 01 / 04</span></footer></section><section><header><span>Digital-ZEL &nbsp; / &nbsp; Number cubes</span><span>Even orders</span></header><main><h1>Every even order, with consecutive sums</h1>
+<p>Split each axis into <em>m</em> pairs. For 0 ≤ <em>i</em>, <em>j</em> &lt; <em>m</em>, use the 2 × 2 × 2 block at pair indices (<em>i</em>, <em>j</em>, <em>i</em> + <em>j</em> mod <em>m</em>). Leave every other cell zero. Fixing any two pair indices determines the third uniquely, so each line reads exactly one local block.</p>
+<p>Set <em>q</em> = <em>m</em>² − 1. Number the blocks from 0 to <em>q</em> in row-major order. Read the eight entries of a block in binary coordinate order 000 to 111, with the last coordinate changing fastest.</p>
+<h2>One special block</h2>
+<p>Use the following eight values for block zero. This also gives the complete order-two solution when <em>q</em> = 0.</p>
+<blockquote>
+<p>[0, 1, 0, 6<em>q</em> + 6, 2<em>q</em> + 2, 3<em>q</em> + 2, 7<em>q</em> + 8, 2<em>q</em> + 3]</p>
+</blockquote>
+<p>Its twelve sums in increasing order are 0, 1, 2<em>q</em> + 2, 3<em>q</em> + 3, 5<em>q</em> + 4, 5<em>q</em> + 5, 6<em>q</em> + 6, 6<em>q</em> + 7, 7<em>q</em> + 8, 8<em>q</em> + 9, 9<em>q</em> + 10 and 9<em>q</em> + 11.</p>
+<h2>The other blocks fill precisely the gaps</h2>
+<p>In block <em>t</em> + 1, for 0 ≤ <em>t</em> &lt; <em>q</em>, let <em>A</em> = 2(<em>q</em> − <em>t</em>). Use</p>
+<blockquote>
+<p>[0, <em>A</em>, 8<em>q</em> + 10 + <em>t</em>, 2<em>q</em> + 3 + <em>t</em>, 4<em>q</em> + 4 + <em>t</em>, 6<em>q</em> + 8 + <em>t</em>, <em>A</em> + 1, 0].</p>
+</blockquote>
+<p>The six occupied cells form a cycle. Its values and adjacent pair sums give these disjoint intervals as <em>t</em> varies.</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Inclusive intervals</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Two small entries</td>
+<td>2 to 2<em>q</em> + 1</td>
+</tr>
+<tr>
+<td>Four larger entries</td>
+<td>2<em>q</em> + 3 to 3<em>q</em> + 2 &nbsp; · &nbsp; 4<em>q</em> + 4 to 5<em>q</em> + 3</td>
+</tr>
+<tr>
+<td></td>
+<td>6<em>q</em> + 8 to 7<em>q</em> + 7 &nbsp; · &nbsp; 8<em>q</em> + 10 to 9<em>q</em> + 9</td>
+</tr>
+<tr>
+<td>Four mixed sums</td>
+<td>3<em>q</em> + 4 to 4<em>q</em> + 3 &nbsp; · &nbsp; 5<em>q</em> + 6 to 6<em>q</em> + 5</td>
+</tr>
+<tr>
+<td></td>
+<td>7<em>q</em> + 9 to 8<em>q</em> + 8 &nbsp; · &nbsp; 9<em>q</em> + 12 to 10<em>q</em> + 11</td>
+</tr>
+<tr>
+<td>Two large sums</td>
+<td>10<em>q</em> + 12 to 12<em>q</em> + 11, alternating parity</td>
+</tr>
+</tbody>
+</table>
+<p>Together with the special sums these give exactly 0 through 12<em>q</em> + 11 = 3<em>n</em>² − 1. Every block has six nonzero entries. The complete theorem is <code>NumberCube.Affine.optimum</code> in <code>SharpEven.lean</code>.</p></main><footer><span>27 December 2026</span><span>Research note &nbsp; · &nbsp; 02 / 04</span></footer></section><section><header><span>Digital-ZEL &nbsp; / &nbsp; Number cubes</span><span>Odd orders</span></header><main><h1>Odd orders, allowing gaps</h1>
+<p>For orders 3, 5, 7 and 9 use the supplied finite examples. For larger odd orders put <em>n</em> = 2<em>q</em> + 5 with <em>q</em> ≥ 3. On each axis keep the first five positions as a core. Divide the remaining positions into <em>q</em> outer pairs, numbered modulo <em>q</em>. Inside the 5³ core use the 37 marked positions in <code>shape5.json</code>, arranged in cycles of lengths 22 and 15. Among the 75 core lines, one is empty. Each point lies alone on one line, and the two-cell lines join precisely the listed neighbors.</p>
+<h2>Partition the lines</h2>
+<p>For <em>d</em> = 0 through <em>q</em> − 4, let <em>p</em> equal 2<em>d</em> if 2<em>d</em> &lt; <em>q</em>, and 2<em>d</em> − <em>q</em> + 1 − (<em>q</em> mod 2) otherwise. Take all outer blocks</p>
+<blockquote>
+<p>(<em>i</em>, <em>i</em> + <em>d</em>, <em>i</em> + <em>p</em>) mod <em>q</em>, for every <em>i</em>.</p>
+</blockquote>
+<p>The three pairwise differences <em>d</em>, <em>p</em> and <em>p</em> − <em>d</em> are each injective modulo <em>q</em> as <em>d</em> varies. For odd <em>q</em>, these reduce to <em>d</em>, 2<em>d</em> and <em>d</em>. For even <em>q</em>, the two branches of <em>p</em> have opposite parity and the last difference is <em>d</em> or <em>d</em> + 1, increasing across the break. Each projection therefore leaves exactly three unused differences. For <em>q</em> = 3 the initial list of blocks is empty.</p>
+<p>For each choice of two outer axes, assign the three missing differences in increasing order to core groups {0,1}, {2,3} and {4} on the remaining axis. For each assigned difference <em>g</em>, take the two outer pairs indexed by <em>i</em> and <em>i</em> + <em>g</em> for every <em>i</em>, together with that core group.</p>
+<p>Every fixed outer pair of indices now occurs in one block. Fixing one core position and one outer position also chooses one block, since the core group fixes the difference and either end of a difference determines the other. Two fixed core positions read the original core alone. This accounts for every line without overlap.</p>
+<h2>Fill the blocks</h2>
+<p>In each full block omit the two opposite corners 000 and 111. In each thin 1 × 2 × 2 block use all four cells. These give six-cycles and four-cycles respectively, each vertex alone on one line and paired with its neighbors on the other two. The support is</p>
+<blockquote>
+<p>37 + 6[<em>q</em>(<em>q</em> − 3) + 6<em>q</em>] + 4(3<em>q</em>) = (3<em>n</em>² − 1)/2.</p>
+</blockquote>
+<p>The next page distinguishes these lines and describes the search for consecutive sums.</p></main><footer><span>27 December 2026</span><span>Research note &nbsp; · &nbsp; 03 / 04</span></footer></section><section><header><span>Digital-ZEL &nbsp; / &nbsp; Number cubes</span><span>Verification</span></header><main><h1>Label the cycles</h1>
+<p>Give each cycle of length <em>r</em> its own consecutive interval of indices <em>b</em> through <em>b</em> + <em>r</em> − 1, starting at zero and continuing without overlap. List them in order around the cycle. <strong>For even lengths, swap the last two.</strong> Replace each index <em>j</em> by the odd number 2<em>j</em> + 1.</p>
+<p>Every singleton is odd and unique. Every pair sum is even. On one cycle subtract 4<em>b</em> + 2 from each pair sum and divide by 2. The resulting numbers are adjacent sums of local indices. For odd <em>r</em>, the nonclosing edges give the odd numbers from 1 to 2<em>r</em> − 3, and the closing edge gives <em>r</em> − 1. For even <em>r</em>, replace 2<em>r</em> − 5 in that odd list by 2<em>r</em> − 4. The closing edge gives <em>r</em> − 2, different from 2<em>r</em> − 4 since <em>r</em> ≥ 4.</p>
+<p>Different cycles cannot collide, because their pair sums lie strictly between 4<em>b</em> and 4(<em>b</em> + <em>r</em>). Zero occurs only on the empty core line. The earlier lower bound is attained for all odd orders with distinct sums. On a four-cycle the unswapped indices 0, 1, 2, 3 repeat sum 3. The order 0, 1, 3, 2 avoids that collision.</p>
+<h2>Requiring every intermediate sum</h2>
+<p>For orders 13 through 39 in steps of two, keep the positions and change the labels. Give alternate vertices small values, with one small-small edge on the odd cycle. At a remaining vertex flanked by <em>a</em> and <em>b</em>, a value <em>h</em> accounts for three unused numbers together, namely <em>h</em>, <em>h</em> + <em>a</em> and <em>h</em> + <em>b</em>. Exact cover chooses one triple per remaining vertex and covers each required number once.</p>
+<p>The independent checker reconstructs every axis line directly and compares the sorted sums to the full target interval. It also checks the cycle description and rejects a one-cell perturbation of each stored example. Finite success leaves the general consecutive odd case unresolved.</p>
+<h2>Evidence and scope</h2>
+<p>Lean checks the all-even theorem, the signed lower bound, the three missing differences, the count and the cycle-label separation. The geometric assembly for arbitrary odd order is a written proof. The archive lists the exact Lean receipts and distinguishes directly verified tables. General existence of consecutive sums was already established by <a href="https://arxiv.org/abs/2106.12306">Dukes and Niezen</a>. This study asks how few cells suffice, extending the <a href="https://mathoverflow.net/questions/162476/">original problem</a>. No priority claim is made.</p></main><footer><span>27 December 2026</span><span>Research note &nbsp; · &nbsp; 04 / 04</span></footer></section></html>

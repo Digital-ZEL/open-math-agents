@@ -1,0 +1,71 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Tiles",
+        "sha256": "e6c58826c812a47fb7dd1de62b95ec7c21dbbc6bed383492b1cd3db79bad28cd",
+        "replay": "replaying Tiles"
+      },
+      {
+        "name": "Cube",
+        "sha256": "d45db8817b17b384000c19341e24d6e2721c81c8a93520cb2dba8808a84387bc",
+        "replay": "replaying Cube"
+      },
+      {
+        "name": "Density",
+        "sha256": "caee14ce7d88ee47f435dd5e646f4bf50f917ae530abac904b1b2098821128d0",
+        "replay": "replaying Density"
+      },
+      {
+        "name": "Masks",
+        "sha256": "59fff399080912c04187fe4590d4554535286208ac17d4154844a6e16435cc7f",
+        "replay": "replaying Masks"
+      },
+      {
+        "name": "Distinct",
+        "sha256": "e60e88eb60111da7b3db0c81abd71cd43cf341afba2caedafce10be9cacb0ce5",
+        "replay": "replaying Distinct"
+      },
+      {
+        "name": "Order13",
+        "sha256": "f82e86b8662044c54979d42bc8e1845ebfa9332bf05f3326103b042e7d6d68ba",
+        "replay": "replaying Order13"
+      },
+      {
+        "name": "Order15",
+        "sha256": "de2484ea3c5fef49420476091f0cbb6e43b4618053ea8c3ef6370e7d182ea4a9",
+        "replay": "replaying Order15"
+      },
+      {
+        "name": "Further",
+        "sha256": "ad1e3e08a3dd0d6395764c23a25d1d37efca93b8b703fac1bac411df95f9f18d",
+        "replay": "replaying Further"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "f3ea87bf27f4d5aea198a198523f478dc0f85381e2e476d4dd41f95c8b3af5f0",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.further",
+    "statement": "NumberCube.further : NumberCube.Attained 13 253 ∧ NumberCube.Attained 15 337",
+    "statement_sha256": "f6d60cd23cb7eb17ac8201348c740ac16877c5e8ddaf3d38c5222e2c9a8fb7ab",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 221.15,
+  "indexed": true,
+  "library_id": 78,
+  "reviewed_source_bytes": 130283,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,46 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Tiles",
+        "sha256": "e6c58826c812a47fb7dd1de62b95ec7c21dbbc6bed383492b1cd3db79bad28cd",
+        "replay": "replaying Tiles"
+      },
+      {
+        "name": "Cube",
+        "sha256": "d45db8817b17b384000c19341e24d6e2721c81c8a93520cb2dba8808a84387bc",
+        "replay": "replaying Cube"
+      },
+      {
+        "name": "Bands",
+        "sha256": "b8057b6f18cd4285f515bd3aabb69cd6ba1b6c567c91d2a1edd969915b8a6608",
+        "replay": "replaying Bands"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "122f9365a583c93d92f3094804d5630167ee5d22e36d9432bad401c75c046bf1",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Bands.three_gaps",
+    "statement": "NumberCube.Bands.three_gaps (q : ℕ) (hq : 3 ≤ q) :\n  (∀ d < q - 3,\n      NumberCube.Bands.second q d < q ∧\n        NumberCube.Bands.delta q d < q ∧\n          (NumberCube.Bands.second q d = d + NumberCube.Bands.delta q d ∨\n            NumberCube.Bands.second q d + q = d + NumberCube.Bands.delta q d)) ∧\n    (Finset.range q \\ Finset.range (q - 3)).card = 3 ∧\n      (Finset.range q \\ Finset.image (NumberCube.Bands.second q) (Finset.range (q - 3))).card = 3 ∧\n        (Finset.range q \\ Finset.image (NumberCube.Bands.delta q) (Finset.range (q - 3))).card = 3 ∧\n          2 * (37 + 6 * (q * (q - 3) + 6 * q) + 4 * (3 * q)) + 1 = 3 * (2 * q + 5) ^ 2",
+    "statement_sha256": "d8bc22cff9488c0968e66bf4fc62a68e9711c618b5c4e2e927550609d2a6d9b0",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 32.964,
+  "indexed": true,
+  "library_id": 77,
+  "reviewed_source_bytes": 14184,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

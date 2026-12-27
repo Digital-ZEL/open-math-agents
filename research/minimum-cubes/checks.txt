@@ -1,0 +1,15 @@
+Order 21 and the combined theorem
+Lean 4.33.1
+
+NumberCube.Optimal21.minimum :
+  (∃ C, NumberCube.Exact C ∧ NumberCube.support C = 661) ∧
+    ∀ (C : NumberCube.Box 21), NumberCube.Exact C → 661 ≤ NumberCube.support C
+'NumberCube.Optimal21.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Order21
+
+NumberCube.sharp_range (n : ℕ) (lo : 2 ≤ n) (hi : n ≤ 22 ∨ n % 2 = 0) :
+  (∃ C, NumberCube.Exact C ∧ NumberCube.support C = if n = 3 then 14 else (6 * n ^ 2 + 1) / 4) ∧
+    ∀ (C : NumberCube.Free.Array3 ℤ n),
+      NumberCube.Free.Distinct C → (if n = 3 then 14 else (6 * n ^ 2 + 1) / 4) ≤ NumberCube.Free.support C
+'NumberCube.sharp_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Range

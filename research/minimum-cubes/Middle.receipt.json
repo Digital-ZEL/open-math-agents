@@ -1,0 +1,71 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Tiles",
+        "sha256": "e6c58826c812a47fb7dd1de62b95ec7c21dbbc6bed383492b1cd3db79bad28cd",
+        "replay": "replaying Tiles"
+      },
+      {
+        "name": "Cube",
+        "sha256": "d45db8817b17b384000c19341e24d6e2721c81c8a93520cb2dba8808a84387bc",
+        "replay": "replaying Cube"
+      },
+      {
+        "name": "Density",
+        "sha256": "caee14ce7d88ee47f435dd5e646f4bf50f917ae530abac904b1b2098821128d0",
+        "replay": "replaying Density"
+      },
+      {
+        "name": "Masks",
+        "sha256": "59fff399080912c04187fe4590d4554535286208ac17d4154844a6e16435cc7f",
+        "replay": "replaying Masks"
+      },
+      {
+        "name": "Distinct",
+        "sha256": "e60e88eb60111da7b3db0c81abd71cd43cf341afba2caedafce10be9cacb0ce5",
+        "replay": "replaying Distinct"
+      },
+      {
+        "name": "Order17",
+        "sha256": "4d3f09d8a687a0b824dfb10d5a5abe6ea62592c6858f0b544a2ae7f20275cc22",
+        "replay": "replaying Order17"
+      },
+      {
+        "name": "Order19",
+        "sha256": "fe59b26d9ec52e97f4e06b1146d4ceb5285767697f0b3600a1fe22ea4ed526af",
+        "replay": "replaying Order19"
+      },
+      {
+        "name": "Middle",
+        "sha256": "d8493592e6b3805cb1c490de6ec9d0bd26870c4a46adab5692c43d8ad1ae32e2",
+        "replay": "replaying Middle"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "868c47bf54d6f8d541d3aa8694b466dd1e6ca1f8d47a7b93bf8c1ac703fdb926",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.middle",
+    "statement": "NumberCube.middle :\n  ((∃ C, NumberCube.Exact C ∧ NumberCube.support C = 433) ∧\n      ∀ (C : NumberCube.Free.Array3 ℤ 17), NumberCube.Free.Distinct C → 433 ≤ NumberCube.Free.support C) ∧\n    (∃ C, NumberCube.Exact C ∧ NumberCube.support C = 541) ∧\n      ∀ (C : NumberCube.Free.Array3 ℤ 19), NumberCube.Free.Distinct C → 541 ≤ NumberCube.Free.support C",
+    "statement_sha256": "83655a841882359afe569229d05fa0c8246fb06da6414cb76cd50d92ba8a66d2",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 534.56,
+  "indexed": true,
+  "library_id": 81,
+  "reviewed_source_bytes": 200669,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

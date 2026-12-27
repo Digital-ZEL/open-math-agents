@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Range",
+      "sha256": "b40ca91f038452ec67e102cb8a62cbb989ccb6333f4dab7afff50001cd617fe2"
+    }
+  ],
+  "theorem": "NumberCube.sharp_range",
+  "statement_sha256": "ed6f52859b78af68d62512442db9a048e255329d3e4fbd23a56757356e79aefd"
+}
