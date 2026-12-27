@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "TwoWitness",
+      "sha256": "7315fd6996b5350bbd4d8d9914565f747e4dd60f8a4c045564dc510b85184ec0"
+    }
+  ],
+  "theorem": "NumberCube.two_witness",
+  "statement_sha256": "aaee1af72b1e3bb38e87824b8fa075d8182254c686fcf213517dfe5ab5ea8b14"
+}

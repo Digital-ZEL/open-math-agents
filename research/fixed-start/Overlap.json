@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Overlap",
+      "sha256": "3f106ecfa09307185d17f23940fd7ef912c9415dd381775d1d40f134537bd2dd"
+    }
+  ],
+  "theorem": "NumberCube.overlap_start",
+  "statement_sha256": "5aa6579dcebe25c0019a0fb1d92bb782a5b783f2e23a537d9faa3644c973e0da"
+}

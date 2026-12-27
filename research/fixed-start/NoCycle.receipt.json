@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "NoCycle",
+        "sha256": "663c6158483964dbf78e63ad62ce2032bbd322dc4f8561fb311cf53727da3d3f",
+        "replay": "replaying NoCycle"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "8d464750f8c7910910c40d738d317fb6ca3e2e8d5a873adb2272e16319ab6fa7",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.no_cycle_three",
+    "statement": "NumberCube.no_cycle_three (a b c d e f : ℤ) (h : [a, b, c, d, e, f, a + b, b + c, c + d, d + e, e + f, f + a].Nodup)\n  (lo : ∀ x ∈ [a, b, c, d, e, f, a + b, b + c, c + d, d + e, e + f, f + a], 3 ≤ x ∧ x ≤ 14)\n  (hs : a + b + c + d + e + f = 34) : False",
+    "statement_sha256": "0384dd76f24884dfdaa6eae4e7a62bf70dff4e3c1bdf5fee86101f6b294b74e1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 33.822,
+  "indexed": true,
+  "library_id": 108,
+  "reviewed_source_bytes": 2869,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

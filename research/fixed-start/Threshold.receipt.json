@@ -1,0 +1,41 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Ramp",
+        "sha256": "db9b5cc8a72a9608a065165482873d68c9431d0df9ea1a4e4fb546af067da0f0",
+        "replay": "replaying Ramp"
+      },
+      {
+        "name": "Threshold",
+        "sha256": "06c37d1ed62fb6b0379fa07a727d3d8423b8ac56c1b1a8b5ca0d7a6d5970dc26",
+        "replay": "replaying Threshold"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "dcca862c5bc5bc72450b8834ae00c642f1716915dd05aad86c94041ef8b4fe4c",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.endpoint_limits",
+    "statement": "NumberCube.endpoint_limits {n : ℕ} {C : NumberCube.Free.Array3 ℤ n} {s : ℕ} {a : ℤ} (hi : NumberCube.Free.Distinct C)\n  (hr : Finset.image (NumberCube.Free.line C) Finset.univ = Finset.Icc a (a + 2 * ↑s - 1))\n  (hs : NumberCube.Free.support C = s) (hn : 2 * s = 3 * n ^ 2) (hpos : 0 < s) :\n  2 * a ≤ ↑s + 1 ∧ 2 * -(a + 2 * ↑s - 1) ≤ ↑s + 1",
+    "statement_sha256": "99defd83a9324a49208d837c5911461680eafbe1b1a060e6c51b3a39f9c5c03a",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 23.888,
+  "indexed": true,
+  "library_id": 111,
+  "reviewed_source_bytes": 4636,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

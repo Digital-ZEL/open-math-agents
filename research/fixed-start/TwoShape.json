@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "TwoShape",
+      "sha256": "91b96c51b5f841ef797611953b49bc3e526ba40c06e8143c36f03f72ef3cf23f"
+    }
+  ],
+  "theorem": "NumberCube.two_shape",
+  "statement_sha256": "57a89badd883ed6d9ee1a6fb2b9bd2b9ff49caa4bf6e09d894370e647413074e"
+}

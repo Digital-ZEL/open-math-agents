@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Prescribed",
+      "sha256": "3c14a0f8d0f60a234897967a97c416b7e36c7ff9f31ac6a48913f1b35fc33a7f"
+    }
+  ],
+  "theorem": "NumberCube.two_minimum",
+  "statement_sha256": "3620cebc8038922694ccad5ef2a7fe54dde531a8e71b8ac1f5ee3c45eee72848"
+}

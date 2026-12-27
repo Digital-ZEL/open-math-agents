@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Overlap",
+        "sha256": "3f106ecfa09307185d17f23940fd7ef912c9415dd381775d1d40f134537bd2dd",
+        "replay": "replaying Overlap"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "b01ce477048a6285722eb53790ad9fe42dee51dcdb449c72f619f3c6c816e240",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.overlap_start",
+    "statement": "NumberCube.overlap_start (n : ℕ) (hn : 2 ≤ n) (a : ℤ) :\n  ∃ C,\n    NumberCube.Free.Distinct C ∧\n      Finset.image (NumberCube.Free.line C) Finset.univ = Finset.Icc a (a + 3 * ↑n ^ 2 - 1) ∧\n        (n * NumberCube.Free.support C + if n = 3 then 14 else 3 * n ^ 2 / 2) ≤\n            n * ((if n = 3 then 14 else 3 * n ^ 2 / 2) + n ^ 2) ∧\n          (0 ≤ a → ∀ (i j k : Fin n), 0 ≤ C i j k)",
+    "statement_sha256": "5aa6579dcebe25c0019a0fb1d92bb782a5b783f2e23a537d9faa3644c973e0da",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 8.862,
+  "indexed": true,
+  "library_id": 106,
+  "reviewed_source_bytes": 4022,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

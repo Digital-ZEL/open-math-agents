@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "TwoShape",
+        "sha256": "91b96c51b5f841ef797611953b49bc3e526ba40c06e8143c36f03f72ef3cf23f",
+        "replay": "replaying TwoShape"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "75ac6000a61868e8b4e2de107c0a28c8214d9826a27b2ec056ead30540452980",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.two_shape",
+    "statement": "NumberCube.two_shape (C : NumberCube.Free.Array3 ℤ 2) (hi : NumberCube.Free.Distinct C)\n  (hn : ∀ (l : NumberCube.Line 2), NumberCube.Free.line C l ≠ 0) (hs : NumberCube.Free.support C = 6) :\n  ∃ a b c d e f,\n    [a, b, c, d, e, f, a + b, b + c, c + d, d + e, e + f, f + a].Perm\n      (List.map (NumberCube.Free.line C) Finset.univ.toList)",
+    "statement_sha256": "57a89badd883ed6d9ee1a6fb2b9bd2b9ff49caa4bf6e09d894370e647413074e",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 8.683,
+  "indexed": true,
+  "library_id": 107,
+  "reviewed_source_bytes": 3999,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

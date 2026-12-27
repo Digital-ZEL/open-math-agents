@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Saturation",
+        "sha256": "78d812dccee935c4abf7e400b1e4195e26ad1641904a380d79ed1d08be50baf6",
+        "replay": "replaying Saturation"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "632b24f708feae07b03c249cd3c36082424a93a76a43caa3964bc7886f61f6bb",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Free.shortfall",
+    "statement": "NumberCube.Free.shortfall {n : ℕ} {C : NumberCube.Free.Array3 ℤ n} (hi : NumberCube.Free.Distinct C)\n  (hp : ∀ (l : NumberCube.Line n), 0 < NumberCube.Free.line C l) (hs : 2 * NumberCube.Free.support C = 3 * n ^ 2)\n  (k : ℤ) : k * ↑(NumberCube.Free.support C) ≤ ∑ x, ∑ y, ∑ z, C x y z + ∑ l, max (k - NumberCube.Free.line C l) 0",
+    "statement_sha256": "c52dda8173b1705600800f24fb9555114c70f32e34797e14ba64cf04ed9f2cec",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 9.554,
+  "indexed": true,
+  "library_id": 110,
+  "reviewed_source_bytes": 4307,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

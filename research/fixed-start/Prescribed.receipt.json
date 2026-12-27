@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Prescribed",
+        "sha256": "3c14a0f8d0f60a234897967a97c416b7e36c7ff9f31ac6a48913f1b35fc33a7f",
+        "replay": "replaying Prescribed"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "5026a23f047f55c9239dfb713d23f2e188ec31098165a4628474c92e90ba52e2",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.two_minimum",
+    "statement": "NumberCube.two_minimum (a : ℤ) : IsLeast (NumberCube.fixedSupport 2 a) (if -13 ≤ a ∧ a ≤ 2 then 6 else 7)",
+    "statement_sha256": "3620cebc8038922694ccad5ef2a7fe54dde531a8e71b8ac1f5ee3c45eee72848",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 9.865,
+  "indexed": true,
+  "library_id": 112,
+  "reviewed_source_bytes": 2809,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

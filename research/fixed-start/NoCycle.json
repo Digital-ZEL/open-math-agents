@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "NoCycle",
+      "sha256": "663c6158483964dbf78e63ad62ce2032bbd322dc4f8561fb311cf53727da3d3f"
+    }
+  ],
+  "theorem": "NumberCube.no_cycle_three",
+  "statement_sha256": "0384dd76f24884dfdaa6eae4e7a62bf70dff4e3c1bdf5fee86101f6b294b74e1"
+}

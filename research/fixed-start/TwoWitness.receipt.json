@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "TwoWitness",
+        "sha256": "7315fd6996b5350bbd4d8d9914565f747e4dd60f8a4c045564dc510b85184ec0",
+        "replay": "replaying TwoWitness"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "d24f2b80cd3bf84a52c06c5e3b5378d135c2e06a3e5a7888e9a1e05b8119b8ba",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.two_witness",
+    "statement": "NumberCube.two_witness (a : ℤ) :\n  ∃ C,\n    NumberCube.Free.Distinct C ∧\n      Finset.image (NumberCube.Free.line C) Finset.univ = Finset.Icc a (a + 11) ∧\n        NumberCube.Free.support C = if -13 ≤ a ∧ a ≤ 2 then 6 else 7",
+    "statement_sha256": "aaee1af72b1e3bb38e87824b8fa075d8182254c686fcf213517dfe5ab5ea8b14",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 9.254,
+  "indexed": true,
+  "library_id": 109,
+  "reviewed_source_bytes": 3933,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
