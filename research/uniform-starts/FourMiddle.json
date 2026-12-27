@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "FourMiddle",
+      "sha256": "711d78987afd2bcdc88f28a3e6fbc09bad921bf9d7e739ea207791079ea81f5d"
+    }
+  ],
+  "theorem": "NumberCube.four_iff",
+  "statement_sha256": "e1cf6c575e856eac1670da5a7007a246fc9cfa0b18a2438dbff51c6489c9bcae"
+}

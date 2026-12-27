@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "BandCost",
+        "sha256": "b1498ff24f7e6b9e84ec4514fe99ef2c7d43f92155b10f59cdc51d646bb9a282",
+        "replay": "replaying BandCost"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "ec26da85fc84cf0d529cbf6d13578bd9b7cc8e7e4733fdf1492b6ff3b15ddf6a",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Band.budget",
+    "statement": "NumberCube.Band.budget {n : ℕ} (C : NumberCube.Free.Array3 ℤ n) (hi : NumberCube.Free.Distinct C) (a : ℤ) (ha : 0 < a)\n  (hr : ∀ (l : NumberCube.Line n), a ≤ NumberCube.Free.line C l) :\n  ∑ l, NumberCube.Band.demand a (NumberCube.Free.line C l) ≤ 9 * NumberCube.Free.support C",
+    "statement_sha256": "e7144237d5221741af5baf6f70114f3bc89615f3ed9e0589d4ad7d57599e77bf",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 9.555,
+  "indexed": true,
+  "library_id": 125,
+  "reviewed_source_bytes": 4254,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

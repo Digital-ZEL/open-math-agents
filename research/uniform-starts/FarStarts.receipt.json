@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "FarStarts",
+        "sha256": "d38fdb039f99b60a05ddb8b157409ccff5f48cc0bb1e606a843efe08732540fc",
+        "replay": "replaying FarStarts"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "c7f56ef17494f0ab8b04bba68b184050e84b4f5a689acdbfa5a00d4fad2d65df",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.thirds_minimum",
+    "statement": "NumberCube.thirds_minimum (k : ℕ) (hk : 1 ≤ k) (a : ℤ) (ha : 3 * ↑(3 * k) ^ 2 - 12 ≤ NumberCube.endStart (3 * k) a) :\n  IsLeast (NumberCube.fixedSupport (3 * k) a) (15 * k ^ 2)",
+    "statement_sha256": "a781ac2aca36b1b72d2b98db25f23fc6863f5a99253c561b9e9526a0c61a11a7",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 10.113,
+  "indexed": true,
+  "library_id": 120,
+  "reviewed_source_bytes": 3144,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

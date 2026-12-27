@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "BoundaryCases",
+        "sha256": "11bc54a9498186b939d009e931cdfd6967c92a46ad3655a5fca988390afddadb",
+        "replay": "replaying BoundaryCases"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "4496e7255b5c4c4d3fde218fd80bc01b60ea3b4d0548e164a48f44f641e039d9",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.four_from_endpoints",
+    "statement": "NumberCube.four_from_endpoints (no26 : 25 ∉ NumberCube.fixedSupport 4 26) (no39 : 26 ∉ NumberCube.fixedSupport 4 39)\n  (a : ℤ) : IsLeast (NumberCube.fixedSupport 4 a) (NumberCube.fourCost a)",
+    "statement_sha256": "e2cd5fa92f16147bcaedd27dbdec0aac88c911b610256eee3f78e24afc0355cd",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 9.708,
+  "indexed": true,
+  "library_id": 124,
+  "reviewed_source_bytes": 1087,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

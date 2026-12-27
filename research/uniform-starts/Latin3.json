@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Latin3",
+      "sha256": "34b5bc64589adf90a7ed8759b5bf6b39b87a6b9f62044561d32b7505708b0e37"
+    }
+  ],
+  "theorem": "NumberCube.latin_thirds",
+  "statement_sha256": "6fa59c5630a8e8d32d8fde28445ff02be2cb87c3312034eb21694130c710fce6"
+}

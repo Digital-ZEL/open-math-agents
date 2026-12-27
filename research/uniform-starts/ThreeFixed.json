@@ -1,0 +1,23 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Shape3Check",
+      "sha256": "062504cbac3f2a9f354963cb09b22ed36120e998f5f178e2870539fe3dd48909"
+    },
+    {
+      "name": "Shape3",
+      "sha256": "54f267bc09ed1ade2538fc4a2f8656b07f2fe9ca2a00c25930065bd46a25797b"
+    },
+    {
+      "name": "Formula3",
+      "sha256": "91480530e4c8d27c2765ff883240725d7484aa13db0c94244b5aaf5866bbfaa6"
+    },
+    {
+      "name": "ThreeFixed",
+      "sha256": "2c820e0e8c5891696341c749d54e357d59a313fdc230b43395ca301aee76183a"
+    }
+  ],
+  "theorem": "NumberCube.three_minimum",
+  "statement_sha256": "d963fb72b0a21510b1042b75e95e98b5a581a657a789fad5dd443d848c349146"
+}

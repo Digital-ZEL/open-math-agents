@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "AllStarts",
+      "sha256": "092ca47ed51bcef580c2af32b4482c1e3b9004a3eedcfdd3c385ccbcc83df5eb"
+    }
+  ],
+  "theorem": "NumberCube.minimax",
+  "statement_sha256": "7cd2d174b51f247c4e48684fb7752f164d5709f0b62bf98e61e3ec4c77e2cb22"
+}

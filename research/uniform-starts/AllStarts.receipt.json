@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "AllStarts",
+        "sha256": "092ca47ed51bcef580c2af32b4482c1e3b9004a3eedcfdd3c385ccbcc83df5eb",
+        "replay": "replaying AllStarts"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "7bde3da13ccba203ad9db522f4cdfed641c5a5d3a8b7838e1dfbe595dfed10a7",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.minimax",
+    "statement": "NumberCube.minimax (n : ℕ) (hn : 2 ≤ n) :\n  IsLeast {b | ∀ (a : ℤ), ∃ s ∈ NumberCube.fixedSupport n a, s ≤ b} ((5 * n ^ 2 + 2) / 3)",
+    "statement_sha256": "7cd2d174b51f247c4e48684fb7752f164d5709f0b62bf98e61e3ec4c77e2cb22",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 9.806,
+  "indexed": true,
+  "library_id": 122,
+  "reviewed_source_bytes": 2046,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "AffineShift",
+      "sha256": "50c365f3496100d619de15e5101bdbfd14d746e99acbf64c34834d8cda022de4"
+    }
+  ],
+  "theorem": "NumberCube.latin_five",
+  "statement_sha256": "acb98c3fcea86cd3749af933232117e906721fe552d4555d45649d72be7fe455"
+}

@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "FiveSmall",
+        "sha256": "d898f673ee8de8c6474dfc5fd35f590c2724b6d5a2a0c1b2d364f9b98d1fda7f",
+        "replay": "replaying FiveSmall"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "da2c3a01477e5e85b75c9f46b0ddc8b12f4429d5439e825dc1028b3c5f4845a1",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.five_small",
+    "statement": "NumberCube.five_small (a : ℤ) (hl : -99 ≤ a) (hu : a ≤ 25) :\n  IsLeast (NumberCube.fixedSupport 5 a) (if -74 ≤ a ∧ a ≤ 0 then 37 else 38)",
+    "statement_sha256": "e16f395ba9c9dc937017092f594767cecd516e4f7a39a15b3812cb605ac9edca",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 24.299,
+  "indexed": true,
+  "library_id": 118,
+  "reviewed_source_bytes": 32514,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

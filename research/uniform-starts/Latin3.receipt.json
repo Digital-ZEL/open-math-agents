@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Latin3",
+        "sha256": "34b5bc64589adf90a7ed8759b5bf6b39b87a6b9f62044561d32b7505708b0e37",
+        "replay": "replaying Latin3"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "6a041cbaba90f004dc94c9cc14eb7314c8189323e33c2aa966654eb0536f87fd",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.latin_thirds",
+    "statement": "NumberCube.latin_thirds (k : ℕ) (hk : 1 ≤ k) (a : ℤ) :\n  ∃ C,\n    NumberCube.Free.Distinct C ∧\n      Finset.image (NumberCube.Free.line C) Finset.univ = Finset.Icc a (a + 3 * ↑(3 * k) ^ 2 - 1) ∧\n        NumberCube.Free.support C ≤ 15 * k ^ 2 ∧ (0 ≤ a → ∀ (i j l : Fin (3 * k)), 0 ≤ C i j l)",
+    "statement_sha256": "6fa59c5630a8e8d32d8fde28445ff02be2cb87c3312034eb21694130c710fce6",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 9.697,
+  "indexed": true,
+  "library_id": 113,
+  "reviewed_source_bytes": 6567,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

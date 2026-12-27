@@ -1,0 +1,71 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Tile",
+        "sha256": "e91b83f157ea32a2c82f17b5516df20c8be0d821e3b830cf75916e8491b8f169",
+        "replay": "replaying Tile"
+      },
+      {
+        "name": "Piece",
+        "sha256": "1d2a658cd69dd0016c26701d6d709625925a15696fa097c50545128487804cfb",
+        "replay": "replaying Piece"
+      },
+      {
+        "name": "EmbedTile",
+        "sha256": "b79b0be0d2059efc315ba87b0e5d8c7178d6ea264f43c37357dbf7790210c21b",
+        "replay": "replaying EmbedTile"
+      },
+      {
+        "name": "IdemLatin",
+        "sha256": "3f982a1a3a63e41ed3ec4b26c4075210d59df476556376004e7629b2ad27173d",
+        "replay": "replaying IdemLatin"
+      },
+      {
+        "name": "JoiningTiles",
+        "sha256": "cf0373edbb3dffe9a942d6391e7e2f87134b1c52fa9139591c444508180efbac",
+        "replay": "replaying JoiningTiles"
+      },
+      {
+        "name": "FrameMap",
+        "sha256": "358e22423fcbf10961fcb10e814a5a242442e23cc728006617372df0028f8f44",
+        "replay": "replaying FrameMap"
+      },
+      {
+        "name": "Holes",
+        "sha256": "f39c42fa079ebf2ad172ab68c721f114aa7449510387d017a95ac2835a26987f",
+        "replay": "replaying Holes"
+      },
+      {
+        "name": "FrameAll",
+        "sha256": "6e62016e9dae80922d6632d89d4bf674c22bdd25547edc2bacf7590ccbb63673",
+        "replay": "replaying FrameAll"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "b1c05d7458e46554a611fe009055006742539763327404469631e56fb7614393",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Frame.all",
+    "statement": "NumberCube.Frame.all (n : ℕ) (hn : 2 ≤ n) : NumberCube.Frame.Complete n ((5 * n ^ 2 + 2) / 3)",
+    "statement_sha256": "f73344791dc04857d07e4aaf2fcd7f338bf3ab10979cb45a5ac3ed368f342f06",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 52.027,
+  "indexed": true,
+  "library_id": 121,
+  "reviewed_source_bytes": 29459,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

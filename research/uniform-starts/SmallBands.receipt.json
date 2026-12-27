@@ -1,0 +1,46 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "FourOuter",
+        "sha256": "ade934c11d7dea2fd081e69a12f6b1a7d3117b5aa0430c60841825761e5d389f",
+        "replay": "replaying FourOuter"
+      },
+      {
+        "name": "FiveOuter",
+        "sha256": "dfe689af3f7557f69fc2b02ba44fbd5480f686be148586b02068b2831a8ccf28",
+        "replay": "replaying FiveOuter"
+      },
+      {
+        "name": "SmallBands",
+        "sha256": "837348bc7da82914ad32ed92385769d061b845b43c59e54a09e51634eaa95f65",
+        "replay": "replaying SmallBands"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "f0f8b054a493e50a055bca0ea2858535a7507afee9dce08cebe425777afe2ee7",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.five_table",
+    "statement": "NumberCube.five_table (a : ℤ) :\n  NumberCube.Gap 5 a (NumberCube.fiveCost a) ∧\n    (NumberCube.endStart 5 a ≠ 26 →\n      NumberCube.endStart 5 a ≠ 53 → IsLeast (NumberCube.fixedSupport 5 a) (NumberCube.fiveCost a))",
+    "statement_sha256": "d7a25fc5e47e33f2097d09acde60ec72e1df32aff37618e6b1f7c7e4ab36a81e",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 31.212,
+  "indexed": true,
+  "library_id": 123,
+  "reviewed_source_bytes": 34292,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "AffineShift",
+        "sha256": "50c365f3496100d619de15e5101bdbfd14d746e99acbf64c34834d8cda022de4",
+        "replay": "replaying AffineShift"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "a24ff3de3eb122ce303fece61f6045ac3bf19e2875bce70ba66535f13817747f",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.latin_five",
+    "statement": "NumberCube.latin_five (a : ℤ) :\n  ∃ C,\n    NumberCube.Free.Distinct C ∧\n      Finset.image (NumberCube.Free.line C) Finset.univ = Finset.Icc a (a + 3 * ↑5 ^ 2 - 1) ∧\n        NumberCube.Free.support C ≤ 42 ∧ (0 ≤ a → ∀ (i j k : Fin 5), 0 ≤ C i j k)",
+    "statement_sha256": "acb98c3fcea86cd3749af933232117e906721fe552d4555d45649d72be7fe455",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 14.938,
+  "indexed": true,
+  "library_id": 119,
+  "reviewed_source_bytes": 3236,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

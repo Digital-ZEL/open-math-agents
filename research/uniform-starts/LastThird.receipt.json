@@ -1,0 +1,51 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "SubLatin",
+        "sha256": "68009140120361838aa801047d540b6ff7acd2ea8d17319840fc7999cd49014d",
+        "replay": "replaying SubLatin"
+      },
+      {
+        "name": "Outside",
+        "sha256": "9de4c1f200573b71cd8b5826680aa1e54aa079f0a0f261816c041ab3a135d70e",
+        "replay": "replaying Outside"
+      },
+      {
+        "name": "SharpCore",
+        "sha256": "aa134c76228f7b83c89a36d21bb80ff0a566607d9bc9ff9073afc350228e89cb",
+        "replay": "replaying SharpCore"
+      },
+      {
+        "name": "LastThird",
+        "sha256": "aa55785b1cdf0b7db5f3e25550eff2bb5274864955db6a36711e71b716dcfb13",
+        "replay": "replaying LastThird"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "14dafb8d7827e5f9cf85ce55adea19ea4508d3aa19190347d92dee1deb36ec0c",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.last_third",
+    "statement": "NumberCube.last_third (m : ℕ) (hm : 2 ≤ m) (a : ℤ) (ha : NumberCube.endStart (3 * m) a = 3 * ↑(3 * m) ^ 2 - 13) :\n  IsLeast (NumberCube.fixedSupport (3 * m) a) (15 * m ^ 2 - 1)",
+    "statement_sha256": "a5e3489c56c99b18a5a3a15c5a39188ac67d86ad18deea3c808552aced1c89f6",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 26.682,
+  "indexed": true,
+  "library_id": 127,
+  "reviewed_source_bytes": 24419,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "BandCost",
+      "sha256": "b1498ff24f7e6b9e84ec4514fe99ef2c7d43f92155b10f59cdc51d646bb9a282"
+    }
+  ],
+  "theorem": "NumberCube.Band.budget",
+  "statement_sha256": "e7144237d5221741af5baf6f70114f3bc89615f3ed9e0589d4ad7d57599e77bf"
+}

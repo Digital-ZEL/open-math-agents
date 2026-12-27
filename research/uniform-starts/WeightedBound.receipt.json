@@ -1,0 +1,41 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Weighted",
+        "sha256": "ff6bad5ef1f5f13a7e247ec59bdc24c57940fa272d1a6565f48fd73930f3f9bc",
+        "replay": "replaying Weighted"
+      },
+      {
+        "name": "WeightedBound",
+        "sha256": "efcab76b649b0d30d216b83735c1818fdd7d5218b4a1ef3f783a05c7b2d1c6a9",
+        "replay": "replaying WeightedBound"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "6490a5cf2809b3187e3a11e9e6d9c4f9b518f481ee4dac3cb023ba80c5bf0a30",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.deficit_limit",
+    "statement": "NumberCube.deficit_limit {n s : ℕ} {a q : ℤ} (hs : s ∈ NumberCube.fixedSupport n a) (ha : 0 < a) (hq : 1 ≤ q)\n  (hu : q ≤ 3 * ↑n ^ 2) (hm : q + 9 * ↑s ≤ 15 * ↑n ^ 2) : 2 * a + 3 * q ≤ 6 * ↑n ^ 2 + 1",
+    "statement_sha256": "27b3d50687d813918ea9b56f40847d3d9e2f2c9a397a4e97ffd479fd30737d9e",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 15.925,
+  "indexed": true,
+  "library_id": 117,
+  "reviewed_source_bytes": 9061,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

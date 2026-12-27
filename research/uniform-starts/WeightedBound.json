@@ -1,0 +1,15 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Weighted",
+      "sha256": "ff6bad5ef1f5f13a7e247ec59bdc24c57940fa272d1a6565f48fd73930f3f9bc"
+    },
+    {
+      "name": "WeightedBound",
+      "sha256": "efcab76b649b0d30d216b83735c1818fdd7d5218b4a1ef3f783a05c7b2d1c6a9"
+    }
+  ],
+  "theorem": "NumberCube.deficit_limit",
+  "statement_sha256": "27b3d50687d813918ea9b56f40847d3d9e2f2c9a397a4e97ffd479fd30737d9e"
+}

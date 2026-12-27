@@ -1,0 +1,51 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Shape3Check",
+        "sha256": "062504cbac3f2a9f354963cb09b22ed36120e998f5f178e2870539fe3dd48909",
+        "replay": "replaying Shape3Check"
+      },
+      {
+        "name": "Shape3",
+        "sha256": "54f267bc09ed1ade2538fc4a2f8656b07f2fe9ca2a00c25930065bd46a25797b",
+        "replay": "replaying Shape3"
+      },
+      {
+        "name": "Formula3",
+        "sha256": "91480530e4c8d27c2765ff883240725d7484aa13db0c94244b5aaf5866bbfaa6",
+        "replay": "replaying Formula3"
+      },
+      {
+        "name": "ThreeFixed",
+        "sha256": "2c820e0e8c5891696341c749d54e357d59a313fdc230b43395ca301aee76183a",
+        "replay": "replaying ThreeFixed"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "86d4bd641ab7fd0330aa02d2a0cbd81fa8c44679eee58d63b86d8ab22ae0dd1e",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.three_minimum",
+    "statement": "NumberCube.three_minimum (a : ℤ) : IsLeast (NumberCube.fixedSupport 3 a) (if -26 ≤ a ∧ a ≤ 0 then 14 else 15)",
+    "statement_sha256": "d963fb72b0a21510b1042b75e95e98b5a581a657a789fad5dd443d848c349146",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 122.127,
+  "indexed": true,
+  "library_id": 114,
+  "reviewed_source_bytes": 8420,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

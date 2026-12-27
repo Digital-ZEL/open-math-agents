@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "FiveSmall",
+      "sha256": "d898f673ee8de8c6474dfc5fd35f590c2724b6d5a2a0c1b2d364f9b98d1fda7f"
+    }
+  ],
+  "theorem": "NumberCube.five_small",
+  "statement_sha256": "e16f395ba9c9dc937017092f594767cecd516e4f7a39a15b3812cb605ac9edca"
+}

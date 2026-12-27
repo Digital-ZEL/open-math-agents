@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "FarStarts",
+      "sha256": "d38fdb039f99b60a05ddb8b157409ccff5f48cc0bb1e606a843efe08732540fc"
+    }
+  ],
+  "theorem": "NumberCube.thirds_minimum",
+  "statement_sha256": "a781ac2aca36b1b72d2b98db25f23fc6863f5a99253c561b9e9526a0c61a11a7"
+}

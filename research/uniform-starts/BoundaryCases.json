@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "BoundaryCases",
+      "sha256": "11bc54a9498186b939d009e931cdfd6967c92a46ad3655a5fca988390afddadb"
+    }
+  ],
+  "theorem": "NumberCube.four_from_endpoints",
+  "statement_sha256": "e2cd5fa92f16147bcaedd27dbdec0aac88c911b610256eee3f78e24afc0355cd"
+}
