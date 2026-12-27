@@ -1,0 +1,41 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Joining",
+        "sha256": "84f9f261c87041e1cba90785fb488a16f32c2a93eb093861e47b3f3cda7c7c74",
+        "replay": "replaying Joining"
+      },
+      {
+        "name": "Recipe",
+        "sha256": "ae7a4f9180492b02838c662901783b75de7395110a21d5bb540fde15dbacdf23",
+        "replay": "replaying Recipe"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "de6f7ce7f0b6da3e0fcfe76dd8d6faa288f17c888a6d7e4cacd31928f50a3dc6",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.odd_parameters",
+    "statement": "NumberCube.odd_parameters (n : ℕ) (hn : 47 ≤ n) (ho : n % 2 = 1) :\n  ∃ r b Q,\n    3 ≤ r ∧\n      3 ≤ b ∧\n        b ≤ 9 ∧\n          n = 12 * r + 2 * b + 5 ∧\n            (∃ D p h, NumberCube.Joining.Works r (b + 2) D p h) ∧\n              Q = b * (b + 3) + 42 * r + 6 * r * (6 * r - 6 - (b + 2) + 3 * (b + 2)) ∧\n                37 + 12 * b + 6 * Q = (6 * n ^ 2 + 1) / 4 ∧\n                  List.map List.length (NumberCube.OddLabels.family b).rows = [22, 15] ++ List.replicate (3 * b) 4 ∧\n                    ∀ (k : ℕ), 1 ≤ k → k < 3 * n ^ 2 → NumberCube.OddLabels.Attained (NumberCube.OddLabels.family b) Q k",
+    "statement_sha256": "d5c5afd1c1087b8ebe752779ce4a2a0aa48d3db407dd2f8ba72cec6a103ff8f8",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 25.08,
+  "indexed": true,
+  "library_id": 93,
+  "reviewed_source_bytes": 4618,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

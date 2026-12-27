@@ -1,0 +1,15 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "CrossingDefs",
+      "sha256": "31de1fa5e86f3af3e6e73632fa9bf3cfcc64a480970ab2cfeee87ad113572b70"
+    },
+    {
+      "name": "Crossing",
+      "sha256": "55b811ad079cc572263c2c391f8d8e6ca25fead341ab54aac5257c89998fdc4c"
+    }
+  ],
+  "theorem": "NumberCube.Joining.crossing",
+  "statement_sha256": "75144606a92b4090db83a4b6228be9696a188b2b59fc8901973ac63cd82e7e67"
+}

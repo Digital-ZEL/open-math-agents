@@ -1,0 +1,331 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Minimum support of a number cube</title>
+<style>
+@page{size:letter;margin:0}*{box-sizing:border-box}body{margin:0;background:#ebf0ec;color:#142e32;font:15.5px/1.47 system-ui,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+section{margin:20px auto;background:#fff;width:816px;height:1056px;position:relative;padding:42px 54px 40px;break-after:page}
+@media print{section{margin:0}}
+section:last-child{break-after:auto}header,footer{display:flex;align-items:center;justify-content:space-between;font-weight:680;text-transform:uppercase;color:#20655f;letter-spacing:1.2px;font-size:11px}
+header{border-bottom:2px solid #163536;padding-bottom:12px}
+footer{position:absolute;left:54px;right:54px;bottom:30px;border-top:1px solid #a8bdb8;padding-top:12px}
+h1,h2{font:normal 36px/1.08 Georgia,serif;letter-spacing:-.55px;color:#102f33;margin:24px 0 15px}
+h2{font-size:23px;margin:20px 0 9px;letter-spacing:-.25px}
+p{margin:10px 0}blockquote{background:#e9f3ef;border-left:4px solid #177263;padding:12px 16px;margin:14px 0;font-size:16px;line-height:1.5}blockquote p{margin:0}
+em{font:italic 1.06em Georgia,serif}strong{font-weight:680}a{color:#126354}code{font-size:.9em}table{border-collapse:collapse;width:100%;font-size:14px;margin:16px 0}
+td,th{text-align:left;padding:6px 10px;border-bottom:1px solid #d5dedc}th{background:#153e3c;color:white;font-weight:620}td:first-child{font-weight:610;color:#17594f}
+section:nth-child(2){font-size:15px;line-height:1.40}section:nth-child(2) h2{margin-top:14px}section:nth-child(2) td{padding-block:4px}section:nth-child(2) table{margin:12px 0}section:nth-child(2) blockquote{padding:10px 14px}
+pre{font:12px/1.45 monospace;margin:10px 0}section:nth-child(n+3){font-size:15px;line-height:1.42}section:nth-child(6) td{padding-block:3px}section:nth-child(n+7) p{margin:6px 0}section:nth-child(n+7) pre{font:13px/1.4 monospace;margin:3px 0 9px}ol{padding-left:26px}
+section:nth-child(9){font-size:14.8px;line-height:1.4}section:nth-child(9) td{padding-block:4px}section:nth-child(9) h2{margin-top:16px}</style><section><header><span>Digital-ZEL &nbsp; / &nbsp; Number cubes</span><span>Results</span></header><main><h1>The minimum support of a number cube</h1>
+<p>Fill an <em>n</em> × <em>n</em> × <em>n</em> cube with nonnegative integers. Its 3<em>n</em>² axis-parallel lines must have sums 0 through 3<em>n</em>² − 1, each exactly once. How many cells must be nonzero?</p>
+<blockquote>
+<p><strong>Theorem.</strong> For every <em>n</em> ≥ 2 the minimum is ⌊3<em>n</em>²/2⌋, except at <em>n</em> = 3, where it is 14. Allowing signed entries and arbitrary distinct sums gives the same minimum.</p>
+</blockquote>
+<p><a href="https://arxiv.org/abs/2106.12306">Dukes and Niezen</a> established existence for every order. Here we minimize the number of occupied cells, called the support. For instance, order 47 needs just 3,313 of its 103,823 cells to realize 6,627 different sums. Lean checks the <a href="https://github.com/Digital-ZEL/open-math-agents/tree/certified-cubes-20261227/research/certified-cubes">complete proof</a>.</p>
+<h2>Counting incidences</h2>
+<p>Let <em>s</em> be the support and <em>u</em> the number of lines containing one occupied cell. At most one line is empty. No cell can be alone on two lines, since both sums would be its value. Thus <em>u</em> ≤ <em>s</em>. Count the three lines through each occupied cell.</p>
+<blockquote>
+<p>3<em>s</em> ≥ <em>u</em> + 2(3<em>n</em>² − 1 − <em>u</em>) ≥ 6<em>n</em>² − 2 − <em>s</em>.</p>
+</blockquote>
+<p>Rounding gives the theorem’s general lower bound. This reasoning permits negative entries and cancellation.</p>
+<h2>Why order three needs one more</h2>
+<p>If 13 cells suffice, exactly one line is empty. Slice perpendicular to it. Each layer meets every row and column. No mark is alone in both. Each layer needs at least four marks, so their counts are 4, 4, 5. In a four-mark layer, one row and one column each contain two marks. They cannot meet at a mark, since this would isolate the fourth mark. The layer is therefore a cross with its center missing.</p>
+<p>Every mark of either cross needs a companion in another layer at the same position. At least eight positions must occur. Outside the five-mark layer only common positions of the crosses are possible, so the crosses share at least three positions. Distinct crosses share at most two. Hence the crosses coincide. The five-mark layer has a singleton row and a singleton column at different marks, both needing companions. The union has size at most 4 + 5 − 2 = 7, a contradiction. The supplied order-three cube attains 14.</p></main><footer><span>27 December 2026</span><span>Research note &nbsp; · &nbsp; 01 / 09</span></footer></section><section><header><span>Digital-ZEL &nbsp; / &nbsp; Number cubes</span><span>Even orders</span></header><main><h1>Every even order, with consecutive sums</h1>
+<p>Split each axis into <em>m</em> pairs. For 0 ≤ <em>i</em>, <em>j</em> &lt; <em>m</em>, use the 2 × 2 × 2 block at pair indices (<em>i</em>, <em>j</em>, <em>i</em> + <em>j</em> mod <em>m</em>). Leave every other cell zero. Fixing any two pair indices determines the third uniquely, so each line reads exactly one local block.</p>
+<p>Set <em>q</em> = <em>m</em>² − 1. Number the blocks from 0 to <em>q</em> in row-major order. Read the eight entries of a block in binary coordinate order 000 to 111, with the last coordinate changing fastest.</p>
+<h2>One special block</h2>
+<p>Use the following eight values for block zero. This also gives the complete order-two solution when <em>q</em> = 0.</p>
+<blockquote>
+<p>[0, 1, 0, 6<em>q</em> + 6, 2<em>q</em> + 2, 3<em>q</em> + 2, 7<em>q</em> + 8, 2<em>q</em> + 3]</p>
+</blockquote>
+<p>Its twelve sums in increasing order are 0, 1, 2<em>q</em> + 2, 3<em>q</em> + 3, 5<em>q</em> + 4, 5<em>q</em> + 5, 6<em>q</em> + 6, 6<em>q</em> + 7, 7<em>q</em> + 8, 8<em>q</em> + 9, 9<em>q</em> + 10 and 9<em>q</em> + 11.</p>
+<h2>The other blocks fill precisely the gaps</h2>
+<p>In block <em>t</em> + 1, for 0 ≤ <em>t</em> &lt; <em>q</em>, let <em>A</em> = 2(<em>q</em> − <em>t</em>). Use</p>
+<blockquote>
+<p>[0, <em>A</em>, 8<em>q</em> + 10 + <em>t</em>, 2<em>q</em> + 3 + <em>t</em>, 4<em>q</em> + 4 + <em>t</em>, 6<em>q</em> + 8 + <em>t</em>, <em>A</em> + 1, 0].</p>
+</blockquote>
+<p>The six occupied cells form a cycle. Its values and adjacent pair sums give these disjoint intervals as <em>t</em> varies.</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Inclusive intervals</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Two small entries</td>
+<td>2 to 2<em>q</em> + 1</td>
+</tr>
+<tr>
+<td>Four larger entries</td>
+<td>2<em>q</em> + 3 to 3<em>q</em> + 2 &nbsp; · &nbsp; 4<em>q</em> + 4 to 5<em>q</em> + 3</td>
+</tr>
+<tr>
+<td></td>
+<td>6<em>q</em> + 8 to 7<em>q</em> + 7 &nbsp; · &nbsp; 8<em>q</em> + 10 to 9<em>q</em> + 9</td>
+</tr>
+<tr>
+<td>Four mixed sums</td>
+<td>3<em>q</em> + 4 to 4<em>q</em> + 3 &nbsp; · &nbsp; 5<em>q</em> + 6 to 6<em>q</em> + 5</td>
+</tr>
+<tr>
+<td></td>
+<td>7<em>q</em> + 9 to 8<em>q</em> + 8 &nbsp; · &nbsp; 9<em>q</em> + 12 to 10<em>q</em> + 11</td>
+</tr>
+<tr>
+<td>Two large sums</td>
+<td>10<em>q</em> + 12 to 12<em>q</em> + 11, alternating parity</td>
+</tr>
+</tbody>
+</table>
+<p>Together with the special sums these give exactly 0 through 12<em>q</em> + 11 = 3<em>n</em>² − 1. Every block has six nonzero entries. The complete theorem is <code>NumberCube.Affine.optimum</code> in <code>SharpEven.lean</code>.</p></main><footer><span>27 December 2026</span><span>Research note &nbsp; · &nbsp; 02 / 09</span></footer></section><section><header><span>Digital-ZEL &nbsp; / &nbsp; Number cubes</span><span>Odd orders</span></header><main><h1>Odd orders as a labeling problem</h1>
+<p>The files <code>Case3.lean</code> through <code>Case45.lean</code> certify the small odd orders. For odd <em>n</em> ≥ 47 we construct a layout first and assign its values afterwards.</p>
+<h2>What the layout must do</h2>
+<p>Give each line a name consisting of its axis and its two fixed coordinates. Exactly one line will be empty. Every occupied cell will be alone on one line and share each of its other two lines with one neighbor. Join neighbors by edges. The graph is a union of cycles. Each vertex contributes its own value once and each edge contributes the sum of its endpoint values once.</p>
+<p>A <strong>box</strong> uses two symbols on each axis. Occupy all corners except 000 and 111. Each of the three projections uses all four possible coordinate pairs and the six cells form a cycle. A <strong>square</strong> fixes one coordinate and fills a 2 × 2 array on the others, producing a four-cycle. We combine pieces only where their projected pairs are disjoint in each projection.</p>
+<h2>The center</h2>
+<p>Write <em>n</em> = 12<em>r</em> + 2<em>b</em> + 5. For 47 take (<em>r</em>, <em>b</em>) = (3, 3). Otherwise divide (<em>n</em> − 13)/2 by 6, use the quotient as <em>r</em> and add 4 to the remainder to get <em>b</em>. Thus <em>r</em> ≥ 3 and 4 ≤ <em>b</em> ≤ 9 in the latter case. The center has 2<em>b</em> + 5 symbols. It uses a core on five symbols and <em>b</em> more pairs.</p>
+<p>Here is the core, with each three-digit string giving one cell in zero-based coordinates. Read each row cyclically. Direct projection gives one empty line, 37 singleton lines and 37 double lines joining successive entries.</p>
+<pre><code>002 202 212 412 411 311 314 324 424 434 034 030 230 233 333 303 403 443 440 340 342 042
+013 113 110 120 122 132 131 101 104 144 244 241 221 021 023
+</code></pre>
+<p>To extend the core, number the <em>b</em> new pairs modulo <em>b</em>. Take boxes at indices (<em>i</em>, <em>i</em> + <em>d</em>, <em>i</em> + <em>p</em>) for all <em>i</em> and 0 ≤ <em>d</em> &lt; <em>b</em> − 3. Use <em>p</em> = 2<em>d</em> if 2<em>d</em> &lt; <em>b</em>, and 2<em>d</em> − <em>b</em> + 1 − (<em>b</em> mod 2) otherwise. The three differences <em>d</em>, <em>p</em>, <em>p</em> − <em>d</em> are separately injective modulo <em>b</em>. For odd <em>b</em> this is doubling modulo an odd number. For even <em>b</em> the two branches of <em>p</em> have opposite parities and the last difference increases from <em>d</em> to <em>d</em> + 1 without wrapping.</p></main><footer><span>27 December 2026</span><span>Research note &nbsp; · &nbsp; 03 / 09</span></footer></section><section><header><span>Digital-ZEL &nbsp; / &nbsp; Number cubes</span><span>Clusters</span></header><main><h1>Completing the center and each cluster</h1>
+<p>In each pair of new axes, three differences remain unused. Assign them to the core groups {0,1}, {2,3}, {4} on the remaining axis. For each assigned difference <em>g</em> and every <em>i</em> take the indicated core group with new pairs <em>i</em> and <em>i</em> + <em>g</em> in axis order. This gives a box for either two-symbol group and a square for {4}.</p>
+<p>This covers each pair of new indices once. A fixed core coordinate chooses its group, hence its difference, and either new index determines the other. Two core coordinates read the core alone. The center therefore has cycles of lengths 22 and 15, together with 3<em>b</em> squares and <em>b</em>(<em>b</em> + 3) six-cycles.</p>
+<h2>A reusable cluster of twelve symbols</h2>
+<p>Each of the <em>r</em> clusters has twelve fresh symbols. It also uses one shared center symbol ∞. Write the fresh symbols as A₀,…,A₅ and B₀,…,B₅ with subscripts modulo six.</p>
+<p>In each coordinate plane at ∞ take the opposite-letter pairs whose subscripts differ by ±2. Each choice of letter order and parity gives a 3 × 3 array with a matching removed. These are twelve six-cycles altogether. Every pair with exactly one ∞ and one fresh coordinate occurs on a double line. No ∞∞ line is used.</p>
+<p>Add the following thirty boxes. A translate adds the same offset to every subscript.</p>
+<ol>
+<li>Take all six translates of (A₀B₁, A₀B₁, A₀B₁), where juxtaposition means a pair.</li>
+<li>Take the six permutations of (A₀A₃, A₁A₄, A₂A₅).</li>
+<li>Take all six translates of each cyclic rotation of (B₀B₃, A₃B₅, A₀B₂).</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>XY subscript difference, <em>y</em> − <em>x</em></th>
+<th>AA</th>
+<th>AB</th>
+<th>BA</th>
+<th>BB</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Plane at ∞</td>
+<td>–</td>
+<td>24</td>
+<td>24</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Family 1</td>
+<td>0</td>
+<td>1</td>
+<td>5</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Family 2</td>
+<td>1245</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Family 3</td>
+<td>3</td>
+<td>035</td>
+<td>013</td>
+<td>12345</td>
+</tr>
+</tbody>
+</table>
+<p>Digits denote individual residues. Translation covers every pair in each listed class. The table covers all 144 fresh XY pairs, exactly the number used by the plane and boxes. Cyclic symmetry gives the other projections. Thus each cluster adds 42 six-cycles.</p></main><footer><span>27 December 2026</span><span>Research note &nbsp; · &nbsp; 04 / 09</span></footer></section><section><header><span>Digital-ZEL &nbsp; / &nbsp; Number cubes</span><span>Joining</span></header><main><h1>Joining the pieces without extra edges</h1>
+<p>The center and clusters now cover every pair involving ∞ or lying inside one piece. To cover the rest, divide the twelve fresh symbols in each cluster into six pairs. Pair the center’s symbols other than ∞ into <em>k</em> = <em>b</em> + 2 pairs. Each new triple of pair indices will give one box.</p>
+<p>Index the outer pairs modulo <em>M</em> = 6<em>r</em>. Put the six pairs of a cluster in one residue class modulo <em>r</em>. A difference is eligible if it is nonzero modulo <em>r</em>, so there are <em>M</em> − 6 eligible differences.</p>
+<h2>Choosing three compatible differences</h2>
+<p>For each 0 ≤ <em>d</em> &lt; <em>M</em> use <em>p</em> = 2<em>d</em> if <em>d</em> &lt; 3<em>r</em>, and <em>p</em> = 2<em>d</em> + 1 − <em>M</em> otherwise. Keep rows where <em>d</em>, <em>p</em> and <em>h</em> = <em>p</em> − <em>d</em> mod <em>M</em> are all eligible. The two branches of <em>p</em> have opposite parities. The last difference is <em>d</em> or <em>d</em> + 1 modulo <em>M</em>. Thus each column is injective.</p>
+<p>Discard the six multiples of <em>r</em>. In the second branch <em>h</em> can lose three more rows at 4<em>r</em> − 1, 5<em>r</em> − 1 and 6<em>r</em> − 1. For even <em>r</em>, the only further problem is 2<em>d</em> divisible by <em>r</em> in the first branch with <em>d</em> congruent to <em>r</em>/2. For odd <em>r</em>, it is 2<em>d</em> + 1 divisible by <em>r</em> in the second branch with <em>d</em> congruent to (<em>r</em> − 1)/2. Either costs at most three rows.</p>
+<p>For <em>n</em> ≥ 49 keep <em>M</em> − 6 − <em>k</em> rows, possible since 6 ≤ <em>k</em> ≤ 11 and <em>M</em> ≥ 18. For the exception at order 47, <em>M</em> = 18 and <em>k</em> = 5. Instead use (<em>d</em>, <em>p</em>) = (1,2), (2,4), (4,8), (5,10), (7,14), (8,16), (10,5). The last row has <em>h</em> = 13.</p>
+<h2>Why every line is accounted for</h2>
+<p>For each retained row take (<em>i</em>, <em>i</em> + <em>d</em>, <em>i</em> + <em>p</em>) for every outer <em>i</em> modulo <em>M</em>. In each projection exactly <em>k</em> eligible differences are unused. Match these bijectively to the <em>k</em> center pairs on the omitted axis. For each matched difference <em>g</em> take its center pair with outer indices <em>i</em>, <em>i</em> + <em>g</em> for every <em>i</em>. Each cross-cluster pair now appears once. Each center–outer pair determines its difference and the missing outer index uniquely.</p>
+<p>The new boxes number <em>M</em>(<em>M</em> − 6 + 2<em>k</em>). Including the center and clusters, the six-cycle count is <em>Q</em> = <em>b</em>(<em>b</em> + 3) + 42<em>r</em> + <em>M</em>(<em>M</em> − 6 + 2<em>k</em>). The occupied cells number 37 + 12<em>b</em> + 6<em>Q</em> = (3<em>n</em>² − 1)/2, as required.</p></main><footer><span>27 December 2026</span><span>Research note &nbsp; · &nbsp; 05 / 09</span></footer></section><section><header><span>Digital-ZEL &nbsp; / &nbsp; Number cubes</span><span>Labels</span></header><main><h1>Turning the layout into consecutive sums</h1>
+<p>For each <em>b</em> choose the five constants (<em>a</em>, <em>u</em>, <em>c</em>, <em>e</em>, <em>f</em>) on pages 7 and 8. For 0 ≤ <em>t</em> &lt; <em>Q</em> write the six labels below around six-cycle <em>t</em>, in cyclic order.</p>
+<blockquote>
+<p><em>A</em> = 2(<em>Q</em> − <em>t</em>) + <em>a</em>, &nbsp; <em>B</em> = 2<em>Q</em> + <em>u</em> + <em>t</em>, &nbsp; <em>C</em> = 8<em>Q</em> + <em>c</em> + <em>t</em><br />
+<em>D</em> = <em>A</em> + 1, &nbsp; <em>E</em> = 4<em>Q</em> + <em>e</em> + <em>t</em>, &nbsp; <em>F</em> = 6<em>Q</em> + <em>f</em> + <em>t</em></p>
+</blockquote>
+<p>Write <em>m</em> = min(<em>u</em> + <em>c</em>, <em>e</em> + <em>f</em>). These two arguments differ by one. The table lists all sums from the six-cycles as half-open intervals. Two letters mean addition.</p>
+<table>
+<thead>
+<tr>
+<th>Labels</th>
+<th>First included</th>
+<th>First excluded</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A, D</td>
+<td><em>a</em> + 2</td>
+<td>2<em>Q</em> + <em>a</em> + 2</td>
+</tr>
+<tr>
+<td>B</td>
+<td>2<em>Q</em> + <em>u</em></td>
+<td>3<em>Q</em> + <em>u</em></td>
+</tr>
+<tr>
+<td>AB</td>
+<td>3<em>Q</em> + <em>a</em> + <em>u</em> + 1</td>
+<td>4<em>Q</em> + <em>a</em> + <em>u</em> + 1</td>
+</tr>
+<tr>
+<td>E</td>
+<td>4<em>Q</em> + <em>e</em></td>
+<td>5<em>Q</em> + <em>e</em></td>
+</tr>
+<tr>
+<td>DE</td>
+<td>5<em>Q</em> + <em>a</em> + <em>e</em> + 2</td>
+<td>6<em>Q</em> + <em>a</em> + <em>e</em> + 2</td>
+</tr>
+<tr>
+<td>F</td>
+<td>6<em>Q</em> + <em>f</em></td>
+<td>7<em>Q</em> + <em>f</em></td>
+</tr>
+<tr>
+<td>FA</td>
+<td>7<em>Q</em> + <em>a</em> + <em>f</em> + 1</td>
+<td>8<em>Q</em> + <em>a</em> + <em>f</em> + 1</td>
+</tr>
+<tr>
+<td>C</td>
+<td>8<em>Q</em> + <em>c</em></td>
+<td>9<em>Q</em> + <em>c</em></td>
+</tr>
+<tr>
+<td>CD</td>
+<td>9<em>Q</em> + <em>a</em> + <em>c</em> + 2</td>
+<td>10<em>Q</em> + <em>a</em> + <em>c</em> + 2</td>
+</tr>
+<tr>
+<td>BC, EF</td>
+<td>10<em>Q</em> + <em>m</em></td>
+<td>12<em>Q</em> + <em>m</em></td>
+</tr>
+</tbody>
+</table>
+<p>The outer rows interleave progressions of step two. Every other row progresses by one in one direction or the other. The remaining cycles fill the gaps by a finite identity. Consider the list</p>
+<blockquote>
+<p><em>a</em> + 2, <em>a</em> + 2, <em>u</em>, <em>a</em> + <em>u</em> + 1, <em>e</em>, <em>a</em> + <em>e</em> + 2, <em>f</em>, <em>a</em> + <em>f</em> + 1, <em>c</em>, <em>a</em> + <em>c</em> + 2, <em>m</em>, <em>m</em>.</p>
+</blockquote>
+<p>Let <em>s</em>(<em>v</em>) count its entries ≤ <em>v</em>, with multiplicity. Each constant <em>v</em> in the appendix stands for <em>v</em> + <em>Q s</em>(<em>v</em>). For each row of constants include the adjacent sums, with wraparound inside each cycle. The constant terms are exactly 1 through 74 + 24<em>b</em>, and every adjacent pair <em>v</em>, <em>w</em> satisfies <em>s</em>(<em>v</em>) + <em>s</em>(<em>w</em>) = <em>s</em>(<em>v</em> + <em>w</em>).</p>
+<p>Thus each gap value has shifted by exactly the length inserted before it by the table. This fills 1 through 74 + 24<em>b</em> + 12<em>Q</em> = 3<em>n</em>² − 1. The empty line supplies zero. The finite identity is checked in <code>Families.lean</code> and independently by <code>audit.py</code>.</p></main><footer><span>27 December 2026</span><span>Research note &nbsp; · &nbsp; 06 / 09</span></footer></section><section><header><span>Digital-ZEL &nbsp; / &nbsp; Number cubes</span><span>Certificate I</span></header><main><h1>The exceptional cycles</h1>
+<p>Each heading gives <em>b</em> and its parameters (<em>a</em>, <em>u</em>, <em>c</em>, <em>e</em>, <em>f</em>). The first two lines give the 22-cycle and the 15-cycle. Slashes separate successive four-cycles. Replace each constant <em>v</em> using the rule on page 6. All cycles close separately.</p>
+<p><strong>b = 3</strong> &nbsp; · &nbsp; (14, 28, 97, 51, 75)</p>
+<pre><code>1 106 31 83 25 46 49 24 23 21 58 43 27 38 77 54 75 6 132 13 28 63
+16 86 57 33 35 59 37 85 61 50 19 80 60 32 40
+2 128 8 18 / 3 36 17 116 / 4 51 66 78 / 5 9 125 10 / 7 98 11 113
+12 76 42 100 / 22 45 48 62 / 29 97 30 74 / 34 89 52 87
+</code></pre>
+<p><strong>b = 4</strong> &nbsp; · &nbsp; (20, 35, 115, 61, 88)</p>
+<pre><code>6 76 30 103 31 69 26 34 74 37 115 35 118 17 149 13 94 50 97 61 9 12
+22 99 68 41 42 98 71 72 33 92 47 123 36 101 44
+1 119 38 126 / 2 122 39 57 / 3 151 5 88 / 4 16 116 15 / 7 45 84 46
+8 155 10 138 / 11 64 48 62 / 14 63 27 40 / 23 79 25 55 / 24 65 49 32
+28 113 29 58 / 43 85 51 117
+</code></pre>
+<p><strong>b = 5</strong> &nbsp; · &nbsp; (24, 35, 128, 66, 98)</p>
+<pre><code>5 18 163 10 130 54 62 51 29 82 79 81 76 49 97 45 96 40 26 42 144 41
+3 35 4 106 53 92 47 48 30 87 75 101 88 70 104
+1 131 21 167 / 2 98 73 120 / 6 112 43 147 / 7 15 74 9 / 8 11 13 12
+14 166 17 165 / 27 72 103 34 / 28 56 65 86 / 31 77 32 59 / 33 105 67 102
+36 93 50 128 / 37 150 44 133 / 52 63 85 71 / 55 64 60 94 / 57 134 58 69
+</code></pre>
+<p><strong>b = 6</strong> &nbsp; · &nbsp; (25, 47, 150, 80, 116)</p>
+<pre><code>1 152 14 28 18 197 13 10 196 6 16 8 57 77 63 154 55 37 47 21 4 107
+3 17 86 7 27 98 29 115 52 156 15 11 158 53 61
+2 100 33 181 / 5 132 30 186 / 9 60 117 62 / 12 126 58 124 / 19 51 43 87
+31 119 36 149 / 32 146 44 128 / 35 110 54 141 / 38 101 88 41 / 39 50 109 66
+40 91 97 73 / 45 59 76 142 / 48 95 99 74 / 49 151 56 112 / 67 80 118 81
+72 121 83 120 / 75 82 123 90 / 78 85 116 96
+</code></pre>
+<h2>Worked example at order 47</h2>
+<p>Here <em>b</em> = 3, <em>r</em> = 3, <em>M</em> = 18 and <em>k</em> = 5. The center gives 18 six-cycles, the clusters give 126 and the joining boxes give 396, so <em>Q</em> = 540. There are nine squares. The support is 37 + 36 + 3,240 = 3,313.</p>
+<p>The first six-cycle has values 1,094, 1,108, 4,417, 1,095, 2,211 and 3,315. At <em>t</em> = 539 the last edge of type EF has sum 6,604. The exceptional cycles supply the remaining values through 6,626. The line atlas opens at that last sum.</p></main><footer><span>27 December 2026</span><span>Research note &nbsp; · &nbsp; 07 / 09</span></footer></section><section><header><span>Digital-ZEL &nbsp; / &nbsp; Number cubes</span><span>Certificate II</span></header><main><h1>Larger parameter sets</h1>
+<p><strong>b = 7</strong> &nbsp; · &nbsp; (31, 50, 166, 87, 128)</p>
+<pre><code>3 180 55 49 97 68 94 115 82 102 101 131 69 138 72 120 86 35 12 130 29 169
+10 137 62 140 11 14 66 58 105 100 44 149 36 71 93
+1 240 2 156 / 4 95 19 215 / 5 37 96 43 / 6 20 8 230 / 7 174 54 106
+9 216 21 218 / 13 18 176 57 / 15 17 179 50 / 16 60 153 61 / 22 166 23 56
+24 87 30 51 / 27 92 129 91 / 33 134 67 145 / 34 74 38 152 / 39 116 88 83
+40 128 89 135 / 41 109 45 132 / 46 141 90 136 / 52 73 53 170 / 59 64 127 84
+63 98 110 85
+</code></pre>
+<p><strong>b = 8</strong> &nbsp; · &nbsp; (33, 50, 176, 92, 135)</p>
+<pre><code>35 63 91 40 45 111 89 130 64 129 69 41 140 48 174 43 80 86 104 116 99 125
+7 150 68 144 103 142 121 136 101 112 102 67 9 239 21
+1 96 137 25 / 2 8 22 230 / 3 231 34 176 / 4 185 14 191 / 5 178 6 203
+11 54 204 55 / 12 17 16 228 / 13 151 95 18 / 15 182 24 226 / 19 139 47 149
+20 143 93 145 / 23 56 49 138 / 27 50 192 51 / 32 92 135 94 / 36 71 180 73
+37 82 141 115 / 38 90 42 117 / 39 83 84 88 / 44 62 46 74 / 52 202 53 81
+57 114 59 207 / 58 153 72 177 / 60 201 61 87 / 70 100 75 146
+</code></pre>
+<p><strong>b = 9</strong> &nbsp; · &nbsp; (36, 52, 194, 98, 149)</p>
+<pre><code>4 27 10 104 155 108 156 120 112 153 18 107 21 106 93 71 146 62 76 9 202 24
+11 19 13 109 92 57 198 70 95 41 110 77 47 150 102
+1 64 8 279 / 2 240 49 137 / 3 22 14 247 / 5 82 6 225 / 7 262 26 203
+12 118 74 169 / 15 258 17 257 / 16 152 33 99 / 20 246 35 251 / 23 61 96 63
+29 100 34 256 / 38 123 91 83 / 39 180 98 179 / 40 148 58 135 / 42 147 75 116
+43 162 79 166 / 44 67 140 97 / 45 176 68 145 / 46 73 90 126 / 48 53 143 69
+50 177 105 178 / 51 131 103 133 / 52 215 55 183 / 54 194 59 195 / 56 144 80 204
+60 94 66 173 / 78 142 81 89
+</code></pre>
+<h2>From cycles to an actual cube</h2>
+<p>The Lean proof checks that each cell has its own line and shares another line with its successor. The construction also leaves one line empty. Place each weight at its cell. The vertex and edge labels now give every positive target, and the empty line gives zero. There are exactly as many lines as targets, so the sums are distinct.</p>
+<p>The number of marks gives an upper bound on the support. The lower bound on page 1 forces equality. This is the step that connects the geometric construction to the optimization problem. See <code>Geometry.lift_ring</code> and <code>NumberCube.sharp_all</code>.</p>
+<p>The <a href="https://github.com/Digital-ZEL/open-math-agents/tree/certified-cubes-20261227/research/certified-cubes">research package</a> includes the Lean source, generators, checks and 17 Math Harness receipts.</p></main><footer><span>27 December 2026</span><span>Research note &nbsp; · &nbsp; 08 / 09</span></footer></section><section><header><span>Digital-ZEL &nbsp; / &nbsp; Number cubes</span><span>Signed entries</span></header><main><h1>Choosing a starting sum</h1>
+<p>Allow integer entries and ask for a run of 3<em>n</em>² consecutive sums. If we choose the first sum freely, the minimum stays the same. The construction starting at zero attains it, and the lower bound uses only distinctness. At order one all three directions read the same single entry. Thus the possible positive orders are exactly <em>n</em> ≥ 2.</p>
+<h2>A construction for any prescribed integer</h2>
+<p>Take a minimum cube starting at zero. To start at <em>a</em>, add <em>a</em> to one entry for each pair (<em>x</em>, <em>y</em>). Use the cell with the following third coordinate, starting all coordinates at zero.</p>
+<blockquote>
+<p><em>z</em> = (<em>x</em> + <em>y</em>) mod <em>n</em>.</p>
+</blockquote>
+<p>Fixing any two coordinates determines the third uniquely. Each line therefore meets exactly one changed position. Its sum increases by <em>a</em>, giving the interval from <em>a</em> through <em>a</em> + 3<em>n</em>² − 1. At most <em>n</em>² extra cells become nonzero. For <em>a</em> ≥ 0 every entry stays nonnegative.</p>
+<p>At order 47, a start of −5 gives 5,358 nonzero cells and all sums from −5 through 6,621 in the supplied example. The same number of cells need not be optimal for a prescribed start. Negative shifts can also cancel entries. At order two and start −1, the line at <em>x</em> = <em>y</em> = 0 reads −1 and 1. Its sum is zero even though both cells are occupied.</p>
+<h2>When zero is absent</h2>
+<p>If zero is outside the interval, every line has a nonzero contributor. The counting argument on page 1 then gives 4<em>s</em> ≥ 6<em>n</em>². For odd <em>n</em> this requires at least ⌊3<em>n</em>²/2⌋ + 1 cells. At order three the stronger layer argument already gives 14 for every interval.</p>
+<h2>What Lean proves</h2>
+<table>
+<thead>
+<tr>
+<th>Theorem in NumberCube</th>
+<th>Conclusion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>integer_optimum</code></td>
+<td>An optimal nonnegative integer cube and the signed lower bound</td>
+</tr>
+<tr>
+<td><code>minimum</code></td>
+<td>The least support when the first integer is free</td>
+</tr>
+<tr>
+<td><code>admissible</code></td>
+<td>Exactly the positive orders that admit such cubes</td>
+</tr>
+<tr>
+<td><code>any_start</code></td>
+<td>A support upper bound for each prescribed start</td>
+</tr>
+<tr>
+<td><code>odd_avoids_zero</code></td>
+<td>The improved bound for odd orders without zero</td>
+</tr>
+</tbody>
+</table>
+<p>The proof uses Lean 4.33.1 and Mathlib. Run <code>python3 -B replay.py</code> for the finite checks and see the README for kernel replay. This independent study of <a href="https://mathoverflow.net/questions/162476/">MathOverflow 162476</a> makes no claim of priority or external acceptance.</p></main><footer><span>27 December 2026</span><span>Research note &nbsp; · &nbsp; 09 / 09</span></footer></section></html>

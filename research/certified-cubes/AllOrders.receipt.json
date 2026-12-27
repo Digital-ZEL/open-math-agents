@@ -1,0 +1,41 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Numbering",
+        "sha256": "a3438064899479fdaa291daf6cb67ba09895c7b692d0f75d86340c761466c85b",
+        "replay": "replaying Numbering"
+      },
+      {
+        "name": "AllOrders",
+        "sha256": "191dbf172830000ff985e146d6e4a0e0f57d8acf34bf75a9ec634750e9bea1fc",
+        "replay": "replaying AllOrders"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "ca1e4bea962a3f18d48e36bda6330942af6a2b41c667e2e3b2f6fb11445374b6",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.sharp_all",
+    "statement": "NumberCube.sharp_all (n : ℕ) (hn : 2 ≤ n) :\n  (∃ C, NumberCube.Exact C ∧ NumberCube.support C = if n = 3 then 14 else 3 * n ^ 2 / 2) ∧\n    ∀ (C : NumberCube.Free.Array3 ℤ n),\n      NumberCube.Free.Distinct C → (if n = 3 then 14 else 3 * n ^ 2 / 2) ≤ NumberCube.Free.support C",
+    "statement_sha256": "8d00ff96f6b441409046d229a11e3b016780463fd89458ae4aa8f06b32957593",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 14.316,
+  "indexed": true,
+  "library_id": 100,
+  "reviewed_source_bytes": 4926,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "IntegerMinimum",
+        "sha256": "5dcff0300b44f886a7c567fbc63e65cb919e7d80ab8d4743b05a4017d3259bfc",
+        "replay": "replaying IntegerMinimum"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "9f3478720adabb6adac4481e12a21ff7bb8e0ce7d047aab93ea9d1e61f419a9a",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.integer_optimum",
+    "statement": "NumberCube.integer_optimum (n : ℕ) (hn : 2 ≤ n) :\n  (∃ C,\n      (∀ (i j k : Fin n), 0 ≤ C i j k) ∧\n        Function.Injective (NumberCube.Free.line C) ∧\n          Finset.image (NumberCube.Free.line C) Finset.univ = Finset.Icc 0 (3 * ↑n ^ 2 - 1) ∧\n            NumberCube.Free.support C = if n = 3 then 14 else 3 * n ^ 2 / 2) ∧\n    ∀ (C : Fin n → Fin n → Fin n → ℤ),\n      Function.Injective (NumberCube.Free.line C) → (if n = 3 then 14 else 3 * n ^ 2 / 2) ≤ NumberCube.Free.support C",
+    "statement_sha256": "784d64739784e667d966eef8ad8bd7f64bc59ae7c9697f20aa78332ed3ea4097",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 9.006,
+  "indexed": true,
+  "library_id": 101,
+  "reviewed_source_bytes": 2769,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

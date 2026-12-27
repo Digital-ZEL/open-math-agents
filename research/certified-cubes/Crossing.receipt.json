@@ -1,0 +1,41 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "CrossingDefs",
+        "sha256": "31de1fa5e86f3af3e6e73632fa9bf3cfcc64a480970ab2cfeee87ad113572b70",
+        "replay": "replaying CrossingDefs"
+      },
+      {
+        "name": "Crossing",
+        "sha256": "55b811ad079cc572263c2c391f8d8e6ca25fead341ab54aac5257c89998fdc4c",
+        "replay": "replaying Crossing"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "b1a9307145875405ae1329e2914fdce2ecc50d68ca82d37414a1cc7d6346ec93",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Joining.crossing",
+    "statement": "NumberCube.Joining.crossing (r k : ℕ) (hr : 3 ≤ r) (hk : k ≤ 11) (hw : ∃ D p h, NumberCube.Joining.Works r k D p h) :\n  ∃ x y z,\n    (∀ (i : Fin (6 * r * (6 * r - 6 - k + 3 * k))),\n        NumberCube.Joining.Cross (x i) (y i) ∧\n          NumberCube.Joining.Cross (x i) (z i) ∧ NumberCube.Joining.Cross (y i) (z i)) ∧\n      (Function.Injective fun i => (x i, y i)) ∧\n        (Function.Injective fun i => (x i, z i)) ∧ Function.Injective fun i => (y i, z i)",
+    "statement_sha256": "75144606a92b4090db83a4b6228be9696a188b2b59fc8901973ac63cd82e7e67",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 22.454,
+  "indexed": true,
+  "library_id": 95,
+  "reviewed_source_bytes": 7387,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

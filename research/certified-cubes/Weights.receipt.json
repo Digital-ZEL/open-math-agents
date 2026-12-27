@@ -1,0 +1,40 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "TileDefs",
+        "sha256": "d39195d0c91c8bc992cc386c0c3257f18d599c802e2f3f7694682e2db8842f62",
+        "replay": "replaying TileDefs"
+      },
+      {
+        "name": "Weights",
+        "sha256": "0415b94fe4d0bcbb68601543977617042f613e9ebe1903cd99c4fa5b98021525",
+        "replay": "replaying Weights"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "17eeb1b271943083edd720a7792b152c8a83c945a96542ff10b6817d053f58dd",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Geometry.seed_weights",
+    "statement": "NumberCube.Geometry.seed_weights (b Q : ℕ) (hb : b ≤ 9) :\n  ∃ w,\n    ∀ (k : ℕ),\n      (∃ v ∈ NumberCube.OddLabels.seed (NumberCube.OddLabels.family b), NumberCube.OddLabels.eval Q v = k) →\n        ∃ i < 37 + 12 * b, w i = k ∨ w i + w (NumberCube.Geometry.cycleStep b i) = k",
+    "statement_sha256": "babc4cc9ad34bf524b8455626fc373c491c0d2a9fd58527448d300651a81ebd3",
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 14.778,
+  "indexed": true,
+  "library_id": 99,
+  "reviewed_source_bytes": 6435,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

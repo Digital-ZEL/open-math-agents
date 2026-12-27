@@ -1,0 +1,15 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "TileDefs",
+      "sha256": "d39195d0c91c8bc992cc386c0c3257f18d599c802e2f3f7694682e2db8842f62"
+    },
+    {
+      "name": "Weights",
+      "sha256": "0415b94fe4d0bcbb68601543977617042f613e9ebe1903cd99c4fa5b98021525"
+    }
+  ],
+  "theorem": "NumberCube.Geometry.seed_weights",
+  "statement_sha256": "babc4cc9ad34bf524b8455626fc373c491c0d2a9fd58527448d300651a81ebd3"
+}

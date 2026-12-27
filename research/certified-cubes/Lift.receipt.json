@@ -1,0 +1,41 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "TileDefs",
+        "sha256": "d39195d0c91c8bc992cc386c0c3257f18d599c802e2f3f7694682e2db8842f62",
+        "replay": "replaying TileDefs"
+      },
+      {
+        "name": "Lift",
+        "sha256": "974edc305e7f798c2d4097cdcda5693b5df1fb8cf5c523b9e3576e4c126efe2a",
+        "replay": "replaying Lift"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "2073518d2b0cb480b4e9a00f463251ef0e55148f02553529dfe2d92215392242",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Geometry.lift_ring",
+    "statement": "NumberCube.Geometry.lift_ring {n : ℕ} {I A : Type} [Fintype I] [Fintype A] (ha : Fintype.card A = n)\n  (hi : Fintype.card I = if n = 3 then 14 else (6 * n ^ 2 + 1) / 4) (v : I → NumberCube.Geometry.Pt A) (next : I → I)\n  (hn : ∀ (i : I), next i ≠ i) (hg : NumberCube.Geometry.IsRing v next)\n  (hz : ∃ d a c, ∀ (i : I), NumberCube.Geometry.pr d (v i) ≠ (a, c)) (w : I → ℕ)\n  (hw : ∀ (k : ℕ), 1 ≤ k → k < 3 * n ^ 2 → ∃ i, w i = k ∨ w i + w (next i) = k) :\n  ∃ C, NumberCube.Exact C ∧ NumberCube.support C = if n = 3 then 14 else (6 * n ^ 2 + 1) / 4",
+    "statement_sha256": "e22d82f738ff203c05a299696d64eab9d6941408bea2ed52f05fd5dad38b7f42",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 18.758,
+  "indexed": true,
+  "library_id": 97,
+  "reviewed_source_bytes": 3656,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

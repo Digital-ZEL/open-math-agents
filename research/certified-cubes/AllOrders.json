@@ -1,0 +1,15 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Numbering",
+      "sha256": "a3438064899479fdaa291daf6cb67ba09895c7b692d0f75d86340c761466c85b"
+    },
+    {
+      "name": "AllOrders",
+      "sha256": "191dbf172830000ff985e146d6e4a0e0f57d8acf34bf75a9ec634750e9bea1fc"
+    }
+  ],
+  "theorem": "NumberCube.sharp_all",
+  "statement_sha256": "8d00ff96f6b441409046d229a11e3b016780463fd89458ae4aa8f06b32957593"
+}

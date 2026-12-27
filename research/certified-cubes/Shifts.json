@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Shifts",
+      "sha256": "fd7268e8c46213ca1b7cc5bda7a1d87a4f3e578a68928383b87996046f9604cf"
+    }
+  ],
+  "theorem": "NumberCube.any_start",
+  "statement_sha256": "0b89a52cb073c890fd94ff12c75fb10b9f805feb6c134d6da799914211502b3a"
+}

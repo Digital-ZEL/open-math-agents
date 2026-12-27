@@ -1,0 +1,46 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Glue",
+        "sha256": "a99f4ef4d330a073ff42cc8710cbbeec886ecc9688e4950043f2deaf44a218b0",
+        "replay": "replaying Glue"
+      },
+      {
+        "name": "Maps",
+        "sha256": "4ebf4d586303d157bb002b5eb7ccc33235d7038154c739cfa9318e6c444976c7",
+        "replay": "replaying Maps"
+      },
+      {
+        "name": "Assembly",
+        "sha256": "a658595d41d25b979325acd9b4deae7ae791245676dc88c1d487b815a8796b0c",
+        "replay": "replaying Assembly"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "83832a5dc7a1899aab11223c923b82f5515c59b004ba500600193bba987ab1a4",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Geometry.assembly",
+    "statement": "NumberCube.Geometry.assembly (r b : ℕ) (hr : 3 ≤ r) (hl : 3 ≤ b) (hu : b ≤ 9)\n  (hw : ∃ D p h, NumberCube.Joining.Works r (b + 2) D p h) :\n  ∃ v,\n    NumberCube.Geometry.IsRing v (NumberCube.Geometry.succMark r b (NumberCube.Geometry.boxes r b)) ∧\n      ∃ d a c,\n        ∀ (i : NumberCube.Geometry.Marks r b (NumberCube.Geometry.boxes r b)), NumberCube.Geometry.pr d (v i) ≠ (a, c)",
+    "statement_sha256": "310f3869d6b3794292c32eeb1901e485b2f9b60dc369075908066320a00dd682",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 20.873,
+  "indexed": true,
+  "library_id": 98,
+  "reviewed_source_bytes": 11589,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

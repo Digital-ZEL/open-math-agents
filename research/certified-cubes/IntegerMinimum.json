@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "IntegerMinimum",
+      "sha256": "5dcff0300b44f886a7c567fbc63e65cb919e7d80ab8d4743b05a4017d3259bfc"
+    }
+  ],
+  "theorem": "NumberCube.integer_optimum",
+  "statement_sha256": "784d64739784e667d966eef8ad8bd7f64bc59ae7c9697f20aa78332ed3ea4097"
+}

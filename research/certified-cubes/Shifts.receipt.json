@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Shifts",
+        "sha256": "fd7268e8c46213ca1b7cc5bda7a1d87a4f3e578a68928383b87996046f9604cf",
+        "replay": "replaying Shifts"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "0ca26df774cb4be7974a56cdda4ba77dc518922524d758d711f45b16c8702e7b",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.any_start",
+    "statement": "NumberCube.any_start (n : ℕ) (hn : 2 ≤ n) (a : ℤ) :\n  ∃ C,\n    NumberCube.Free.Distinct C ∧\n      Finset.image (NumberCube.Free.line C) Finset.univ = Finset.Icc a (a + 3 * ↑n ^ 2 - 1) ∧\n        NumberCube.Free.support C ≤ (if n = 3 then 14 else 3 * n ^ 2 / 2) + n ^ 2 ∧\n          (0 ≤ a → ∀ (i j k : Fin n), 0 ≤ C i j k)",
+    "statement_sha256": "0b89a52cb073c890fd94ff12c75fb10b9f805feb6c134d6da799914211502b3a",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 9.564,
+  "indexed": true,
+  "library_id": 102,
+  "reviewed_source_bytes": 2883,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

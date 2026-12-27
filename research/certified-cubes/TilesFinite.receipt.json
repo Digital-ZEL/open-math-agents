@@ -1,0 +1,45 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "TileDefs",
+        "sha256": "d39195d0c91c8bc992cc386c0c3257f18d599c802e2f3f7694682e2db8842f62",
+        "replay": "replaying TileDefs"
+      },
+      {
+        "name": "TilesFiniteCheck",
+        "sha256": "efd6e3050cec52108ae10404562c35c3fe393dc672efeacf89c72cb6b84693d9",
+        "replay": "replaying TilesFiniteCheck"
+      },
+      {
+        "name": "TilesFinite",
+        "sha256": "db96efdd8d0cdbb23aa99277c834d233568a443ae3af699b7ded99ed8d333179",
+        "replay": "replaying TilesFinite"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "6fd906e085c513d410a321e428c8c3e2125b0cb707eac036450acda1d81def3a",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Geometry.center_exists",
+    "statement": "NumberCube.Geometry.center_exists (b : ℕ) (hl : 3 ≤ b) (hu : b ≤ 9) :\n  ∃ v,\n    NumberCube.Geometry.IsRing v (NumberCube.Geometry.nextCenter b) ∧\n      ∃ d a c, ∀ (i : Fin (37 + 12 * b + 6 * (b * (b + 3)))), NumberCube.Geometry.pr d (v i) ≠ (a, c)",
+    "statement_sha256": "341c17beed86fb5864978988fa4e389d118c41a424f83375cf5fc5a9ff5cd320",
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 46.285,
+  "indexed": true,
+  "library_id": 96,
+  "reviewed_source_bytes": 58807,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

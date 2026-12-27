@@ -1,0 +1,96 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Case3",
+        "sha256": "0280c70b406934abc89c5e28bfb6c7a221a8d618ffd278d98d768c1e2ae3b42f",
+        "replay": "replaying Case3"
+      },
+      {
+        "name": "Case5",
+        "sha256": "95c8a4ffbe17e5f67ca4aa3d0ff08b04b5df874c6dfc903aabd13c6203b09f41",
+        "replay": "replaying Case5"
+      },
+      {
+        "name": "Case7",
+        "sha256": "bad6e7288eae6a05ba4f024c5c1ff8a988fb6269c97efeb3d6a4c3026e7cdbdf",
+        "replay": "replaying Case7"
+      },
+      {
+        "name": "Case9",
+        "sha256": "d94bf0b96674c307c572f2ffdeddd2fc3eb4477f616c67cb82b359eb3bfce590",
+        "replay": "replaying Case9"
+      },
+      {
+        "name": "Case11",
+        "sha256": "39a574c1110a6fd4e1b2a3dcda4deb8b9d0a7668f5455778caf083edf2c80a0c",
+        "replay": "replaying Case11"
+      },
+      {
+        "name": "Case13",
+        "sha256": "40e71eb65b9013d340c7626472ba07a266d9abaf7bf23c4b9b385d9c8af43440",
+        "replay": "replaying Case13"
+      },
+      {
+        "name": "Case15",
+        "sha256": "85abe3fcd52c8bcaa14a63141ea39f2c21fafd0692c81d9a78d60f15f10c6d5a",
+        "replay": "replaying Case15"
+      },
+      {
+        "name": "Case17",
+        "sha256": "8d27cf5c2007b44240d713799219e1d4b35aba6e9cf108003d9bfdb88d393114",
+        "replay": "replaying Case17"
+      },
+      {
+        "name": "Case19",
+        "sha256": "5b9afdcf4142775bc0236e24e846a1d813a48dedd05f8eea9ceb9341e5156644",
+        "replay": "replaying Case19"
+      },
+      {
+        "name": "Case21",
+        "sha256": "17d25f98d96ca68cbe3ca4300e4e3a4ef3a051f1b157e0d34ac550572af8af8b",
+        "replay": "replaying Case21"
+      },
+      {
+        "name": "Case23",
+        "sha256": "61027a1fe2d55cb003c85ba89cc0edb9591e9b1a88800771c0cf5aa0d9efcc52",
+        "replay": "replaying Case23"
+      },
+      {
+        "name": "Case25",
+        "sha256": "18333f60f1527f9f68260b9e15e21c252cbf4026f19793ca5438e543c0f5389f",
+        "replay": "replaying Case25"
+      },
+      {
+        "name": "Case27",
+        "sha256": "b9da5cdc702914d3c5f1313938475906837385a4bc50cb94dd2e01e8f1c84930",
+        "replay": "replaying Case27"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "509be8225300c7268ece2d52b95bfc529eee397936ea689555d496c3d4faf6c0",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Sparse.verified27",
+    "statement": "NumberCube.Sparse.verified27 :\n  NumberCube.Exact (NumberCube.Sparse.build (NumberCube.Sparse.points 27 1093 NumberCube.Sparse.data27)) ∧\n    NumberCube.support (NumberCube.Sparse.build (NumberCube.Sparse.points 27 1093 NumberCube.Sparse.data27)) = 1093",
+    "statement_sha256": "b1ad7561a02752439e741969783f1e4d62eaac640fa26fb788a611ad0167fa22",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 136.146,
+  "indexed": true,
+  "library_id": 89,
+  "reviewed_source_bytes": 181152,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

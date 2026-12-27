@@ -1,0 +1,56 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Case29",
+        "sha256": "d90bb23fb8c51ec4e5fb8b92b761db2c186cf6e4b840905c95ced162332316ee",
+        "replay": "replaying Case29"
+      },
+      {
+        "name": "Case31",
+        "sha256": "64350545d0274ddf50e44a9b86b5cf26fbfba4c0fa1d58a737c0233a5442bab5",
+        "replay": "replaying Case31"
+      },
+      {
+        "name": "Case33",
+        "sha256": "806a0d27f9a29c773b5188abff73b5f03cf34716a28eb1eb34e630cfed8c2764",
+        "replay": "replaying Case33"
+      },
+      {
+        "name": "Case35",
+        "sha256": "db915bb8d7fca2036da269bedf57018509d6e7ba9b4c1d9ae27ee28f5ebc1424",
+        "replay": "replaying Case35"
+      },
+      {
+        "name": "Case37",
+        "sha256": "72a7a0a191e2838ac3857d92d2539580fc04c071c388d8f682056f9fd78790ad",
+        "replay": "replaying Case37"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "8f67cd0086701ae31398b8cf4f13b39904b4856352e58d74dd4ec48acc9390b9",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Sparse.verified37",
+    "statement": "NumberCube.Sparse.verified37 :\n  NumberCube.Exact (NumberCube.Sparse.build (NumberCube.Sparse.points 37 2053 NumberCube.Sparse.data37)) ∧\n    NumberCube.support (NumberCube.Sparse.build (NumberCube.Sparse.points 37 2053 NumberCube.Sparse.data37)) = 2053",
+    "statement_sha256": "ca64fc8a6f5ff31f7eeb13c12ea774ed4c3d4623005bf9f3921290542f194c58",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 111.494,
+  "indexed": true,
+  "library_id": 87,
+  "reviewed_source_bytes": 304890,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
