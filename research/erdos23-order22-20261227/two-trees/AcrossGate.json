@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Across",
+      "sha256": "8d324f233608b4645fb44de627ee15aa7b1c90d3b353c2004388b482798bb009"
+    }
+  ],
+  "theorem": "Across.anyPivot",
+  "statement_sha256": "7e7ea128ae81d390601abf44da29f3f147d8f4f86eb9e432a4340d78d1dee335"
+}

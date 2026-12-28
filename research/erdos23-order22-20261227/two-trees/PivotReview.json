@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "OpenPivot",
+        "sha256": "593141daf9d0b294631f161d1047d460c35df2efdc8fc51896aa9686c090b63a",
+        "replay": "replaying OpenPivot"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "9f1b5ca0b053518c5df7a87bb623ce07221329a5e5e7ff31c30c484f50a63bb2",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "OpenPivot.pivot",
+    "statement": "OpenPivot.pivot {n a : ℕ} {D : BaseCut.Matrix n → Prop} {tests : ℕ → List (Equiv.Perm (Fin n))} (sum : n + a = 21)\n  (pos : 0 < a) (checked : OpenPivot.Leaves D a tests)\n  (liftRow :\n    ∀ (G : SimpleGraph Nine.V) (T N : Finset Nine.V) (A : Nine.V → Finset Nine.V),\n      N.card = a →\n        (∀ i ∈ N, A i ⊆ T ∧ Gain.Free G (A i)) →\n          ∀ (f : Fin n ≃ ↑↑T),\n            D (BaseCut.matrix G T f) → ∃ S ⊆ T, Support.inside G T S + 2 * ∑ j ∈ N, Gain.fee (A j) S ≤ 34)\n  (G : SimpleGraph Nine.V) (W : Finset Nine.V) (tri : G.CliqueFree 3) (size : W.card = 22) (v : Nine.V) (hv : v ∈ W)\n  (dv : Gain.d G W v = a) : Gain.Good G W",
+    "statement_sha256": "425431a4df3bfbf660c738d11eff79bd1a8de7b2bebac8c40d14044ecf859268",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 173.801,
+  "indexed": true,
+  "library_id": 936,
+  "reviewed_source_bytes": 4596,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

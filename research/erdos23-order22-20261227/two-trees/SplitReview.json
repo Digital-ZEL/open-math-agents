@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "WalkLeaves",
+        "sha256": "5546bf10b21ddb6f35c9c183fcea6c1be764e2d3c568bbabf762cb5b52d67599",
+        "replay": "replaying WalkLeaves"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "95d5fcbaefaa79d77a1cfa5a5cf25dbcbc10c30e50fc1aeb83f36fa222a8039a",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "WalkLeaves.split_at",
+    "statement": "WalkLeaves.split_at {n : ℕ} (a : ℕ) (screen : ℕ → PrefixTree.Edges n → Bool) (ok : PrefixTree.Edges n → Bool)\n  (r k : ℕ) :\n  WalkLeaves.every (PrefixTree.enumerate a screen k) (WalkLeaves.walk a screen ok r k) = true ↔\n    ∀ F ∈ PrefixTree.enumerate a screen (k + r), ok F = true",
+    "statement_sha256": "65a94e4c210071625eb76c0cccb6665bc7e790093509cc58b938d75afb50ce9f",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 25.726,
+  "indexed": true,
+  "library_id": 935,
+  "reviewed_source_bytes": 2358,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

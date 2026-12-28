@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "WalkLeaves",
+      "sha256": "5546bf10b21ddb6f35c9c183fcea6c1be764e2d3c568bbabf762cb5b52d67599"
+    }
+  ],
+  "theorem": "WalkLeaves.checked",
+  "statement_sha256": "e169c14da3ab7206e9e97f65a503a8cf47bb2ec3d9729b7b145139d44c33b765"
+}

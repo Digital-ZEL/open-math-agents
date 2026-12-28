@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Across",
+      "sha256": "8d324f233608b4645fb44de627ee15aa7b1c90d3b353c2004388b482798bb009"
+    }
+  ],
+  "theorem": "Across.remaining",
+  "statement_sha256": "242c380e7ed8174d656f5f4bddf2ac7827f61ebc9987168ae73af721321222f0"
+}

@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "TwoBooleans",
+        "sha256": "0f817cf14dbd624dea1cfd9cfff591c23f57229d271aec66b83a5338ea80a132",
+        "replay": "replaying TwoBooleans"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "eea60ac48785e0a741c2d6ed52aa9d5c2201bd583361432290376e542df26c8a",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "TwoBooleans.remaining",
+    "statement": "TwoBooleans.remaining (s : ℕ → List (Equiv.Perm (Fin 13))) (t : ℕ → List (Equiv.Perm (Fin 14)))\n  (left : BranchCut.Graph 13 → Option Core13.Row) (right : BranchCut.Graph 14 → Option Core14.Row)\n  (u : PrefixTree.Edges 13 → ProofLeaves.Proposal 13) (v : PrefixTree.Edges 14 → ProofLeaves.Proposal 14)\n  (small : TwoBooleans.audit 8 54 s (TwoBooleans.packed13 left) u = true)\n  (large : TwoBooleans.audit 7 56 t (TwoBooleans.packed14 right) v = true) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "43ebb159e6a587577456e516ea7993519b6d917259cc3077deb02b0e46bae5e9",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 196.165,
+  "indexed": true,
+  "library_id": 938,
+  "reviewed_source_bytes": 2173,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

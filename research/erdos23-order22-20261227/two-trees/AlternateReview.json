@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Across",
+        "sha256": "8d324f233608b4645fb44de627ee15aa7b1c90d3b353c2004388b482798bb009",
+        "replay": "replaying Across"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "ce46386550fd048ede28df900827a0da12837f659a90eff1ba8a25baa67a1232",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Across.remaining",
+    "statement": "Across.remaining {s : ℕ → List (Equiv.Perm (Fin 13))} {t : ℕ → List (Equiv.Perm (Fin 14))}\n  (small : OpenPivot.Leaves TwoTrees.Row13 8 s) (large : OpenPivot.Leaves TwoTrees.Row14 7 t) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "242c380e7ed8174d656f5f4bddf2ac7827f61ebc9987168ae73af721321222f0",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 174.244,
+  "indexed": true,
+  "library_id": 937,
+  "reviewed_source_bytes": 1920,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ScanLeaves",
+      "sha256": "6463e4a23183c89ddaf41ccb6a91f74920cf2336f0b03f9d520009cc5de770d7"
+    }
+  ],
+  "theorem": "ProofLeaves.scan",
+  "statement_sha256": "2b6fc2eecd6691d502761edb7ca1cccf286ed067404b87aa1c8e5686b5ee7906"
+}

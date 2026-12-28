@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Across",
+        "sha256": "8d324f233608b4645fb44de627ee15aa7b1c90d3b353c2004388b482798bb009",
+        "replay": "replaying Across"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "7bc1b6ef4862a41b3b6d41f7dc70efbf688382a3e77bad4d42d1fe37e3c5cd87",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Across.anyPivot",
+    "statement": "Across.anyPivot {s : ℕ → List (Equiv.Perm (Fin 13))} {t : ℕ → List (Equiv.Perm (Fin 14))}\n  (small : OpenPivot.Leaves TwoTrees.Row13 8 s) (large : OpenPivot.Leaves TwoTrees.Row14 7 t) (G : SimpleGraph Nine.V)\n  (W : Finset Nine.V) (tri : G.CliqueFree 3) (size : W.card = 22) (v : Nine.V) (hv : v ∈ W)\n  (dv : Gain.d G W v = 7 ∨ Gain.d G W v = 8) : Gain.Good G W",
+    "statement_sha256": "7e7ea128ae81d390601abf44da29f3f147d8f4f86eb9e432a4340d78d1dee335",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 271.384,
+  "indexed": true,
+  "library_id": 934,
+  "reviewed_source_bytes": 1920,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "ScanLeaves",
+        "sha256": "6463e4a23183c89ddaf41ccb6a91f74920cf2336f0b03f9d520009cc5de770d7",
+        "replay": "replaying ScanLeaves"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "782c55eee900acb11c76306e72539c077d10054ff58889839299bcfc3a40d03d",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "ProofLeaves.scan",
+    "statement": "ProofLeaves.scan {n : ℕ} (alternative : BranchCut.Graph n → Bool) (a lo hi : ℕ) (tests : ℕ → List (Equiv.Perm (Fin n)))\n  (proposal : PrefixTree.Edges n → ProofLeaves.Proposal n) :\n  (ProofLeaves.misses alternative a lo hi tests proposal).card = 0 ↔\n    ProofLeaves.run alternative a lo hi tests proposal = true",
+    "statement_sha256": "2b6fc2eecd6691d502761edb7ca1cccf286ed067404b87aa1c8e5686b5ee7906",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 25.139,
+  "indexed": true,
+  "library_id": 932,
+  "reviewed_source_bytes": 873,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "RangeTree",
+        "sha256": "1d424d371a60f10b1cea188cc458bf209b9ec0ba41e5f10b7c3c0e6b21e9799c",
+        "replay": "replaying RangeTree"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "999808d2e88fc4dd138c350ea0e482928632074683b0eec069f13b1bf2d7c7e3",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "RangeTree.complete",
+    "statement": "RangeTree.complete {n a lo hi : ℕ} (H : BaseCut.Matrix n) (h : RangeTree.Band H a lo hi)\n  (tests : ℕ → List (Equiv.Perm (Fin n))) :\n  ∃ p,\n    ∃ E ∈ PrefixTree.enumerate a (RangeTree.screen lo hi a tests) n,\n      PrefixTree.adj E = Orderly.act H p ∧ RangeTree.Peak (PrefixTree.adj E) a lo hi",
+    "statement_sha256": "67d6c69bf7cf532b5be32a1c9fdfc286a0f84bf48d0ed32f9c3cd2d1433ab7d8",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 18.643,
+  "indexed": true,
+  "library_id": 926,
+  "reviewed_source_bytes": 7557,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

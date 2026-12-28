@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "RangeTree",
+      "sha256": "1d424d371a60f10b1cea188cc458bf209b9ec0ba41e5f10b7c3c0e6b21e9799c"
+    }
+  ],
+  "theorem": "RangeTree.complete",
+  "statement_sha256": "67d6c69bf7cf532b5be32a1c9fdfc286a0f84bf48d0ed32f9c3cd2d1433ab7d8"
+}

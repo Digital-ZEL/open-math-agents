@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ProofLeaves",
+      "sha256": "bfd93fb50fc5e8a31ed9f9985ecb36a9c372fd238afa7a09c43f6e11239d36ca"
+    }
+  ],
+  "theorem": "ProofLeaves.certified",
+  "statement_sha256": "96f7e850ba247e752d0d3dd50ccfe66d217f94da4be6cca3d7d14a2c8aebc64b"
+}

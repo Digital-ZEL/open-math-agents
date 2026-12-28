@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "ProofLeaves",
+        "sha256": "bfd93fb50fc5e8a31ed9f9985ecb36a9c372fd238afa7a09c43f6e11239d36ca",
+        "replay": "replaying ProofLeaves"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "0d3282926d7f255ff7ef409449cd2402f1f3c22c0d6fb49172d8467518514c18",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "ProofLeaves.reach",
+    "statement": "ProofLeaves.reach {n a lo hi : ℕ} {D : BaseCut.Matrix n → Prop} {tests : ℕ → List (Equiv.Perm (Fin n))}\n  (checked : ProofLeaves.Ready D a lo hi tests) (H : BaseCut.Matrix n) (h : RangeTree.Band H a lo hi) :\n  ∃ p, D (Orderly.act H p) ∨ BaseCut.Weights (Orderly.act H p) a",
+    "statement_sha256": "5e09ee96b3a673053532df46036c430c80e25b552d5b0535d62a4ed5ebc00df9",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 16.963,
+  "indexed": true,
+  "library_id": 927,
+  "reviewed_source_bytes": 2576,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

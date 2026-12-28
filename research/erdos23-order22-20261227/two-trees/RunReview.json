@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "ProofLeaves",
+        "sha256": "bfd93fb50fc5e8a31ed9f9985ecb36a9c372fd238afa7a09c43f6e11239d36ca",
+        "replay": "replaying ProofLeaves"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "29239ff453e093f24b6e52fdef27b17f1c0b0dc07c6d7d6e9fa9847ae567184d",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "ProofLeaves.certified",
+    "statement": "ProofLeaves.certified {n a lo hi : ℕ} {D : BaseCut.Matrix n → Prop} (alternative : BranchCut.Graph n → Bool)\n  (valid : ∀ (g : BranchCut.Graph n), alternative g = true → D (BranchCut.rel g))\n  {tests : ℕ → List (Equiv.Perm (Fin n))} (proposal : PrefixTree.Edges n → ProofLeaves.Proposal n)\n  (h : ProofLeaves.run alternative a lo hi tests proposal = true) : ProofLeaves.Ready D a lo hi tests",
+    "statement_sha256": "96f7e850ba247e752d0d3dd50ccfe66d217f94da4be6cca3d7d14a2c8aebc64b",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 17.484,
+  "indexed": true,
+  "library_id": 928,
+  "reviewed_source_bytes": 2576,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

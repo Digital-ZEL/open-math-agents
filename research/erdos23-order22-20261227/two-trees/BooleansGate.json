@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "TwoBooleans",
+      "sha256": "0f817cf14dbd624dea1cfd9cfff591c23f57229d271aec66b83a5338ea80a132"
+    }
+  ],
+  "theorem": "TwoBooleans.remaining",
+  "statement_sha256": "43ebb159e6a587577456e516ea7993519b6d917259cc3077deb02b0e46bae5e9"
+}

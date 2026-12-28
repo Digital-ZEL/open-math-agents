@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "OpenPivot",
+      "sha256": "593141daf9d0b294631f161d1047d460c35df2efdc8fc51896aa9686c090b63a"
+    }
+  ],
+  "theorem": "OpenPivot.pivot",
+  "statement_sha256": "425431a4df3bfbf660c738d11eff79bd1a8de7b2bebac8c40d14044ecf859268"
+}
