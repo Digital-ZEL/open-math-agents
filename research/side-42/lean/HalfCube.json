@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "HalfCube",
+      "sha256": "15eed12dd8e3dde50c8d901c3edf8060e30018b2c56e2deb155c785a593a6395"
+    }
+  ],
+  "theorem": "NumberCube.Half.minimum",
+  "statement_sha256": "ea26b6bc36775ee6030985ac6d827c90c8ce15d37e5ec28efe971b2ba95e28c5"
+}
