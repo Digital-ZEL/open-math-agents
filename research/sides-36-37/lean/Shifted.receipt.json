@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Shifted",
+        "sha256": "1fd9d801e483adba398792ade32c159ab15165bcfa3b07b70e4cb331a526a48e",
+        "replay": "replaying Shifted"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "2e6fc0a064e934ceef483bcc6a9cb33b0d564cb6aa1492cb54770f73de777fc6",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.shifted_lower",
+    "statement": "NumberCube.shifted_lower {n s u : ℕ} {a e : ℤ} (hn : 3 ≤ n) (ha : 0 < NumberCube.endStart n a)\n  (hh : 3 * ↑n ^ 2 ≤ 2 * ↑s) (hr : 9 * ↑s ≤ 15 * ↑n ^ 2) (he : e ≤ 13)\n  (eq : 2 * NumberCube.endStart n a + 2 * e = 27 * ↑s + 1 - 39 * ↑n ^ 2) (hu : u ∈ NumberCube.fixedSupport n a) : s ≤ u",
+    "statement_sha256": "6b8cc99573ae557f6d83cda72b1a7d5ec4738fd2f74b3fb2497aeab2d9e789a9",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "6cbe32e4764d66bd290973b308abf2224e7501330f91775429c1bc4fc5cf2530"
+  },
+  "seconds": 7.152,
+  "indexed": true,
+  "library_id": 1023,
+  "reviewed_source_bytes": 868,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
