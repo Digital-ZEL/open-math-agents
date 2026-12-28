@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Fifteen7",
+      "sha256": "e412b12567d36e40e1d2e30f283d6bcbe6dda8874b697ed2693ced9d071f5b8f"
+    }
+  ],
+  "theorem": "NumberCube.Fifteen7.attained",
+  "statement_sha256": "acbe0e23831184d0c93aabced12a92fd86ccbde9ea07f5c3225e9a1116affdcc"
+}

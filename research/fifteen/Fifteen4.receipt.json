@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Fifteen4",
+        "sha256": "12d0d8a02c4aa2493dedc7a6d91c05f814f9326f488cc03ecd6d5f6892e1fe5f",
+        "replay": "replaying Fifteen4"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "45a71582fc4f32bd885e7474ddc21b6c4ea1af0bfba8785013a28b082da5a25b",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Fifteen4.attained",
+    "statement": "NumberCube.Fifteen4.attained (a : ℤ) (lo : -262 ≤ NumberCube.endStart 15 a) (hi : NumberCube.endStart 15 a ≤ -238) :\n  (if NumberCube.endStart 15 a ≤ 0 then 337\n    else if NumberCube.endStart 15 a = 176 then 339 else max 338 (375 - NumberCube.allowance 15 a)) ∈\n    NumberCube.fixedSupport 15 a",
+    "statement_sha256": "01e955146fb8b37b65a93846c97430c4879f946bb96cdb28bb1aedf599cc1385",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 384.649,
+  "indexed": true,
+  "library_id": 253,
+  "reviewed_source_bytes": 257957,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
