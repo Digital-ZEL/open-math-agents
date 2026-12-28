@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Window41",
+      "sha256": "55e2c06416ea19abe6012be558e36d97200cf7d915eefdee7c66dfa88c3c8934"
+    }
+  ],
+  "theorem": "NumberCube.window41",
+  "statement_sha256": "731db71575ab9e4bf23defaac95f4d3a6459600c8c40a7de369d8806a24bfc6d"
+}

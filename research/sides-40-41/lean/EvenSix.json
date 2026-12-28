@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "EvenSix",
+      "sha256": "a1af78a6f3c21dbfbeb78f3242ccc70b132b3ca939c348e2b880e5774188a176"
+    }
+  ],
+  "theorem": "NumberCube.EvenSix.label_sets",
+  "statement_sha256": "8235edbc3f47993c510b8b41431c17a9d6b6db85f70a7169f6a6fa65d89b71c5"
+}

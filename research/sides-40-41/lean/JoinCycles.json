@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "JoinCycles",
+      "sha256": "5a0938eb3d0f88efe9ac1c663b936b005f22b535aedcb350082fcfbfb74d95cc"
+    }
+  ],
+  "theorem": "NumberCube.SixNine.join_identities",
+  "statement_sha256": "84df82303fb69069c470f538bcecb39f6a71e24b900e797e8d338721f348fbae"
+}

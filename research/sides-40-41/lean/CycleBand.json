@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "CycleBand",
+      "sha256": "744e6de2fd8ce9f7a3cc463c678efb401e64415e0e84cb73cc7e028a15da8bc0"
+    }
+  ],
+  "theorem": "NumberCube.SixNine.minimum",
+  "statement_sha256": "1a1aa2a725e9468e2e378a6fa1fb68fbeedcf39830b23da688b478aadd27c622"
+}
