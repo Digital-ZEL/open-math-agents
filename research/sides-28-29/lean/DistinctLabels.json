@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "DistinctLabels",
+      "sha256": "e27b750ad4015e2f9620997e1f52ed88ab3ff23a7a9e68198a00ce001a5facd4"
+    }
+  ],
+  "theorem": "NumberCube.bounded_distinct_labels",
+  "statement_sha256": "91033499977ecfe783a48b85738bef7f873e9542ff8c6d2d327b14ee1234e338"
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Band27Part3",
+      "sha256": "e0cafdd3a669aadc3a136f8c01f99a95fe1fe229422d1e91383cb7788952bc00"
+    }
+  ],
+  "theorem": "NumberCube.Band27Part3.sharp",
+  "statement_sha256": "21f6d7c47923b5f17c2574326d069d84e7b1c164cbbeeeb97a5be827ff2191a2"
+}

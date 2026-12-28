@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Window29",
+        "sha256": "aea6b0dc0f21f8ac307fdbea06233509278dbd66158cea461ff329a3f4428b18",
+        "replay": "replaying Window29"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "0c5b69f47460c76d3f6704a1ff7c915831134aebcb7415cdcbfeed7322bf43d6",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.window29",
+    "statement": "NumberCube.window29 (a : ℤ) (lo : 637 ≤ NumberCube.endStart 29 a) (hi : NumberCube.endStart 29 a ≤ 652) :\n  IsLeast (NumberCube.fixedSupport 29 a)\n    (if NumberCube.endStart 29 a = 637 then 1262 else if NumberCube.endStart 29 a = 652 then 1264 else 1263)",
+    "statement_sha256": "d81eb2402188dcc24b7443a818f925191522b364b2712142d22f28859cda66d2",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "1ea12f17ce50166ed1486e1750e06f4a1205fddc0887a89dd460c30e9aad0914"
+  },
+  "seconds": 6.894,
+  "indexed": true,
+  "library_id": 992,
+  "reviewed_source_bytes": 1336,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

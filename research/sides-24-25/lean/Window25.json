@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Window25",
+      "sha256": "e5e49c8c409b5126bdbac20f9cb73be53ff0c9a0d7277ca01562cba01fff137f"
+    }
+  ],
+  "theorem": "NumberCube.window25",
+  "statement_sha256": "556b0ad6f59ffce85cc8b93696d4bb496d0c441de4afa356d7fe492e73cf058d"
+}
