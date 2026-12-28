@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "BlockCounts",
+      "sha256": "d73a0b9637063636ae37cf738ca95845df39f8f045401bd55209d32f032d9be0"
+    }
+  ],
+  "theorem": "NumberCube.BlockCounts.coverage",
+  "statement_sha256": "b521574017510cbeddeca5655b78e2462124834d498ab2b8199ea834f3380e42"
+}

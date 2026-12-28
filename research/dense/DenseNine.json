@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "DenseNine",
+      "sha256": "aba5d5c273f83f658381421b9fffca8d01aa0879eed4afc4d23e0680fcc185e0"
+    }
+  ],
+  "theorem": "NumberCube.nine_complete",
+  "statement_sha256": "b32dfeb6b91d1ae6eb1d45b6a18dd99c4e6174e1a04f122a0d2f34026e4ca477"
+}

@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "DenseNine",
+        "sha256": "aba5d5c273f83f658381421b9fffca8d01aa0879eed4afc4d23e0680fcc185e0",
+        "replay": "replaying DenseNine"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "fcd83fd77d4787236142417104bb66db29f772e8963b9c66d64f505db71cbff7",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.nine_complete",
+    "statement": "NumberCube.nine_complete :\n  (∀ (a : ℤ), 150 ≤ NumberCube.endStart 9 a → IsLeast (NumberCube.fixedSupport 9 a) (135 - NumberCube.allowance 9 a)) ∧\n    (∀ (a j : ℤ), 0 ≤ j → j ≤ 4 → NumberCube.endStart 9 a = 122 - 3 * j → IsLeast (NumberCube.fixedSupport 9 a) 126) ∧\n      ∀ (m : ℕ),\n        1 ≤ m →\n          ∀ (a : ℤ),\n            3 * (9 * ↑m) ^ 2 ≤ 2 * NumberCube.endStart (9 * m) a + 24 →\n              ∀ s ∈ NumberCube.fixedSupport (9 * m) a, 126 * m ^ 2 ≤ s",
+    "statement_sha256": "b32dfeb6b91d1ae6eb1d45b6a18dd99c4e6174e1a04f122a0d2f34026e4ca477",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 88.659,
+  "indexed": true,
+  "library_id": 141,
+  "reviewed_source_bytes": 193932,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

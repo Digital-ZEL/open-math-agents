@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "BlockCounts",
+        "sha256": "d73a0b9637063636ae37cf738ca95845df39f8f045401bd55209d32f032d9be0",
+        "replay": "replaying BlockCounts"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "727412d0ff47387dccffa03b39da5b71eb2dc4d57288c04a6714b041dda0dd1b",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.BlockCounts.coverage",
+    "statement": "NumberCube.BlockCounts.coverage :\n  (∀ (L k : ℕ), NumberCube.BlockCounts.distributed L k ↔ k + 3 ≤ 9 * L ∨ k = 9 * L) ∧\n    (∀ (L F D u k : ℕ),\n        2 ≤ L →\n          3 ≤ F →\n            D ≤ 12 →\n              1 ≤ k →\n                k ≤ 9 * L + F + u * D →\n                  ∃ a j q, 1 ≤ a ∧ a ≤ F ∧ j ≤ u ∧ NumberCube.BlockCounts.distributed L q ∧ k = a + j * D + q) ∧\n      (∀ (m : ℕ) (a : ℤ),\n          1 ≤ m →\n            (NumberCube.allowance (9 * m) a + 3 ≤ 9 * m ^ 2 ↔\n              (243 * ↑m ^ 2 + 1) / 2 + 28 ≤ NumberCube.endStart (9 * m) a)) ∧\n        ∀ (m : ℕ) (a j : ℤ),\n          0 ≤ j →\n            j ≤ 4 →\n              NumberCube.endStart (9 * m) a = (243 * ↑m ^ 2 + 1) / 2 - 3 * j →\n                NumberCube.allowance (9 * m) a = 9 * m ^ 2",
+    "statement_sha256": "b521574017510cbeddeca5655b78e2462124834d498ab2b8199ea834f3380e42",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 7.393,
+  "indexed": true,
+  "library_id": 146,
+  "reviewed_source_bytes": 3602,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
