@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Nineteen53",
+        "sha256": "a537b076367adb9e464cc2b641773275f965e1b4e029e76c2bb3663ee31f1d35",
+        "replay": "replaying Nineteen53"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "c7559218df345f647507bc67f4733ae99b5bb0eecc1292970a234bb09bc6b093",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Nineteen53.attained",
+    "statement": "NumberCube.Nineteen53.attained (a : ℤ) (lo : 81 ≤ NumberCube.endStart 19 a) (hi : NumberCube.endStart 19 a ≤ 92) :\n  (if NumberCube.endStart 19 a ≤ 0 then 541\n    else if NumberCube.endStart 19 a = 278 then 543 else max 542 (602 - NumberCube.allowance 19 a)) ∈\n    NumberCube.fixedSupport 19 a",
+    "statement_sha256": "f8325b506b2fbbd27bbbd6f3b410ab9f8f185105b33e9bd745e3d7f3d93187e5",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 167.409,
+  "indexed": true,
+  "library_id": 639,
+  "reviewed_source_bytes": 264969,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

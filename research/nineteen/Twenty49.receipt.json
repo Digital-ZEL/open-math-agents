@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Twenty49",
+        "sha256": "d2496953f3964613e71e5ce63e76280bc02f8ac517af7e4997b42c5ffa655543",
+        "replay": "replaying Twenty49"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "a73416db7164e6dcbeb52b9be4a81e8ca2496c0a9653302e9b273897652d3b1d",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Twenty49.attained",
+    "statement": "NumberCube.Twenty49.attained (a : ℤ) (lo : -72 ≤ NumberCube.endStart 20 a) (hi : NumberCube.endStart 20 a ≤ -62) :\n  max 600 (667 - NumberCube.allowance 20 a) ∈ NumberCube.fixedSupport 20 a",
+    "statement_sha256": "c3a284844205258fee985497ed9586bdca8fbe97d96291bad0194107de1e033a",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "68a74adc99722cd829f384a439cd405076f30ae8d296ab01dc606a5f4f346fac"
+  },
+  "seconds": 212.268,
+  "indexed": true,
+  "library_id": 742,
+  "reviewed_source_bytes": 280992,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

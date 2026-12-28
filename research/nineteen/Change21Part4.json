@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Change21Part4",
+      "sha256": "dfbdb06c4c2b3b7b3b4d5728be162d967b483f2516d2e198ac8d81f4316208e7"
+    }
+  ],
+  "theorem": "NumberCube.Change21Part4.sharp",
+  "statement_sha256": "4bf7a3ed667fa2f34e8be3aa7edc57632dd5788a81474715850b88cf8cc0b51c"
+}

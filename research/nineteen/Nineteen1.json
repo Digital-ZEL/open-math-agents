@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Nineteen1",
+      "sha256": "8d59efa07b6da6d03619388b245f5a43f93df76802737d8f4ccd6d743afa6431"
+    }
+  ],
+  "theorem": "NumberCube.Nineteen1.attained",
+  "statement_sha256": "5883ea34c1d2051d9140a90d4c91689ed37225972f0633194bab51e6f1bf678e"
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Twenty53",
+      "sha256": "5863e6dbcf972d2d5858d966a0e508cbd5b4b87bb4c6fb4a6c373dd9d2745ed6"
+    }
+  ],
+  "theorem": "NumberCube.Twenty53.attained",
+  "statement_sha256": "8228ea4adcc7b215fc90d32c0e4e9bfd37bd5ae16d7c2f25eaf0ecb822b86a92"
+}

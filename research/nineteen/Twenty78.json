@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Twenty78",
+      "sha256": "ca4dc6a31c818d97a935ef5431f3f1081e93659f0952ce9cdd49df8c0468da5d"
+    }
+  ],
+  "theorem": "NumberCube.Twenty78.attained",
+  "statement_sha256": "f6c878296e906b3635186918738c3fcdd0d19eb23f507673e16f3d42da52d608"
+}

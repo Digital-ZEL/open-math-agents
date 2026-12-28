@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Twenty22",
+        "sha256": "c7b4ac1eab7021e674427b1f2a3ce62fccc67a8cab14e4166f4307be06768c71",
+        "replay": "replaying Twenty22"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "30be5a47a7b3992c265fe8716fa6998c085b1813dc67646d5ee9cdcacb16b901",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Twenty22.attained",
+    "statement": "NumberCube.Twenty22.attained (a : ℤ) (lo : -369 ≤ NumberCube.endStart 20 a) (hi : NumberCube.endStart 20 a ≤ -359) :\n  max 600 (667 - NumberCube.allowance 20 a) ∈ NumberCube.fixedSupport 20 a",
+    "statement_sha256": "2a0cb47503a951793d8a8adee657dcb8467347c4db6d3a3dfe35dd77bcf255a1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "1cb52a686dc9286034ceda0dd9f48bd0e4cd5372914505575267218669979a0e"
+  },
+  "seconds": 207.656,
+  "indexed": true,
+  "library_id": 652,
+  "reviewed_source_bytes": 281006,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

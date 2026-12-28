@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Twenty27",
+      "sha256": "034b52a20e31828760e4fa81bbfc02ff7046d67b35c166b91a860498ae8d22a1"
+    }
+  ],
+  "theorem": "NumberCube.Twenty27.attained",
+  "statement_sha256": "043b9df5dc6c1d89002b8c9cc0cb529b7dafa7b23708bf7faf255edeba583310"
+}

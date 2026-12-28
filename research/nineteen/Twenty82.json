@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Twenty82",
+      "sha256": "fd0ca032c72041c87fe3ea02d578cad2233d8bc8c6cb46fb4140f17bcac25c3c"
+    }
+  ],
+  "theorem": "NumberCube.Twenty82.attained",
+  "statement_sha256": "7fe2d42e072b7975fb009de04ce84b764c5f7e2e040365605d4cd9372723e7e9"
+}

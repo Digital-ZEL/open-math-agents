@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Twenty94",
+      "sha256": "c893a59e0ec4d3b496c5602d6a93c0ef7bcbca8b63f040b5b7488d428563eb11"
+    }
+  ],
+  "theorem": "NumberCube.Twenty94.attained",
+  "statement_sha256": "d62a7dc73ac6e5ab6ce0a78de24cff9e8999362599c0889378eb4d8dbc7da225"
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Twenty110",
+      "sha256": "7e46d14a8d971fdb982f0f1c4f960191703ecfb76105a9e237edd5f2778cd08e"
+    }
+  ],
+  "theorem": "NumberCube.Twenty110.attained",
+  "statement_sha256": "33cb4f432e55bf8d9d72ede43eb8eb0a62c7f41c5d423c903816b2a2835fe1cd"
+}

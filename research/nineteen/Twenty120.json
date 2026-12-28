@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Twenty120",
+      "sha256": "3b2fca7f129fe8059f0ff00a38ee737648fe1373478f0c4d0eaeabbe101218f3"
+    }
+  ],
+  "theorem": "NumberCube.Twenty120.attained",
+  "statement_sha256": "e6230a5f0c96ef1f72c06cf78d576aed02b9954a624bccef8b3b36f8d43a43d0"
+}

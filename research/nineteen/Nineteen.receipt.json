@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Nineteen",
+        "sha256": "fbabba17a330bb8780e5cc7af5c7c3a6e8f154af165fbdeb9204a853dbc4917b",
+        "replay": "replaying Nineteen"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "bc23bc43e490415837114f05f7c7fdc13be0f40d9059573a747db0a89d467c64",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.nineteen_all",
+    "statement": "NumberCube.nineteen_all (a : ℤ) : IsLeast (NumberCube.fixedSupport 19 a) (NumberCube.nineteenCost a)",
+    "statement_sha256": "36f4a352f8b180b994eb33b9556a42e28a278d116ab4eaf4083346e6a3c4787f",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 27.859,
+  "indexed": true,
+  "library_id": 795,
+  "reviewed_source_bytes": 16324,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

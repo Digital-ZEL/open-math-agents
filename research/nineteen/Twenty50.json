@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Twenty50",
+      "sha256": "5165f0acde28b91ff9537572212feb42ea57f5881da370b38b40d23023c01ea6"
+    }
+  ],
+  "theorem": "NumberCube.Twenty50.attained",
+  "statement_sha256": "5f993092a8d92ee019e962f80ba052761e023eeaad876acb319e998912ae47c5"
+}

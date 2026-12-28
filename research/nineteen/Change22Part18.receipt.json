@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Change22Part18",
+        "sha256": "2b7620f1845b137a18a0f1341eb1ebc775b701107055a8ba8c59c0ca4c326746",
+        "replay": "replaying Change22Part18"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "ddce04bb3c300ed604b58cfec7729812bb0bc0b9543c44e813b85414b816d588",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Change22Part18.sharp",
+    "statement": "NumberCube.Change22Part18.sharp (a : ℤ) (h : NumberCube.endStart 22 a ∈ NumberCube.Change22Part18.starts) :\n  IsLeast (NumberCube.fixedSupport 22 a) (NumberCube.correctedFloor 22 a)",
+    "statement_sha256": "7bfa081306359ea6b73bd5871ea54b30200ea67a92005306df5d32b1b928302c",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "8486284287f78a970f5f1c1fe06200e1b39db0c884a0c4ad6ce69c229599ab37"
+  },
+  "seconds": 157.116,
+  "indexed": true,
+  "library_id": 851,
+  "reviewed_source_bytes": 217865,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

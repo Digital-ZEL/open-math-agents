@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Twenty103",
+        "sha256": "cbdb14085b71daf8530c6789d5cd211a2db1af840ab7a9d5caa026a3acb4dc1b",
+        "replay": "replaying Twenty103"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "a11494768ec07d7b7cd1436948c6940ee871d84eca43db7ea235ec5aed58a725",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Twenty103.attained",
+    "statement": "NumberCube.Twenty103.attained (a : ℤ) (lo : 521 ≤ NumberCube.endStart 20 a) (hi : NumberCube.endStart 20 a ≤ 531) :\n  max 600 (667 - NumberCube.allowance 20 a) ∈ NumberCube.fixedSupport 20 a",
+    "statement_sha256": "84bdaff4901575c2911bd40801f9ef1d1ca373a12a4a12e9d829bbb8f9dd2709",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "22184b4cdf250fc6867aa2114a12a8e0c77b7d7ab170f3bf1b58660ca7ab6760"
+  },
+  "seconds": 215.488,
+  "indexed": true,
+  "library_id": 858,
+  "reviewed_source_bytes": 280927,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

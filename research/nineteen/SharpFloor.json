@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "SharpFloor",
+      "sha256": "71602081a68be2932c1554343eded1a56e2559d09ab35216f32519db7794f943"
+    }
+  ],
+  "theorem": "NumberCube.corrected_floor_lower",
+  "statement_sha256": "1d74661d0d05ef88cc1b837819abddde18e6f03c3f00d631412bc662166c7646"
+}
