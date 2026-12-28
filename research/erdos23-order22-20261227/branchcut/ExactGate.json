@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "BranchExact",
+      "sha256": "40e4c5309a015621da775adaf4540b0bc77fb7ba2dbe5595f0d9953712c11967"
+    }
+  ],
+  "theorem": "BranchCut.exactTest",
+  "statement_sha256": "50423b592ef58006d1a89cef2a6d48186915a9ec151bea97c7d25efb1a840b87"
+}

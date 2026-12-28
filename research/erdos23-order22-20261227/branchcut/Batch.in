@@ -1,0 +1,14 @@
+import BranchCut
+open BranchCut BaseCut Finset
+
+def part (n b : ℕ) : Part n := univ.filter fun x => b.testBit x.val = true
+def runOne (n : ℕ) (rows : Array ℕ) (terms : List (ℕ × ℕ)) : Bool :=
+  let g : Graph n := fun x y => rows[x.val]!.testBit y.val
+  let tab := terms.map fun t => (part n t.1,t.2)
+  let C := (tab.map Prod.fst).toFinset
+  let w := fun S => (tab.lookup S).getD 0
+  test g (21-n) C w
+
+def runBatch (n : ℕ) (rows : List (Array ℕ × List (ℕ × ℕ))) :=
+  (rows.length, (rows.filter fun t => runOne n t.1 t.2).length,
+    (rows.filter fun t => runOne n t.1 [(0,1)]).length)

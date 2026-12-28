@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "BranchFixed",
+      "sha256": "37ab150715165ec2c9cc26b05a9e017560c982dee655b7cebd0ca4eef3e12d4d"
+    }
+  ],
+  "theorem": "BranchCut.fixed",
+  "statement_sha256": "3733088aa1dee0f4a40d7b7de5afc9452ded9efceda2f2cfc9349f38fc578523"
+}

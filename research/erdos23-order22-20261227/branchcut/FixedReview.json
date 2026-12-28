@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "BranchFixed",
+        "sha256": "37ab150715165ec2c9cc26b05a9e017560c982dee655b7cebd0ca4eef3e12d4d",
+        "replay": "replaying BranchFixed"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "2470b7e1eab418339f10c46f0faf6e788eea23587551b4d59271b86bdfc0988d",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "BranchCut.fixed",
+    "statement": "BranchCut.fixed {n : ℕ} (g : BranchCut.Graph n) (a : ℕ) (C : Finset (BaseCut.Part n)) (w : BaseCut.Part n → ℕ) :\n  BranchCut.test g a C w = true ↔\n    ∀ (M : BaseCut.Part n),\n      BaseCut.largest (BranchCut.rel g) M →\n        ∑ S ∈ C, w S * (BaseCut.cost (BranchCut.rel g) S + a * (2 * BaseCut.price M S)) < ∑ S ∈ C, w S * 36",
+    "statement_sha256": "3733088aa1dee0f4a40d7b7de5afc9452ded9efceda2f2cfc9349f38fc578523",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 26.063,
+  "indexed": true,
+  "library_id": 596,
+  "reviewed_source_bytes": 1330,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

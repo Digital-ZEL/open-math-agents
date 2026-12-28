@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "BranchExact",
+        "sha256": "40e4c5309a015621da775adaf4540b0bc77fb7ba2dbe5595f0d9953712c11967",
+        "replay": "replaying BranchExact"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "ce1b7987264b3b9f09dfc49f60a9ba18f150b9220e4b9dafb8b0bd0f3fccba4b",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "BranchCut.exactTest",
+    "statement": "BranchCut.exactTest {n : ℕ} (g : BranchCut.Graph n) (a : ℕ) :\n  (∃ C w, BranchCut.test g a C w = true) ↔ BaseCut.Weights (BranchCut.rel g) a",
+    "statement_sha256": "50423b592ef58006d1a89cef2a6d48186915a9ec151bea97c7d25efb1a840b87",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 26.156,
+  "indexed": true,
+  "library_id": 595,
+  "reviewed_source_bytes": 1808,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

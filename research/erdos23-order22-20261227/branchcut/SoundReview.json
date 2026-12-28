@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "BranchCut",
+        "sha256": "72502dccd980b34d7c3ad93d16e9cf4874dc62986cddd65f83cc782d911d2b09",
+        "replay": "replaying BranchCut"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "314bd5a226231a2435ce6aab1918a85bc08c733122a8e6481d7f3345b2a7f1a3",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "BranchCut.sound",
+    "statement": "BranchCut.sound {n : ℕ} (g : BranchCut.Graph n) (a : ℕ) (C : Finset (BaseCut.Part n)) (w : BaseCut.Part n → ℕ)\n  (pass : BranchCut.test g a C w = true) : BaseCut.Weights (BranchCut.rel g) a",
+    "statement_sha256": "a4d653be2a35ec6b94f443f055c55d8de2a2ea5b8451fa8153cffb63af4fc104",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 27.184,
+  "indexed": true,
+  "library_id": 594,
+  "reviewed_source_bytes": 2718,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

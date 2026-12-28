@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "BranchCut",
+      "sha256": "72502dccd980b34d7c3ad93d16e9cf4874dc62986cddd65f83cc782d911d2b09"
+    }
+  ],
+  "theorem": "BranchCut.sound",
+  "statement_sha256": "a4d653be2a35ec6b94f443f055c55d8de2a2ea5b8451fa8153cffb63af4fc104"
+}
