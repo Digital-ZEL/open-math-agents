@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Dispatch79",
+      "sha256": "66e54ee7f1745829c4758cfb2bddb62219e20841e566dba64f7b0ad8ac291255"
+    }
+  ],
+  "theorem": "Dispatch79.remaining",
+  "statement_sha256": "26d74a1219fda1efeff5a37f6c12eb66c4ba9bf5e8f68941eabd325f82121105"
+}

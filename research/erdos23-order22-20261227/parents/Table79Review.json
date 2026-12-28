@@ -1,0 +1,35 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Census79",
+        "sha256": "734edb75ca81e876e3e67ce7a72bbe7685597e2ddbadbbdfe9d6d3a007d57aed",
+        "replay": "replaying Census79"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "c64077f1f4dce68259c9f85128e28dbcafbe12abf4d64da7f551b00f48d4e1ff",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Census79.verified",
+    "statement": "Census79.verified :\n  Census79.rows.length = 3045 ∧ (List.map Prod.fst Census79.rows).Nodup ∧ Census79.rows.all Aligned.valid = true",
+    "statement_sha256": "79a451292abeb98e801ea304c9d9b6d00565684187899d2c8c0c2034d69b853e",
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 2.827,
+  "indexed": true,
+  "library_id": 1030,
+  "reviewed_source_bytes": 2867,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
