@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "JoinCycles",
+        "sha256": "5a0938eb3d0f88efe9ac1c663b936b005f22b535aedcb350082fcfbfb74d95cc",
+        "replay": "replaying JoinCycles"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "777fbce7fd7985d003f644b3462e8dcf73e2298331b6da30f65b3c06589d6706",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.SixNine.join_identities",
+    "statement": "NumberCube.SixNine.join_identities (gap : Bool) (m j : ℤ) (f : ℤ → ℤ) :\n  NumberCube.SixNine.mass f (NumberCube.SixNine.firstJoin gap m) =\n      NumberCube.SixNine.mass f (NumberCube.SixNine.nine gap m) +\n        NumberCube.SixNine.mass f (NumberCube.SixNine.six gap m (m - 1)) ∧\n    NumberCube.SixNine.mass f (NumberCube.SixNine.edges (NumberCube.SixNine.firstJoin gap m)) =\n        NumberCube.SixNine.mass f (NumberCube.SixNine.edges (NumberCube.SixNine.nine gap m)) +\n          NumberCube.SixNine.mass f (NumberCube.SixNine.edges (NumberCube.SixNine.six gap m (m - 1))) ∧\n      NumberCube.SixNine.mass f (NumberCube.SixNine.swapEdges gap m j).1 =\n        NumberCube.SixNine.mass f (NumberCube.SixNine.swapEdges gap m j).2",
+    "statement_sha256": "84df82303fb69069c470f538bcecb39f6a71e24b900e797e8d338721f348fbae",
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "83094e2e78af895d942907ece979954592e82f426a4fef2711d25c36b9a2a742"
+  },
+  "seconds": 8.113,
+  "indexed": true,
+  "library_id": 1080,
+  "reviewed_source_bytes": 1717,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "SixNine",
+      "sha256": "86f4d8ba73f6d2637fc5b853d523b500a12326047c1cb0b3edc2c543eea7d3ca"
+    }
+  ],
+  "theorem": "NumberCube.SixNine.label_sets",
+  "statement_sha256": "67c44897cad549027c4649a5e1d7f5dacd36c0b9bf94f9bcf493affa85bedbff"
+}

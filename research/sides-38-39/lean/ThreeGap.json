@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ThreeGap",
+      "sha256": "12620b4000e62f00ac72708543a464a10b745847352c73988082ca8e3c7171db"
+    }
+  ],
+  "theorem": "NumberCube.ThreeGap.minimum",
+  "statement_sha256": "7b41db272e73e4e31abba3017cb8860e7a7bd34d1cb69bbf1d76bdbda3f30ad1"
+}

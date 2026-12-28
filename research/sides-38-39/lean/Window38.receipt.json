@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Window38",
+        "sha256": "54b9f22d5e8292ceece0bc3ea659e022e4d03f37b00f2e66e3a661cb15afe4c1",
+        "replay": "replaying Window38"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "138e994ec2528db09542e1f1aa1ef0ec293698e759d0ab5ea4d9b578d5d17217",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.window38",
+    "statement": "NumberCube.window38 (a : ℤ) (lo : 1097 ≤ NumberCube.endStart 38 a) (hi : NumberCube.endStart 38 a ≤ 1111) :\n  IsLeast (NumberCube.fixedSupport 38 a)\n    (if NumberCube.endStart 38 a = 1097 then 2167 else if NumberCube.endStart 38 a = 1111 then 2169 else 2168)",
+    "statement_sha256": "0a73a86f668e4c24391b0ceab7f1adff8066796d86a7cdf6c8b22e8a2506ddda",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "3a4130271e71d2282e47bc230d28015def561594447390d1a3da7a32f87523c8"
+  },
+  "seconds": 6.738,
+  "indexed": true,
+  "library_id": 1082,
+  "reviewed_source_bytes": 2087,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
