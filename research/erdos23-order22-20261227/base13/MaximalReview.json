@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "MaxCert",
+        "sha256": "dc191ec87400e701f00130307e5d0e15b4f1a903d9738b255e961f4d64853ee5",
+        "replay": "replaying MaxCert"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "864916594c48721c64f01ed8c39175a82ff81de470eb5daed73c47f56dddc39b",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "BaseCut.sufficient",
+    "statement": "BaseCut.sufficient {n : ℕ} (H : BaseCut.Matrix n) (a : ℕ) (C : Finset (BaseCut.Part n)) (w : BaseCut.Part n → ℕ)\n  (checks :\n    ∀ (M : BaseCut.Part n),\n      BaseCut.largest H M → ∑ S ∈ C, w S * (BaseCut.cost H S + a * (2 * BaseCut.price M S)) < ∑ S ∈ C, w S * 36) :\n  BaseCut.Weights H a",
+    "statement_sha256": "47f4218c7411c60355ffe61effa4b54edddebce1f2ff86af0d8a739c2e58bcf4",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 15.844,
+  "indexed": true,
+  "library_id": 367,
+  "reviewed_source_bytes": 1605,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

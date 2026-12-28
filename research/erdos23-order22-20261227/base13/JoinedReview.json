@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "BaseOnly",
+        "sha256": "9c415c4387186ae23d8cc5e59c48cb02dffb174eb6fca535e51fd0bde59517b7",
+        "replay": "replaying BaseOnly"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "fa04b3594cd6298138df97624180e741163b3225d60268f0253d7c1cb6d3ff28",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "BaseOnly.remaining",
+    "statement": "BaseOnly.remaining (r : CutSeven27.Regular) (s : BaseCut.Test 14 7) (t : BaseCut.Test 13 8) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "90f4146d44137bd0a16f8f0835a98816dd9283cfc07d827ab5a0f1814cd182bb",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 284.776,
+  "indexed": true,
+  "library_id": 374,
+  "reviewed_source_bytes": 1520,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

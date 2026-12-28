@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "BaseCut",
+      "sha256": "26bf41c5f3f381a0108c9652ac1496fd1164f046f0c4e584dac78e61e160575d"
+    }
+  ],
+  "theorem": "BaseCut.choose",
+  "statement_sha256": "898076d7e806c7cd81299fadf7c833fcaeaaf539b2da2e72af60ec4d6fe40098"
+}

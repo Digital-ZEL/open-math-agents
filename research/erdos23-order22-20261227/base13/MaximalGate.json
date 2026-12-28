@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "MaxCert",
+      "sha256": "dc191ec87400e701f00130307e5d0e15b4f1a903d9738b255e961f4d64853ee5"
+    }
+  ],
+  "theorem": "BaseCut.sufficient",
+  "statement_sha256": "47f4218c7411c60355ffe61effa4b54edddebce1f2ff86af0d8a739c2e58bcf4"
+}

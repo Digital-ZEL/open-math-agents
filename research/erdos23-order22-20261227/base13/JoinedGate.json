@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "BaseOnly",
+      "sha256": "9c415c4387186ae23d8cc5e59c48cb02dffb174eb6fca535e51fd0bde59517b7"
+    }
+  ],
+  "theorem": "BaseOnly.remaining",
+  "statement_sha256": "90f4146d44137bd0a16f8f0835a98816dd9283cfc07d827ab5a0f1814cd182bb"
+}

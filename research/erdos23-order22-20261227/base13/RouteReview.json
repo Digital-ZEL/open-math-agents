@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Routed13",
+        "sha256": "fb113656e3a9fc88be282061040f2eb2ac6daa8ead840e0a4ca8db2783803286",
+        "replay": "replaying Routed13"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "c185bc771dd826572dc4ae375cc95ff77369630e5a35d3bbaef2eef9dfa21c22",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Routed13.remaining",
+    "statement": "Routed13.remaining {D : BaseCut.Matrix 13 → Prop} (covers : Routed13.Covers D) (checked : Routed13.Checked D)\n  (r : CutSeven27.Regular) (s : UniformCover.Outside14 Core14.Universal.table) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "df5ada36531afb7863c16a00888371c2efa27849eb506c4fcd17bfb443a95159",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 270.221,
+  "indexed": true,
+  "library_id": 375,
+  "reviewed_source_bytes": 2189,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

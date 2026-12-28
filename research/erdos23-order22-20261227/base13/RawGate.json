@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Apply87",
+      "sha256": "a79110d8d4ef223e134ea563982ffaa49ae659d395970da56983035675401564"
+    }
+  ],
+  "theorem": "Core13.Universal.Bare.cut",
+  "statement_sha256": "7c312ba1c9ae1bf1d6489f783ccc4c7d32b81d715b4956d924bcf4a989aa0417"
+}

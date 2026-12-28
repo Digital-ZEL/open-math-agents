@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "BaseCut",
+        "sha256": "26bf41c5f3f381a0108c9652ac1496fd1164f046f0c4e584dac78e61e160575d",
+        "replay": "replaying BaseCut"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "57d8d4e2b9f2b0554d62a333bfbf0c5812b9109f14c703cff0a7d9afa79c166b",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "BaseCut.choose",
+    "statement": "BaseCut.choose {n : ℕ} {α : Type} (H : BaseCut.Matrix n) (I : Finset α) (J : α → BaseCut.Part n) (ne : I.Nonempty)\n  (ok : ∀ i ∈ I, BaseCut.free H (J i)) (cert : BaseCut.Weights H I.card) :\n  ∃ S, BaseCut.cost H S + 2 * ∑ i ∈ I, BaseCut.price (J i) S < 36",
+    "statement_sha256": "898076d7e806c7cd81299fadf7c833fcaeaaf539b2da2e72af60ec4d6fe40098",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 24.971,
+  "indexed": true,
+  "library_id": 366,
+  "reviewed_source_bytes": 1844,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

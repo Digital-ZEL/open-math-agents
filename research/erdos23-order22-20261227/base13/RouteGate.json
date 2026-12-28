@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Routed13",
+      "sha256": "fb113656e3a9fc88be282061040f2eb2ac6daa8ead840e0a4ca8db2783803286"
+    }
+  ],
+  "theorem": "Routed13.remaining",
+  "statement_sha256": "df5ada36531afb7863c16a00888371c2efa27849eb506c4fcd17bfb443a95159"
+}
