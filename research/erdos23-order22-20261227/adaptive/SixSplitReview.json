@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "SixSplit",
+        "sha256": "32e06859baba1a6472bd9ef5bf8af1373daad3dced0710c709aed5cd1d6cf30f",
+        "replay": "replaying SixSplit"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "975a4912eb9699a1e104793e5d56b2b0cb5d5f11d3e4869df050070f0a5be05c",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Adaptive.six",
+    "statement": "Adaptive.six {n : ℕ} {D : BaseCut.Matrix n → Prop} (hn : 6 ≤ n) (a hi : ℕ) (pick : Adaptive.Hints n)\n  (alt : BranchCut.Graph n → Bool) (valid : ∀ (g : BranchCut.Graph n), alt g = true → D (BranchCut.rel g))\n  (parts :\n    ∀ P ∈ PrefixTree.enumerate a (Adaptive.screen 36 hi a pick) 6,\n      ∃ supply,\n        WalkLeaves.walk a (Adaptive.screen 36 hi a pick) (fun E => ProofLeaves.accept alt a E (supply E)) (n - 6) 6 P =\n          true) :\n  ProofLeaves.Ready D a 36 hi (Adaptive.allTests n)",
+    "statement_sha256": "dc128eb62f8de74d7d9537142169b8cb73c08f2b18314bab1f7be172edd95688",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 16.798,
+  "indexed": true,
+  "library_id": 955,
+  "reviewed_source_bytes": 1617,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

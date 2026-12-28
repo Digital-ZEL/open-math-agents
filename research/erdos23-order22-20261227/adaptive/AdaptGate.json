@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Adaptive",
+      "sha256": "2998aa37a733bd380d0f4883a2984438c524c95e3608427e35284296b54ca169"
+    }
+  ],
+  "theorem": "Adaptive.transfer",
+  "statement_sha256": "83e913711c6c01e710fca67166f561e033d22dff549105d328a545662297bcd4"
+}

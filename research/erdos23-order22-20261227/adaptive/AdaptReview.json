@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Adaptive",
+        "sha256": "2998aa37a733bd380d0f4883a2984438c524c95e3608427e35284296b54ca169",
+        "replay": "replaying Adaptive"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "155495d6c279ede37cbeea2112e3bd5daf45b5c230ca0be0aebd21a47b0f3c9a",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Adaptive.transfer",
+    "statement": "Adaptive.transfer {n : ℕ} (lo hi a : ℕ) (pick : Adaptive.Hints n) (ok : PrefixTree.Edges n → Bool)\n  (pass : WalkLeaves.walk a (Adaptive.screen lo hi a pick) ok n 0 ∅ = true) :\n  WalkLeaves.walk a (RangeTree.screen lo hi a (Adaptive.allTests n)) ok n 0 ∅ = true",
+    "statement_sha256": "83e913711c6c01e710fca67166f561e033d22dff549105d328a545662297bcd4",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 16.624,
+  "indexed": true,
+  "library_id": 954,
+  "reviewed_source_bytes": 1597,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "SixSplit",
+      "sha256": "32e06859baba1a6472bd9ef5bf8af1373daad3dced0710c709aed5cd1d6cf30f"
+    }
+  ],
+  "theorem": "Adaptive.six",
+  "statement_sha256": "dc128eb62f8de74d7d9537142169b8cb73c08f2b18314bab1f7be172edd95688"
+}
