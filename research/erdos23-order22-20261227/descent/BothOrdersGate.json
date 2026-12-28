@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Descent22",
+      "sha256": "29e96b1914ecb530a242761d2e9fc2a13f8cea06d41c70a8bc7252fcc1fc38e6"
+    }
+  ],
+  "theorem": "Descent22.remaining",
+  "statement_sha256": "084654e3c00214e934833b7916bc78e678630cf606643bcbb99cb3f3de358578"
+}

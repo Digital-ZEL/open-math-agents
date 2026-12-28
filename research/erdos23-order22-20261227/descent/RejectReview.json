@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Exclude",
+        "sha256": "d279087ad6bae736dc62b2078d89a3ac3b7470811ac3c67efbf91118b7d7e021",
+        "replay": "replaying Exclude"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "4c3ec72e5fe266644f340b7c6ec37eb7bf3b6135d1b348aaa3de50d84f6d49ff",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Descent.excluded",
+    "statement": "Descent.excluded {n a lo hi : ℕ} (z : Fin n) (hz : ↑z = 0) (k : ℕ) (hk : k ≤ n) (s : Adaptive.Hints n)\n  (P : PrefixTree.Edges n)\n  (dead : Descent.run z a (OpenSetBound.screen z lo hi a s) (fun x => false) (n - k) k P = true) :\n  ¬∃ H, RangeTree.Peak H a lo hi ∧ PrefixTree.slice H k = P",
+    "statement_sha256": "c710d239ebb3b74061ab1cd9f16c32a53a23f5e89d8dc9e432e032240da1f9cf",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 58.362,
+  "indexed": true,
+  "library_id": 1053,
+  "reviewed_source_bytes": 1080,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

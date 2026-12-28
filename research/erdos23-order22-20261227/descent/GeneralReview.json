@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Descent",
+        "sha256": "d72bf81e18ce24fe7261508a4b37ef7e768d8934b9edfdf91639ba282df685ba",
+        "replay": "replaying Descent"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "ae478af3aa18f3a577fee6a219fd609b90d1932a7cc40be38e0e689f1ba3210c",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Descent.reach",
+    "statement": "Descent.reach {n a lo hi : ℕ} {D : BaseCut.Matrix n → Prop} (z : Fin n) (hz : ↑z = 0) (k : ℕ) (hk : k ≤ n)\n  (s : Adaptive.Hints n) (alt : BranchCut.Graph n → Bool)\n  (sound : ∀ (g : BranchCut.Graph n), alt g = true → D (BranchCut.rel g)) (small : Descent.Ready z a lo hi k s alt)\n  (H : BaseCut.Matrix n) (h : RangeTree.Band H a lo hi) : ∃ p, D (Orderly.act H p) ∨ BaseCut.Weights (Orderly.act H p) a",
+    "statement_sha256": "3a69d0f5d2a5d33438be5c422642e0e0417cf1a34fb8ffe5d2961a21f8be0a0a",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 69.607,
+  "indexed": true,
+  "library_id": 1050,
+  "reviewed_source_bytes": 2948,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

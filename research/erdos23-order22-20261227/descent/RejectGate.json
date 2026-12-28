@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Exclude",
+      "sha256": "d279087ad6bae736dc62b2078d89a3ac3b7470811ac3c67efbf91118b7d7e021"
+    }
+  ],
+  "theorem": "Descent.excluded",
+  "statement_sha256": "c710d239ebb3b74061ab1cd9f16c32a53a23f5e89d8dc9e432e032240da1f9cf"
+}
