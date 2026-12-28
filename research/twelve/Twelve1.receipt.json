@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Twelve1",
+        "sha256": "c32e245adf8e95be6a4e86981a2f029a3dc221012a6998272b7fff6ac72788e2",
+        "replay": "replaying Twelve1"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "e154a5ce54858cee2746a844ce4f20a43eb8793cf09d09ae814fa5b289f22828",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Twelve1.attained",
+    "statement": "NumberCube.Twelve1.attained (a : ℤ) (lo : -215 ≤ NumberCube.endStart 12 a) (hi : NumberCube.endStart 12 a ≤ -163) :\n  max 216 (240 - NumberCube.allowance 12 a) ∈ NumberCube.fixedSupport 12 a",
+    "statement_sha256": "2789aad49ce4af6be7a9a18a3ada3f520d366f5f5df91a8385b97c10233fd545",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 205.385,
+  "indexed": true,
+  "library_id": 190,
+  "reviewed_source_bytes": 287808,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

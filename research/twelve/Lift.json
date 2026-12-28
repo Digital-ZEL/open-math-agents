@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Lift",
+      "sha256": "032a2b6ed538d23afa0b1ce2625fb4953ede06bb17832a7201a840e3ada279f2"
+    }
+  ],
+  "theorem": "NumberCube.Lift.scaled",
+  "statement_sha256": "5b99de50fdd1f5f13388d712d39aecd358cd0b8d7833d9b0f1ca07e488cdc74e"
+}

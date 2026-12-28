@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Twelve",
+        "sha256": "12bcbef1d8467dcc4fccdc67451434f4fdd1653f02340ff578de06c52b6d5f23",
+        "replay": "replaying Twelve"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "b62055ebeaa2ff6346d5eac7256574adc112350905c023b92884892692f995fd",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.twelve_all",
+    "statement": "NumberCube.twelve_all (a : ℤ) : IsLeast (NumberCube.fixedSupport 12 a) (max 216 (240 - NumberCube.allowance 12 a))",
+    "statement_sha256": "3a67e4fcec9ded50cf6113ac67d4880023d0a3b54ebcf598028b89acdd5b5c70",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 9.712,
+  "indexed": true,
+  "library_id": 177,
+  "reviewed_source_bytes": 1922,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

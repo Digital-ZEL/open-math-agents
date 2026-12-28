@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Twelve4",
+      "sha256": "6cd7e9bdc4e40c83025cfe81e1ce699ad43da7ce54d23f19d3fcd09c8ba97634"
+    }
+  ],
+  "theorem": "NumberCube.Twelve4.attained",
+  "statement_sha256": "05c28db9b73b6dd0280e3bd30db934611fc1e78fe210aef6f37de0f3e5a166b7"
+}

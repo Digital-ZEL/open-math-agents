@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Lift",
+        "sha256": "032a2b6ed538d23afa0b1ce2625fb4953ede06bb17832a7201a840e3ada279f2",
+        "replay": "replaying Lift"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "c039a9499f8cefe29760b08fcf84d4b8af3008698ed0d40d72b53d97074ae1dc",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Lift.scaled",
+    "statement": "NumberCube.Lift.scaled (n m s : ℕ) (a q h : ℤ) (relation : 5 * (3 * ↑n ^ 2) = 9 * ↑s + q) (hwidth : ↑m ^ 2 = 2 * h + 1)\n  (hq : 0 ≤ q) (hu : q + 9 ≤ 3 * ↑n ^ 2) (ha : 1 ≤ a) (slack : ↑m ^ 2 * (6 * ↑n ^ 2 + 1 - (2 * a + 3 * q)) < 27) {u : ℕ}\n  (hs : u ∈ NumberCube.fixedSupport (n * m) (↑m ^ 2 * a - h)) : s * m ^ 2 ≤ u",
+    "statement_sha256": "5b99de50fdd1f5f13388d712d39aecd358cd0b8d7833d9b0f1ca07e488cdc74e",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 10.618,
+  "indexed": true,
+  "library_id": 178,
+  "reviewed_source_bytes": 2778,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
