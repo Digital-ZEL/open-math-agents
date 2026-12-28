@@ -91,7 +91,7 @@ Here *n* ≥ 5, and the start is reflected to *a* = *t*. Put *d* = *N* − *a*. 
 
 For six cells use positions 001, 011, 010, 110, 100, 101 with labels *a* plus 0, 2, 1, 5, 3, 4. The six pair sums are 2*a* plus 2, 3, 4, 6, 7, 8. These cells use precisely the twelve lines of the side-two corner, meaning all lines with both fixed coordinates in {0,1}.
 
-For nine cells use 211, 011, 012, 022, 122, 120, 220, 200, 201 with labels *a* plus 0, 5, 1, 6, 2, 7, 3, 8, 4. They meet eighteen lines and their pair sums run from 2*a* + 4 to 2*a* + 12.
+For nine cells use 211, 011, 012, 022, 122, 120, 100, 200, 201 with labels *a* plus 0, 5, 1, 6, 2, 7, 3, 8, 4. They meet eighteen lines and their pair sums run from 2*a* + 4 to 2*a* + 12.
 
 ## Filling every remaining sum
 

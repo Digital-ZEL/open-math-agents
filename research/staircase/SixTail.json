@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "SixTail",
+      "sha256": "c0f4af6551f159c1a6e4868d9531add0c5fb284a70b3299d536750fe1b5460b5"
+    }
+  ],
+  "theorem": "NumberCube.six_tail",
+  "statement_sha256": "2ac4fe4c3117df19f8fec67ce77d607e6d2da4764753f0d8d315ed5e9532c242"
+}

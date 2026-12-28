@@ -2,6 +2,8 @@
 
 [Six-page proof](Uniform-starts.pdf) · [Text version](PROOF.md) · [Offline cube explorer](Atlas.html) · [Single Lean source](UniformStarts.lean) · [Earlier order-two proof](../fixed-start/PROOF.md)
 
+**Update, 28 December 2026.** The [new intervals and explorer](../staircase/README.md) extend the last two levels below. On page four of the proof, the seventh position of the nine-cycle has been corrected from `220` to `100` in the PDF and text. The generator, Lean sources and results are unchanged.
+
 For an integer cube of side **n ≥ 2**, prescribe the **3n²** consecutive sums of all its axis-parallel lines. The least number of nonzero cells sufficient for **every** starting integer is **⌈5n²/3⌉**. At nonnegative starts the construction can use entirely nonnegative entries. The lower bound allows arbitrary signed entries.
 
 Let **N = 3n²**, **M = ⌈5n²/3⌉**, and let **t = max(a, 1 − N − a)** for starting integer **a**. Reflecting the cube by negation preserves its support. Here are the two final levels proved in this package.

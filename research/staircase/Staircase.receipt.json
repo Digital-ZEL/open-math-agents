@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Staircase",
+        "sha256": "7c6c2d65af3cef6320017b1b7f1270a63ab9f33369d072fb2dc235f52b262a8b",
+        "replay": "replaying Staircase"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "9cc16f22688fe203108f3d555ddfcb8a98f28d2cfbb87044df7c8b1e1812cd9f",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.staircase_lower",
+    "statement": "NumberCube.staircase_lower {n s : ℕ} {a : ℤ} (hn : 3 ≤ n) (ha : 0 < NumberCube.endStart n a)\n  (hs : s ∈ NumberCube.fixedSupport n a) : (5 * n ^ 2 + 2) / 3 ≤ s + NumberCube.allowance n a",
+    "statement_sha256": "ee2df05eadde916f335a4c8545c67039db50405c0fe5d12d030fa7d94c88a631",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 8.672,
+  "indexed": true,
+  "library_id": 132,
+  "reviewed_source_bytes": 1716,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Staircase",
+      "sha256": "7c6c2d65af3cef6320017b1b7f1270a63ab9f33369d072fb2dc235f52b262a8b"
+    }
+  ],
+  "theorem": "NumberCube.staircase_lower",
+  "statement_sha256": "ee2df05eadde916f335a4c8545c67039db50405c0fe5d12d030fa7d94c88a631"
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "CycleLabels",
+      "sha256": "248a86c55eb71edd94362c122da752d0215334f184ebe940bd7c1185b04b77c3"
+    }
+  ],
+  "theorem": "NumberCube.Cycles.joint",
+  "statement_sha256": "dd9082aefac299c98237ce374380a0e8ab0995eb58e25c0ca739b0ace89ae124"
+}

@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "SixTail",
+        "sha256": "c0f4af6551f159c1a6e4868d9531add0c5fb284a70b3299d536750fe1b5460b5",
+        "replay": "replaying SixTail"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "472141b9d287985c99c994ee37979ee293e205db9ebe43d44973cc7408dfe9e1",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.six_tail",
+    "statement": "NumberCube.six_tail (a : ℤ) (h : 69 ≤ NumberCube.endStart 6 a) :\n  IsLeast (NumberCube.fixedSupport 6 a)\n    (if NumberCube.endStart 6 a ≤ 81 then 58 else if NumberCube.endStart 6 a ≤ 95 then 59 else 60)",
+    "statement_sha256": "2ac4fe4c3117df19f8fec67ce77d607e6d2da4764753f0d8d315ed5e9532c242",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 22.462,
+  "indexed": true,
+  "library_id": 136,
+  "reviewed_source_bytes": 21357,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
