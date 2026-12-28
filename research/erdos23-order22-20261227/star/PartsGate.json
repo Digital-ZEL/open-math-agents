@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "StarSplit",
+      "sha256": "d2710c01c566ddadf8b55f2d74abd842b932712720b625c6f38614b321cf9dfe"
+    }
+  ],
+  "theorem": "Star.split",
+  "statement_sha256": "5a2a8d375b30db0441d519b97e4364c224b4032761d7bdbda1ed9fc93fb9d226"
+}

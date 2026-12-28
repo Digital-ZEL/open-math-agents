@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Star",
+      "sha256": "91fcc20ccaee70cbbddc74b36f29e1c2b1379213c1c63045d27e8763409c34ec"
+    }
+  ],
+  "theorem": "Star.forced",
+  "statement_sha256": "e18ccd0f58ff8f33690097dadbb6f8edc310e46433b21478fa39332d13dae3d8"
+}

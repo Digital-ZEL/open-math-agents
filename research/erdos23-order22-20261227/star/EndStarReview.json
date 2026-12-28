@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "StarEnd",
+        "sha256": "4ed32fdedf1429b11d1469cd0444d3df6e213ed03ccf39bc59fd952239d0f7c0",
+        "replay": "replaying StarEnd"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "62421d1a517a1f341686ac588b85ff98e786b5365d198ef955518316f6280e09",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "StarEnd.remaining",
+    "statement": "StarEnd.remaining (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (left : BranchCut.Graph 13 → Option Core13.Row)\n  (right : BranchCut.Graph 14 → Option Core14.Row)\n  (small :\n    ∀ P ∈ PrefixTree.enumerate 8 (Star.screen 0 36 54 8 s) 7,\n      ∃ u,\n        WalkLeaves.walk 8 (Star.screen 0 36 54 8 s) (fun E => ProofLeaves.accept (TwoBooleans.packed13 left) 8 E (u E))\n            6 7 P =\n          true)\n  (large :\n    ∀ P ∈ PrefixTree.enumerate 7 (Star.screen 0 36 56 7 t) 7,\n      ∃ v,\n        WalkLeaves.walk 7 (Star.screen 0 36 56 7 t) (fun E => ProofLeaves.accept (TwoBooleans.packed14 right) 7 E (v E))\n            7 7 P =\n          true) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "7c7cb36682721dcc41c322fd068bb8767e1154e2556df9a6e6a533a6ae354635",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 155.427,
+  "indexed": true,
+  "library_id": 967,
+  "reviewed_source_bytes": 2982,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

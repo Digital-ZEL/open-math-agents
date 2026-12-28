@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "StarEnd",
+      "sha256": "4ed32fdedf1429b11d1469cd0444d3df6e213ed03ccf39bc59fd952239d0f7c0"
+    }
+  ],
+  "theorem": "StarEnd.remaining",
+  "statement_sha256": "7c7cb36682721dcc41c322fd068bb8767e1154e2556df9a6e6a533a6ae354635"
+}

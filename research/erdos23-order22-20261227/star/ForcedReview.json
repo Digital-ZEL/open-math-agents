@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Star",
+        "sha256": "91fcc20ccaee70cbbddc74b36f29e1c2b1379213c1c63045d27e8763409c34ec",
+        "replay": "replaying Star"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "52b9b9e8d152d9270b86f791f8a7b95a0a78c29e96cc7d602427117437d23393",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Star.forced",
+    "statement": "Star.forced {n a lo hi : ℕ} {H : BaseCut.Matrix n} (peak : RangeTree.Peak H a lo hi) (z x : Fin n) (hz : ↑z = 0)\n  (i : Fin n) (pos : 0 < ↑i) (bound : ↑i ≤ BaseCut.deg H x) : H i z",
+    "statement_sha256": "e18ccd0f58ff8f33690097dadbb6f8edc310e46433b21478fa39332d13dae3d8",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 16.652,
+  "indexed": true,
+  "library_id": 956,
+  "reviewed_source_bytes": 6228,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

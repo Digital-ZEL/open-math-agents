@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "StarSplit",
+        "sha256": "d2710c01c566ddadf8b55f2d74abd842b932712720b625c6f38614b321cf9dfe",
+        "replay": "replaying StarSplit"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "443ff3950d2a99d0b5e8d6483acb46266e3d86bb3519cdf534ae524ee503b6ec",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Star.split",
+    "statement": "Star.split {n : ℕ} {D : BaseCut.Matrix n → Prop} (z : Fin n) (k : ℕ) (hn : k ≤ n) (a hi : ℕ) (pick : Adaptive.Hints n)\n  (alt : BranchCut.Graph n → Bool) (valid : ∀ (g : BranchCut.Graph n), alt g = true → D (BranchCut.rel g))\n  (parts :\n    ∀ P ∈ PrefixTree.enumerate a (Star.screen z 36 hi a pick) k,\n      ∃ supply,\n        WalkLeaves.walk a (Star.screen z 36 hi a pick) (fun E => ProofLeaves.accept alt a E (supply E)) (n - k) k P =\n          true)\n  (E : PrefixTree.Edges n) :\n  E ∈ PrefixTree.enumerate a (Star.screen z 36 hi a pick) n →\n    ∃ p, D (Orderly.act (PrefixTree.adj E) p) ∨ ∃ C w, BranchCut.test (ProofLeaves.permGraph E p) a C w = true",
+    "statement_sha256": "5a2a8d375b30db0441d519b97e4364c224b4032761d7bdbda1ed9fc93fb9d226",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 22.522,
+  "indexed": true,
+  "library_id": 958,
+  "reviewed_source_bytes": 2510,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
