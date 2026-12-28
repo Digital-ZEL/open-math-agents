@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "BandCut",
+      "sha256": "ba0bcfa6a44ea3ee66022d2b694580f46e505c463157a23bc8c7aec8bc7f9835"
+    }
+  ],
+  "theorem": "BandCut.bound",
+  "statement_sha256": "7750f0a3253d5f0d1029b589f16f37f0b91c8a45b03445a61b4ada298a890c13"
+}

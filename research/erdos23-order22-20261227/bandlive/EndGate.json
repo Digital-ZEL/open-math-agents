@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Band22",
+      "sha256": "94529f5ec3b8ef7a4bd16bfdfd4400071570b463cb8ae8b88840279c50a6e933"
+    }
+  ],
+  "theorem": "Band22.remaining",
+  "statement_sha256": "9f5ca5a59b91faba1481b762993a7d3e67f6a8e0d10e253f68d7544752d839e8"
+}

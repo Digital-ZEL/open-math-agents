@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Band22",
+        "sha256": "94529f5ec3b8ef7a4bd16bfdfd4400071570b463cb8ae8b88840279c50a6e933",
+        "replay": "replaying Band22"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "e53f33c7b27afc35d6f5e20b23618cda51369d1373d4e5f02e0b08e314a5f102",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Band22.remaining",
+    "statement": "Band22.remaining (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (right : BranchCut.Graph 14 → Option Core14.Row)\n  (small : Outside.Ready Band22.covered 0 8 36 54 11 s Finish64.hit)\n  (large : Outside.Ready AllRows.large 0 7 36 56 11 t (TwoBooleans.packed14 right)) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "9f5ca5a59b91faba1481b762993a7d3e67f6a8e0d10e253f68d7544752d839e8",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 168.931,
+  "indexed": true,
+  "library_id": 1124,
+  "reviewed_source_bytes": 2224,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "BandStep",
+        "sha256": "a3c140591f4366ca1f3c6ab0ef191080cf4da547c2215791d7ca7775039748f4",
+        "replay": "replaying BandStep"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "77cbdca42446db6ca2b515b1c4137de4ef8b3cde13dd213e636d59c3c558e97e",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "BandStep.step",
+    "statement": "BandStep.step {H : BaseCut.Matrix 13} (peak : RangeTree.Peak H 8 36 54) (r : Fin 13) (m : ℕ) (keys : List ℕ)\n  (moves : PivotRows.Table) (eq : PrefixTree.slice H ↑r = LiveBranch.unpack m)\n  (pass : BandStep.check r m keys moves = true) : ∃ v ∈ keys, PrefixTree.slice H (↑r + 1) = LiveBranch.unpack v",
+    "statement_sha256": "bbbec0dde15dd3fcbb372ba805fe4bfd8bf933c6e90082793f1f9cc87bec41a5",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 27.922,
+  "indexed": true,
+  "library_id": 1118,
+  "reviewed_source_bytes": 1319,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

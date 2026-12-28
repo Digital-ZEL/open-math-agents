@@ -1,0 +1,15 @@
+import BandStep
+set_option maxHeartbeats 900000000
+set_option maxRecDepth 120000
+namespace BandLeaf1x9
+def packed : List Nat := [4809430880739881559250843008717852572221433773966349115410634018392308481648480150926559653619089566695551491951079449182144070731,
+4809430880739880943519342827405378784972171727092472978454183102495661588608728070828652361590559571125100786416751173336553260107,
+2239408944547176512314913940965048973204692131847991905145134019454242532402949912020912751288032825902831237319837578785021078692767578752075]
+def rows := packed.map Compact64.unpack
+theorem checked : rows.all Aligned.valid = true := by decide +kernel
+def moves : PivotRows.Table := []
+theorem walked : BandStep.check 12 36896867925496988747 (rows.map Prod.fst) moves = true := by decide +kernel
+theorem sound (H : BaseCut.Matrix 13) (peak : RangeTree.Peak H 8 36 54)
+    (eq : PrefixTree.slice H 12 = LiveBranch.unpack 36896867925496988747) : LiveBranch.Valid H := by
+  exact LiveBranch.finish peak rows checked (BandStep.step peak 12 36896867925496988747 _ moves eq walked)
+end BandLeaf1x9

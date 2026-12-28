@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "EightRoots",
+      "sha256": "f4fffbc0b77764b2ce793a1ac659be01fe023033aa5f072f87d4517d7e23be20"
+    }
+  ],
+  "theorem": "EightRoots.sound",
+  "statement_sha256": "918d082e4c3980564fe5ebde087964c061701f3e541322a5cf9ce8397ab636c3"
+}

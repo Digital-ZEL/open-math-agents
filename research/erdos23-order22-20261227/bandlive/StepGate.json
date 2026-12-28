@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "BandStep",
+      "sha256": "a3c140591f4366ca1f3c6ab0ef191080cf4da547c2215791d7ca7775039748f4"
+    }
+  ],
+  "theorem": "BandStep.step",
+  "statement_sha256": "bbbec0dde15dd3fcbb372ba805fe4bfd8bf933c6e90082793f1f9cc87bec41a5"
+}
