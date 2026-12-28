@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Sixteen22",
+      "sha256": "632d21f950d2db81da55e1ca4c612ca68c8eeddb54e8496c060c143073412956"
+    }
+  ],
+  "theorem": "NumberCube.Sixteen22.attained",
+  "statement_sha256": "030491653b5ed60588a6cd72e7e3af33d226f3e32b97ad01230e2a46801214e8"
+}

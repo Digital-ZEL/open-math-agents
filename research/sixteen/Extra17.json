@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Extra17",
+      "sha256": "9d4faf20e762e32749e9b1d09f5049e1b9165372e49770a42bf94b2fea64f005"
+    }
+  ],
+  "theorem": "NumberCube.Span17.sharp",
+  "statement_sha256": "d872603a2dd5df9e8d7b29684a16510577ee3838e359b0096ad98965e5913853"
+}

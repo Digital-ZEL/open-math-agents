@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Sixteen32",
+      "sha256": "00911dfcb1bed97d926435155b391376814d907789222f0e0b9cf9c8192b96bf"
+    }
+  ],
+  "theorem": "NumberCube.Sixteen32.attained",
+  "statement_sha256": "874f16bfc0afe2c828997b77087f4bdb9f1414122b4c8fcf9f43d645e8aad409"
+}

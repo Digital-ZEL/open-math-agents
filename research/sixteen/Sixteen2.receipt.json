@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Sixteen2",
+        "sha256": "4e8b34068a1804109822a458c3ed4a41c3dfecb2ee34cefcd752f2d35bf2e6d6",
+        "replay": "replaying Sixteen2"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "32888da2e85aec97aa66dca057c0c17958d8fa13ab55018fc7df5f3a26361aa2",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Sixteen2.attained",
+    "statement": "NumberCube.Sixteen2.attained (a : ℤ) (lo : -366 ≤ NumberCube.endStart 16 a) (hi : NumberCube.endStart 16 a ≤ -349) :\n  max 384 (427 - NumberCube.allowance 16 a) ∈ NumberCube.fixedSupport 16 a",
+    "statement_sha256": "607450a0e57e0d9273bd8fefa9bfa87459193131a48dea5a2f4d8a221e5c0353",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 273.664,
+  "indexed": true,
+  "library_id": 297,
+  "reviewed_source_bytes": 222468,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

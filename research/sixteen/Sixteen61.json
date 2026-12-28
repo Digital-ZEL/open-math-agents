@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Sixteen61",
+      "sha256": "f1982b296b4c4648c9920909c5307772dbc3782f95b4fe7d2b20720013cc7efb"
+    }
+  ],
+  "theorem": "NumberCube.Sixteen61.attained",
+  "statement_sha256": "4493f9f6787e940cbbaed6beffcd2d2cf7ff6b577154ed8c907d5755e387295d"
+}
