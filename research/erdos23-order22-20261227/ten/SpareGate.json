@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Spare",
+      "sha256": "e374975f71377749175e8142a86a60dadc72c9c5140b8ba75a2a1d0d85d3db2f"
+    }
+  ],
+  "theorem": "Spare.capacity",
+  "statement_sha256": "c63280ac14858c25f3b14fe9ec985529761708e7d81eceb3ab301029bb1d011a"
+}

@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Fork",
+        "sha256": "54c5b82ec133cd2a62a443c64eaa9f7157b87445018e97443c0770aee57bc063",
+        "replay": "replaying Fork"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "7e75ff7bdefebf27e4c9189180203121aee0974d26ba7e2267a70ac9fe4512ef",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Fork.complete",
+    "statement": "Fork.complete {n a lo hi : ℕ} {H : BaseCut.Matrix n} (h : RangeTree.Band H a lo hi) (z : Fin n) (hz : ↑z = 0)\n  (pick : Adaptive.Hints n) :\n  ∃ p,\n    ∃ E ∈ PrefixTree.enumerate a (Fork.screen z lo hi a pick) n,\n      PrefixTree.adj E = Orderly.act H p ∧ RangeTree.Peak (PrefixTree.adj E) a lo hi",
+    "statement_sha256": "ffa14b7b764fb33a8dd09bc4bd9a1f6a0d50c5bb9189de5aebf8e8e163da8759",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 17.004,
+  "indexed": true,
+  "library_id": 998,
+  "reviewed_source_bytes": 5423,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

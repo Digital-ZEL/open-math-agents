@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Strong",
+      "sha256": "e6ddb1e1138924428bff463ad99110697379f8f489a181bec949ccc7ee1445c1"
+    }
+  ],
+  "theorem": "Strong.complete",
+  "statement_sha256": "799ebb3ec6b75d6129f7fe9a20b067c65319d93752c85681bb765c1a06adf629"
+}

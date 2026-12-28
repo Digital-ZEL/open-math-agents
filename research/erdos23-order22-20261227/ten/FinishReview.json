@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "ForkEnd",
+        "sha256": "a209aab616cba5ce4cc332cea91abf9155d34a75f932b94d200d381dbd999d32",
+        "replay": "replaying ForkEnd"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "85fe3e6e0a60a6031d68bae70c55abdb730563b7cc513717ee40476d939e72f8",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "ForkEnd.remaining",
+    "statement": "ForkEnd.remaining (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (left : BranchCut.Graph 13 → Option Core13.Row)\n  (right : BranchCut.Graph 14 → Option Core14.Row)\n  (small :\n    ∀ P ∈ PrefixTree.enumerate 8 (Fork.screen 0 36 54 8 s) 10,\n      ∃ u,\n        WalkLeaves.walk 8 (Fork.screen 0 36 54 8 s) (fun E => ProofLeaves.accept (TwoBooleans.packed13 left) 8 E (u E))\n            3 10 P =\n          true)\n  (large :\n    ∀ P ∈ PrefixTree.enumerate 7 (Fork.screen 0 36 56 7 t) 10,\n      ∃ v,\n        WalkLeaves.walk 7 (Fork.screen 0 36 56 7 t) (fun E => ProofLeaves.accept (TwoBooleans.packed14 right) 7 E (v E))\n            4 10 P =\n          true) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "3dccb537889d7648206bfed43e56e76f58ebe74c5eb435c9ef58c75d7b466fe4",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 267.413,
+  "indexed": true,
+  "library_id": 1002,
+  "reviewed_source_bytes": 3052,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

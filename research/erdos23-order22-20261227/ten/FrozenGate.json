@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "FixedColumns",
+      "sha256": "b258b422f01a426c25133c492ef9b778c6481d10d22f4e32c878f79612bcc3e8"
+    }
+  ],
+  "theorem": "FixedColumns.fixed",
+  "statement_sha256": "edcfe26e7b57180dbc583883c616bb852930c6a739662901e5df95315a4baddc"
+}

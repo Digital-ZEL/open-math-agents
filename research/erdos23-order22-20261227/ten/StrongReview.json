@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Strong",
+        "sha256": "e6ddb1e1138924428bff463ad99110697379f8f489a181bec949ccc7ee1445c1",
+        "replay": "replaying Strong"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "75d00aae4903f55faf913d35498190e31e8ef5a6b90df81c6beba8e99ec808bf",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Strong.complete",
+    "statement": "Strong.complete {n a lo hi : ℕ} {H : BaseCut.Matrix n} (h : RangeTree.Band H a lo hi) (z : Fin n) (hz : ↑z = 0)\n  (pick : Adaptive.Hints n) :\n  ∃ p,\n    ∃ E ∈ PrefixTree.enumerate a (Strong.screen z lo hi a pick) n,\n      PrefixTree.adj E = Orderly.act H p ∧ RangeTree.Peak (PrefixTree.adj E) a lo hi",
+    "statement_sha256": "799ebb3ec6b75d6129f7fe9a20b067c65319d93752c85681bb765c1a06adf629",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 17.197,
+  "indexed": true,
+  "library_id": 995,
+  "reviewed_source_bytes": 2212,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

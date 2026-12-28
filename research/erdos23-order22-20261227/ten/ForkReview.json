@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Fork",
+        "sha256": "54c5b82ec133cd2a62a443c64eaa9f7157b87445018e97443c0770aee57bc063",
+        "replay": "replaying Fork"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "cacdfd36ce463946a232825c81ac680fb72328520734d99088ecb7fa08f9652d",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Fork.capacity",
+    "statement": "Fork.capacity {n a lo hi : ℕ} {H : BaseCut.Matrix n} (peak : RangeTree.Peak H a lo hi) (k d : ℕ)\n  (cap : ∀ (x : Fin n), BaseCut.deg H x ≤ d) :\n  have E := PrefixTree.slice H k;\n  have t := (PrefixTree.late n k).card;\n  lo ≤ PrefixTree.volume E + 2 * Spare.slack E k d ∨ 2 * lo ≤ 2 * PrefixTree.volume E + 4 * Fork.reduced E k d + t ^ 2",
+    "statement_sha256": "46c923f5ee28c9f40d4d4bab8146ea5ebc8b7f2d4eb64cbbd509dcbe34e5fc07",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 16.517,
+  "indexed": true,
+  "library_id": 997,
+  "reviewed_source_bytes": 5423,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

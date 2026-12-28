@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "FixedColumns",
+        "sha256": "b258b422f01a426c25133c492ef9b778c6481d10d22f4e32c878f79612bcc3e8",
+        "replay": "replaying FixedColumns"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "ef211cad359b73f57f2b9ec00431d7e8cfc1be2d33f33dab28c6d01bc0944d72",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "FixedColumns.fixed",
+    "statement": "FixedColumns.fixed {n : ℕ} {H : BaseCut.Matrix n} (top : Orderly.Top H) (r j : Fin n) (jr : j < r)\n  (gap : ∀ t ≤ j, ¬H r t) (x : Fin n) (rx : r ≤ x) : ¬H x j",
+    "statement_sha256": "edcfe26e7b57180dbc583883c616bb852930c6a739662901e5df95315a4baddc",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 17.35,
+  "indexed": true,
+  "library_id": 993,
+  "reviewed_source_bytes": 2360,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

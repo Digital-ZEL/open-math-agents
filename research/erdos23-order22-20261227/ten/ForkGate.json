@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Fork",
+      "sha256": "54c5b82ec133cd2a62a443c64eaa9f7157b87445018e97443c0770aee57bc063"
+    }
+  ],
+  "theorem": "Fork.capacity",
+  "statement_sha256": "46c923f5ee28c9f40d4d4bab8146ea5ebc8b7f2d4eb64cbbd509dcbe34e5fc07"
+}

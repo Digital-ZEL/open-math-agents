@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ForkEnd",
+      "sha256": "a209aab616cba5ce4cc332cea91abf9155d34a75f932b94d200d381dbd999d32"
+    }
+  ],
+  "theorem": "ForkEnd.remaining",
+  "statement_sha256": "3dccb537889d7648206bfed43e56e76f58ebe74c5eb435c9ef58c75d7b466fe4"
+}
