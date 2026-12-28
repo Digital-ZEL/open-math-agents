@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "HalfLabels",
+        "sha256": "42c181133939b936b2998bffaff2ab413e1cdcbad40dd027bd6da6c57b164728",
+        "replay": "replaying HalfLabels"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "23601a02a1260405042aafd872a59bcd91b2a779d08c1701f81a7535127139ad",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Half.labelings",
+    "statement": "NumberCube.Half.labelings (q : ℕ) (T : ℤ) (hq : 4 ≤ q) (lo : 3 * ↑q - 9 ≤ T) (hi : T ≤ 3 * ↑q) :\n  NumberCube.Half.Covers q T",
+    "statement_sha256": "d2bf3b4f98dd2ad9a035c380606e0b60d759adac293a8cec2c18f2a00664416c",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "010ffdec717538a95f727c4f83160c5664a632f39bf73c139c920cf52858d9c5"
+  },
+  "seconds": 13.642,
+  "indexed": true,
+  "library_id": 1119,
+  "reviewed_source_bytes": 51462,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

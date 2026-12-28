@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "HalfCube",
+        "sha256": "15eed12dd8e3dde50c8d901c3edf8060e30018b2c56e2deb155c785a593a6395",
+        "replay": "replaying HalfCube"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "e3cb539c321a18c4b51ddd9a2cb86fa444092ad70bbf6f3f9b82894ea19a123f",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Half.minimum",
+    "statement": "NumberCube.Half.minimum (k : ℕ) (a : ℤ) (hk : 2 ≤ k) (lo : 3 * ↑k ^ 2 - 9 ≤ NumberCube.endStart (k * 2) a)\n  (hi : NumberCube.endStart (k * 2) a ≤ 3 * ↑k ^ 2) : IsLeast (NumberCube.fixedSupport (k * 2) a) (6 * k ^ 2)",
+    "statement_sha256": "ea26b6bc36775ee6030985ac6d827c90c8ce15d37e5ec28efe971b2ba95e28c5",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "fc92bc2b49c0cbc0ece0807faacb83722dc76e29cb102bc9e619f7c0caa233d9"
+  },
+  "seconds": 7.317,
+  "indexed": true,
+  "library_id": 1120,
+  "reviewed_source_bytes": 6068,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
