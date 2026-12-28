@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Frontier",
+        "sha256": "92bc2ef0aea5632c14d9a6d4dfd99af95fe2c7583ba2939a4fa23e52f7ade85a",
+        "replay": "replaying Frontier"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "b075cf8c79923d6fcf71c7e90a57df1aaaeec08e4a798d28669c61b73ac3f3dc",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Frontier.join",
+    "statement": "Frontier.join {n : ℕ} (saved : ℕ → Finset (PrefixTree.Edges n)) (a : ℕ) (screen : ℕ → PrefixTree.Edges n → Bool)\n  (ok : PrefixTree.Edges n → Bool) (covered : Frontier.stop saved a screen n 0 ∅ = true)\n  (parts : ∀ k ≤ n, ∀ E ∈ saved k, WalkLeaves.walk a screen ok (n - k) k E = true) :\n  WalkLeaves.walk a screen ok n 0 ∅ = true",
+    "statement_sha256": "592d07bc8dde604c4b68dcdd14fefe9cd95db6d506f2084b39a58902d5a2d312",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 16.485,
+  "indexed": true,
+  "library_id": 948,
+  "reviewed_source_bytes": 1506,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

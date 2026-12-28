@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Frontier",
+      "sha256": "92bc2ef0aea5632c14d9a6d4dfd99af95fe2c7583ba2939a4fa23e52f7ade85a"
+    }
+  ],
+  "theorem": "Frontier.join",
+  "statement_sha256": "592d07bc8dde604c4b68dcdd14fefe9cd95db6d506f2084b39a58902d5a2d312"
+}
