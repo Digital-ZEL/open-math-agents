@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "BothLists",
+      "sha256": "84304c4c35def25e0dc21e56a77fbcf9f297d1ade03bf0f3233d5f30ae48de19"
+    }
+  ],
+  "theorem": "BothLists.remaining",
+  "statement_sha256": "bed55e454b2dd31ed738e160203a46cb22f753ac9a289d0b9f268cb98daa0d51"
+}

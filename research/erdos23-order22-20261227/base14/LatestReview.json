@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "BothLists",
+        "sha256": "84304c4c35def25e0dc21e56a77fbcf9f297d1ade03bf0f3233d5f30ae48de19",
+        "replay": "replaying BothLists"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "7f9f3ef40a141a9a21879f439d49bc131c44d4e1c0b06569a38cca2998d7cdcd",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "BothLists.remaining",
+    "statement": "BothLists.remaining {D : BaseCut.Matrix 14 → Prop} {E : BaseCut.Matrix 13 → Prop} (covers : Routed14.Covers D)\n  (checked : Routed14.Checked Core14.Extra.table D) (covers13 : Routed13.Covers E) (checked13 : Routed13.Checked E)\n  (r : CutSeven27.Regular) : OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "bed55e454b2dd31ed738e160203a46cb22f753ac9a289d0b9f268cb98daa0d51",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 208.11,
+  "indexed": true,
+  "library_id": 478,
+  "reviewed_source_bytes": 571,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Additional",
+      "sha256": "31721caf009a10ba25fc9edbc33d393e54a29526fd270155906b045c30b436e4"
+    }
+  ],
+  "theorem": "Core14.Universal.Additional.cut",
+  "statement_sha256": "d5a9ed7ec4ef3b0508ac3596097b086daa96bb0f6426a578d055d8db8b9067b5"
+}

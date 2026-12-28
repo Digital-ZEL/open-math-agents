@@ -1,0 +1,32 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Ledger14",
+        "sha256": "04546e572d96a15a2fcfb669aac4bbadba6043a432f0922e5e4e39881c2f6560",
+        "replay": "replaying Ledger14"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "553cbb953c144c3b8acdaa3858e59c763d01d623c0562734c7c3e96bc33cd4d8",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Ledger14.counts",
+    "statement": "Ledger14.counts :\n  Ledger14.graphs.length = 500 ∧\n    Ledger14.exceptions.length = 500 ∧\n      Ledger14.terms.length = 500 ∧\n        Ledger14.checks.length = 500 ∧\n          Ledger14.graphs.sum = 387874004 ∧\n            Ledger14.exceptions.sum = 22313 ∧\n              Ledger14.terms.sum = 3179667939 ∧\n                Ledger14.checks.sum = 8595857907 ∧\n                  Ledger14.graphs.sum - Ledger14.exceptions.sum = 387851691 ∧\n                    Ledger14.exceptions.sum = 19569 + 2744 ∧\n                      Ledger14.graphs.sum + 18838128 = 406712132 ∧ Ledger14.checks.sum + 321077971 = 8916935878",
+    "statement_sha256": "0c861a1a724b39425f393b600f490186c8f3266ace4891e982ed8ccbfc76477b",
+    "axioms": [],
+    "unexpected_axioms": []
+  },
+  "seconds": 3.878,
+  "indexed": true,
+  "library_id": 458,
+  "reviewed_source_bytes": 14957,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
