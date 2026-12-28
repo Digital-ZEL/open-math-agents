@@ -1,0 +1,29 @@
+private theorem witnesses (a : ℤ) (lo : -53 ≤ endStart 6 a) (hi : endStart 6 a ≤ 68) :
+    ∃ s ∈ fixedSupport 6 (endStart 6 a), max 54 (60 - allowance 6 a) = s := by
+  have val : allowance 6 a = ((2*(108-endStart 6 a)+1)/27).toNat := by norm_num [allowance]
+  rw [val]
+/-- Exact least support for every integer interval at side six. -/
+theorem complete (a : ℤ) :
+    IsLeast (fixedSupport 6 a) (max 54 (60 - allowance 6 a)) := by
+  by_cases far : 69 ≤ endStart 6 a
+  · have H := six_tail a far
+    convert H using 1
+    norm_num [allowance]
+    split_ifs <;> omega
+  have floor (s : ℕ) (hs : s ∈ fixedSupport 6 a) : 54 ≤ s := by
+    obtain ⟨C,hi,_,rfl⟩ := hs
+    have := Free.lower _ C hi
+    omega
+  have lo : -53 ≤ endStart 6 a := by norm_num [endStart]; omega
+  refine ⟨?_,fun s hs => ?_⟩
+  · suffices h : ∃ s ∈ fixedSupport 6 (endStart 6 a), max 54 (60 - allowance 6 a) = s by
+      obtain ⟨s,hs,eq⟩ := h
+      rw [folded 6 a,eq]
+      exact hs
+    exact witnesses a lo (by omega)
+  have low := floor s hs
+  by_cases pos : 0 < endStart 6 a
+  · have := staircase_lower (by decide : 3 ≤ 6) pos hs
+    omega
+  norm_num [allowance]
+  omega

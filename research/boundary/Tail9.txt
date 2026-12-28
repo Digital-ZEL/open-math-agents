@@ -1,0 +1,39 @@
+def base (a : ℤ) : ℕ := if endStart 9 a ≤ 0 then 121 else max 122 (135 - allowance 9 a)
+def cost (a : ℤ) : ℕ := if endStart 9 a = 68 then 123 else base a
+
+private theorem witnesses (a : ℤ) (lo : -121 ≤ endStart 9 a) (hi : endStart 9 a ≤ 149) :
+    ∃ s ∈ fixedSupport 9 (endStart 9 a), cost a = s := by
+  have val : allowance 9 a = ((2*(243-endStart 9 a)+1)/27).toNat := by norm_num [allowance]
+  unfold cost base
+  rw [val]
+/-- An attaining cube for every start and a lower bound before the odd-side exclusion. -/
+theorem complete (a : ℤ) :
+    cost a ∈ fixedSupport 9 a ∧ ∀ u ∈ fixedSupport 9 a, base a ≤ u := by
+  by_cases far : 150 ≤ endStart 9 a
+  · have ff := nine_tail a far
+    have val : allowance 9 a = ((2*(243-endStart 9 a)+1)/27).toNat := by norm_num [allowance]
+    have e : base a = 135 - allowance 9 a := by unfold base; split <;> omega
+    rw [show cost a = base a by unfold cost; split <;> omega,e]
+    exact ⟨ff.1, fun _ h => ff.2 h⟩
+  have lo : -121 ≤ endStart 9 a := by norm_num [endStart]; omega
+  obtain ⟨s,hs,eq⟩ := witnesses a lo (by omega)
+  refine ⟨?_,fun u hu => ?_⟩
+  · rw [folded 9 a,eq]
+    exact hs
+  unfold base
+  split
+  · obtain ⟨C,hi,_,rfl⟩ := hu
+    have := Free.lower _ C hi
+    omega
+  have pos : 0 < endStart 9 a := by omega
+  have := staircase_lower (by decide : 3 ≤ 9) pos hu
+  rw [folded 9 a] at hu
+  obtain ⟨C,hi,hr,rfl⟩ := hu
+  have z : ¬ ∃ l, Free.line C l = 0 := by
+    rintro ⟨l,hl⟩
+    have h := mem_image_of_mem (Free.line C) (mem_univ l)
+    rw [hr,mem_Icc] at h
+    omega
+  have e := Free.charged C hi
+  rw [Free.nozero z] at e
+  omega

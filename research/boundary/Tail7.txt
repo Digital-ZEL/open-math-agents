@@ -1,0 +1,38 @@
+def base (a : ℤ) : ℕ := if endStart 7 a ≤ 0 then 73 else max 74 (82 - allowance 7 a)
+def cost (a : ℤ) : ℕ := if endStart 7 a = 44 then 75 else base a
+
+private theorem witnesses (a : ℤ) (lo : -73 ≤ endStart 7 a) (hi : endStart 7 a ≤ 138) :
+    ∃ s ∈ fixedSupport 7 (endStart 7 a), cost a = s := by
+  have val : allowance 7 a = ((2*(147-endStart 7 a)+10)/27).toNat := by norm_num [allowance]
+  unfold cost base
+  rw [val]
+/-- An attaining cube for every start and a lower bound before the odd-side exclusion. -/
+theorem complete (a : ℤ) :
+    cost a ∈ fixedSupport 7 a ∧ ∀ u ∈ fixedSupport 7 a, base a ≤ u := by
+  by_cases far : 139 ≤ endStart 7 a
+  · have val : allowance 7 a = 0 := by norm_num [allowance]; omega
+    simp only [cost,base,if_neg (show ¬endStart 7 a = 44 by omega), if_neg (show ¬endStart 7 a ≤ 0 by omega), val]
+    have ff := tail_minimum 7 (by decide) a (by norm_num; omega)
+    exact ⟨ff.1, fun _ h => ff.2 h⟩
+  have lo : -73 ≤ endStart 7 a := by norm_num [endStart]; omega
+  obtain ⟨s,hs,eq⟩ := witnesses a lo (by omega)
+  refine ⟨?_,fun u hu => ?_⟩
+  · rw [folded 7 a,eq]
+    exact hs
+  unfold base
+  split
+  · obtain ⟨C,hi,_,rfl⟩ := hu
+    have := Free.lower _ C hi
+    omega
+  have pos : 0 < endStart 7 a := by omega
+  have := staircase_lower (by decide : 3 ≤ 7) pos hu
+  rw [folded 7 a] at hu
+  obtain ⟨C,hi,hr,rfl⟩ := hu
+  have z : ¬ ∃ l, Free.line C l = 0 := by
+    rintro ⟨l,hl⟩
+    have h := mem_image_of_mem (Free.line C) (mem_univ l)
+    rw [hr,mem_Icc] at h
+    omega
+  have e := Free.charged C hi
+  rw [Free.nozero z] at e
+  omega

@@ -1,0 +1,25 @@
+private theorem witnesses (a : ℤ) (lo : -95 ≤ endStart 8 a) (hi : endStart 8 a ≤ 183) :
+    ∃ s ∈ fixedSupport 8 (endStart 8 a), max 96 (107 - allowance 8 a) = s := by
+  have val : allowance 8 a = ((2*(192-endStart 8 a)+10)/27).toNat := by norm_num [allowance]
+  rw [val]
+/-- Exact least support for every integer interval at side eight. -/
+theorem complete (a : ℤ) :
+    IsLeast (fixedSupport 8 a) (max 96 (107 - allowance 8 a)) := by
+  by_cases far : 184 ≤ endStart 8 a
+  · have val : allowance 8 a = 0 := by norm_num [allowance]; omega
+    rw [val]
+    exact tail_minimum 8 (by decide) a (by norm_num; omega)
+  have lo : -95 ≤ endStart 8 a := by norm_num [endStart]; omega
+  obtain ⟨s,hs,eq⟩ := witnesses a lo (by omega)
+  refine ⟨?_,fun u hu => ?_⟩
+  · rw [folded 8 a,eq]
+    exact hs
+  have low : 96 ≤ u := by
+    obtain ⟨C,hi,_,rfl⟩ := hu
+    have := Free.lower _ C hi
+    omega
+  by_cases pos : 0 < endStart 8 a
+  · have := staircase_lower (by decide : 3 ≤ 8) pos hu
+    omega
+  norm_num [allowance]
+  omega

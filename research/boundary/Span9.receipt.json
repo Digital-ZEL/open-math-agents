@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Span9",
+        "sha256": "cfecbb2fed7a37cc2c4e4851677066c8c762f7ef791774422dbde73640e0efba",
+        "replay": "replaying Span9"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "05001657d754d83ca0b8d90909c47d7a1a2404c606a4b9535b43c2aa9ec92434",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Span9.complete",
+    "statement": "NumberCube.Span9.complete (a : ℤ) :\n  NumberCube.Span9.cost a ∈ NumberCube.fixedSupport 9 a ∧ ∀ u ∈ NumberCube.fixedSupport 9 a, NumberCube.Span9.base a ≤ u",
+    "statement_sha256": "605890350b15209099cb6bfd4f03c20bfb543c0319c35d060e52e30c2b3c5a5d",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 335.164,
+  "indexed": true,
+  "library_id": 156,
+  "reviewed_source_bytes": 605521,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

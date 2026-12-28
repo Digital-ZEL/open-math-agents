@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Odd",
+      "sha256": "a23e41cb1106435efc0b9d785b602aebfa7da6f3bd72ff9cb852dde38ffb1ec0"
+    }
+  ],
+  "theorem": "NumberCube.OddEdge.exclusion",
+  "statement_sha256": "7a9bfafb4249057a6d911961dbbaebf3755587f279e693ae2e890274a11f9a66"
+}

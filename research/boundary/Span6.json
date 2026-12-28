@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Span6",
+      "sha256": "b6d7c7486527efa7802480b709e87eb15ddb699ee432b916001f9e65572d90e5"
+    }
+  ],
+  "theorem": "NumberCube.Span6.complete",
+  "statement_sha256": "13c76a0b8a852d35f4c4ec294c2622cc5b9d36a8e84674a2bd2006351653b38e"
+}

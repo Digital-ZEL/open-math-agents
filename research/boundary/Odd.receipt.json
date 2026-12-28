@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Odd",
+        "sha256": "a23e41cb1106435efc0b9d785b602aebfa7da6f3bd72ff9cb852dde38ffb1ec0",
+        "replay": "replaying Odd"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "3d457c945746423028b7a1bbd4fc4509331f5b5910a1163fd4b706b1a7005299",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.OddEdge.exclusion",
+    "statement": "NumberCube.OddEdge.exclusion (n q : ℕ) (a : ℤ) (hq : 2 ≤ q) (hN : 3 * n ^ 2 = 2 * q + 9) (ha : 2 * a = ↑q + 19) :\n  q + 5 ∉ NumberCube.fixedSupport n a",
+    "statement_sha256": "7a9bfafb4249057a6d911961dbbaebf3755587f279e693ae2e890274a11f9a66",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 11.427,
+  "indexed": true,
+  "library_id": 154,
+  "reviewed_source_bytes": 15105,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

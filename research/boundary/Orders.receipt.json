@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Orders",
+        "sha256": "0531092faf785221e66ec667234d664fb3f214465ae98b28da70cc23322249ab",
+        "replay": "replaying Orders"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "679b330bea9491ef3073f07341ae873eddc1ff8001eb639cae1606ceb4577763",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.orders",
+    "statement": "NumberCube.orders (a : ℤ) :\n  IsLeast (NumberCube.fixedSupport 6 a) (max 54 (60 - NumberCube.allowance 6 a)) ∧\n    IsLeast (NumberCube.fixedSupport 7 a) (NumberCube.Span7.cost a) ∧\n      IsLeast (NumberCube.fixedSupport 8 a) (max 96 (107 - NumberCube.allowance 8 a)) ∧\n        IsLeast (NumberCube.fixedSupport 9 a) (NumberCube.Span9.cost a)",
+    "statement_sha256": "0a28ea4d9482eb486993148268840fde2c2823b2528a1f96ed630e56d8819944",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 7.308,
+  "indexed": true,
+  "library_id": 155,
+  "reviewed_source_bytes": 1358,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

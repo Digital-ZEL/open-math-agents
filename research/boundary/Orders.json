@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Orders",
+      "sha256": "0531092faf785221e66ec667234d664fb3f214465ae98b28da70cc23322249ab"
+    }
+  ],
+  "theorem": "NumberCube.orders",
+  "statement_sha256": "0a28ea4d9482eb486993148268840fde2c2823b2528a1f96ed630e56d8819944"
+}

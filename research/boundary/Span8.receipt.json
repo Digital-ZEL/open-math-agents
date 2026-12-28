@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Span8",
+        "sha256": "cd31016ffe06bdab90350753d2de51a56611ca7c4b408a1a8a71b4a0233c8ffc",
+        "replay": "replaying Span8"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "e2791495d2c911c7c451222e34b0e63188d2220ad2a09c0ac24d473c4ab942ee",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Span8.complete",
+    "statement": "NumberCube.Span8.complete (a : ℤ) : IsLeast (NumberCube.fixedSupport 8 a) (max 96 (107 - NumberCube.allowance 8 a))",
+    "statement_sha256": "5a53f54663e41cf3aad61dda89cb179fd15e9b74f968fe1988969e7b47287966",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 198.311,
+  "indexed": true,
+  "library_id": 152,
+  "reviewed_source_bytes": 457675,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
