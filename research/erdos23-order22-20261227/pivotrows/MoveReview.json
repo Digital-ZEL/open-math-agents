@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "PivotRows",
+        "sha256": "51677873554e5a256e7a282855896cc81bddc9f69ffa2e7415b294a06f024e96",
+        "replay": "replaying PivotRows"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "531d26dbe16e191e1ec21827e0287596060c81dd272913adaf6815322e7eba4c",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "PivotRows.exclude",
+    "statement": "PivotRows.exclude {n a lo hi : ℕ} (z r : Fin n) (hz : ↑z = 0) (E : PrefixTree.Edges n) (table : PivotRows.Table)\n  (pass : PivotRows.check z r a lo E table = true) : ¬∃ H, RangeTree.Peak H a lo hi ∧ PrefixTree.slice H ↑r = E",
+    "statement_sha256": "582ea27f4c241f5cf700f594244e7aa0ee141672dd49e3dcb8878c01702b33ca",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 23.888,
+  "indexed": true,
+  "library_id": 1070,
+  "reviewed_source_bytes": 2344,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

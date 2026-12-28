@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "AllRows",
+      "sha256": "d1ca3b89a60895b9b433691d70a39b2e551b5da0b5176214d4554a68076b7e47"
+    }
+  ],
+  "theorem": "AllRows.exclusions",
+  "statement_sha256": "21e58640712389151678ece0b60ddc4f24a491c3770bcf2c67ccc1afebd8a0fb"
+}

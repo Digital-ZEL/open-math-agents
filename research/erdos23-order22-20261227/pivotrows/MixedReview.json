@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "MixedRows",
+        "sha256": "bbb2d057b7102a3abf687a27e355b661990208b3bf283b2e5f044b47563be19d",
+        "replay": "replaying MixedRows"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "515ac71355baee38cd3b94f5470b32e3879457964775cef461ee6700b72c4be5",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "MixedRows.exclude",
+    "statement": "MixedRows.exclude {n a lo hi : ℕ} (z r : Fin n) (hz : ↑z = 0) (E : PrefixTree.Edges n) (table : PivotRows.Table)\n  (pass : MixedRows.check z r a lo E table = true) : ¬∃ H, RangeTree.Peak H a lo hi ∧ PrefixTree.slice H ↑r = E",
+    "statement_sha256": "c56730077fd9d6354529e8e1758efbafc205e14b62217a3a717fbf34dcb729f8",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 26.273,
+  "indexed": true,
+  "library_id": 1071,
+  "reviewed_source_bytes": 2028,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

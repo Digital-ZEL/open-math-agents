@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "PivotRows",
+      "sha256": "51677873554e5a256e7a282855896cc81bddc9f69ffa2e7415b294a06f024e96"
+    }
+  ],
+  "theorem": "PivotRows.exclude",
+  "statement_sha256": "582ea27f4c241f5cf700f594244e7aa0ee141672dd49e3dcb8878c01702b33ca"
+}

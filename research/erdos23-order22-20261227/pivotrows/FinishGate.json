@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "PivotRows22",
+      "sha256": "b49edda14d856b83c2d5b592348ebfe224c0c40d61b8e5409fd60d60996a04e8"
+    }
+  ],
+  "theorem": "PivotRows22.remaining",
+  "statement_sha256": "eea3284460bc1c1f4c182030d368af3ab707546a6d6bf9cf757c7dd59e561f33"
+}

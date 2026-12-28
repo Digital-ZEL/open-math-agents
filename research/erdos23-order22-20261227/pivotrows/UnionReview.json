@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "NewRows444",
+        "sha256": "dff8b6d33f7feca7a27bb7148d5d5536fd2ce65c21834fd93e8592c7b05f50cf",
+        "replay": "replaying NewRows444"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "90f2c686669ee5bd08ddc7312554faf1a36f22a1d08663e575d0412ffde39318",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NewRows444.exclusions",
+    "statement": "NewRows444.exclusions :\n  NewRows444.small.length = 1652 ∧\n    NewRows444.small.Nodup ∧\n      NewRows444.large.length = 261 ∧\n        NewRows444.large.Nodup ∧\n          (∀ P ∈ NewRows444.small, ¬∃ H, RangeTree.Peak H 8 36 54 ∧ PrefixTree.slice H 11 = P) ∧\n            ∀ P ∈ NewRows444.large, ¬∃ H, RangeTree.Peak H 7 36 56 ∧ PrefixTree.slice H 11 = P",
+    "statement_sha256": "954623a8e8d097f415e11ed02d7e1cf093c4c6f0cc331621c31a3181f96f6123",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 71.328,
+  "indexed": true,
+  "library_id": 1072,
+  "reviewed_source_bytes": 7346,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

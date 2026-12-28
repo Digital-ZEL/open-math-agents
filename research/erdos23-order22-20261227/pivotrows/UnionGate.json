@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "NewRows444",
+      "sha256": "dff8b6d33f7feca7a27bb7148d5d5536fd2ce65c21834fd93e8592c7b05f50cf"
+    }
+  ],
+  "theorem": "NewRows444.exclusions",
+  "statement_sha256": "954623a8e8d097f415e11ed02d7e1cf093c4c6f0cc331621c31a3181f96f6123"
+}

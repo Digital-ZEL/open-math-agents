@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "MixedRows",
+      "sha256": "bbb2d057b7102a3abf687a27e355b661990208b3bf283b2e5f044b47563be19d"
+    }
+  ],
+  "theorem": "MixedRows.exclude",
+  "statement_sha256": "c56730077fd9d6354529e8e1758efbafc205e14b62217a3a717fbf34dcb729f8"
+}
