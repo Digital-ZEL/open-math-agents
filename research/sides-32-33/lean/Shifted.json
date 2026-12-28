@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Shifted",
+      "sha256": "1fd9d801e483adba398792ade32c159ab15165bcfa3b07b70e4cb331a526a48e"
+    }
+  ],
+  "theorem": "NumberCube.shifted_lower",
+  "statement_sha256": "6b8cc99573ae557f6d83cda72b1a7d5ec4738fd2f74b3fb2497aeab2d9e789a9"
+}

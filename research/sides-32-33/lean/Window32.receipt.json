@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Window32",
+        "sha256": "eeb247eae2bdf3170e009a5bb4ec9e098973c1ad799b6e9821006b105daba445",
+        "replay": "replaying Window32"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "0ce5a79432b67b63424289aa80aeec76606e6d27d5b86104dd313394be1c28b0",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.window32",
+    "statement": "NumberCube.window32 (a : ℤ) (lo : 1092 ≤ NumberCube.endStart 32 a) (hi : NumberCube.endStart 32 a ≤ 1107) :\n  IsLeast (NumberCube.fixedSupport 32 a)\n    (if NumberCube.endStart 32 a = 1092 then 1560 else if NumberCube.endStart 32 a = 1107 then 1562 else 1561)",
+    "statement_sha256": "320342c3b0faddcb2101ff04a12c1016c10def30a8f3491cbd062b497dfca646",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "09a9954704d05b58c7f04560285d3c57cce2a34140e868f87b2bdc3880902297"
+  },
+  "seconds": 6.92,
+  "indexed": true,
+  "library_id": 1022,
+  "reviewed_source_bytes": 1355,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
