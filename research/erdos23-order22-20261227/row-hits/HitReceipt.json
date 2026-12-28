@@ -1,0 +1,28 @@
+{
+  "library_id": 214,
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "RowHits",
+      "sha256": "d6f4b724fde390bad245eab1927a556910531914ad88a2800eb1cb5617f8bf1e",
+      "replay": "replaying RowHits"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "1f73d7508af1d36b32e4536b83dd8c35dd3ce0dfabec6059a37d7f52c3a30445",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "ChargeFlip.rowHits",
+  "statement": "ChargeFlip.rowHits {V : Type} [DecidableEq V] (G : SimpleGraph V) (W : Finset V) (tri : G.CliqueFree 3) (k : \u2115)\n  (reg : \u2200 i \u2208 W, ChargeFlip.dn G W i = k) (x y : V) (_hx : x \u2208 W) (hy : y \u2208 W) (xy : G.Adj x y) :\n  have A := Finset.filter (G.Adj x) W;\n  have B := Finset.filter (G.Adj y) W;\n  have D := W \\ (A \u222a B);\n  \u2200 p \u2208 A,\n    have J := Finset.filter (G.Adj p) D;\n    {q \u2208 B | \u2203 i \u2208 J, G.Adj q i}.card \u2264 J.card",
+  "statement_sha256": "af5b674ed711171a19b4b530c01a72339fca81cfa547c32be61aaded30dfd44c",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}

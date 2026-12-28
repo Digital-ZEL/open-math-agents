@@ -1,0 +1,28 @@
+{
+  "library_id": 213,
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "RowTranslation",
+      "sha256": "2f506913843ac589df7aa48ba789abc7e4a0000d5d681daedf446321ed991546",
+      "replay": "replaying RowTranslation"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "57d8aa4684026ef1c07761c40b15bfa82edf19a060b1ae4eb918ff3aef0a5cb7",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "ChargeFlip.rowBridge",
+  "statement": "ChargeFlip.rowBridge {V : Type} [DecidableEq V] (G : SimpleGraph V) (W : Finset V) (tri : G.CliqueFree 3) (y : V)\n  (hy : y \u2208 W) (m : \u2115)\n  (range :\n    \u2200 u \u2208 W,\n      \u2200 v \u2208 W,\n        G.Adj u v \u2192\n          have D := ChargeFlip.residual G W u v;\n          10 \u2264 \u2211 i \u2208 D, ChargeFlip.dn G D i \u2227 \u2211 i \u2208 D, ChargeFlip.dn G D i \u2264 2 * m) :\n  have B := Finset.filter (G.Adj y) W;\n  have T := (W \\ B).erase y;\n  have row := fun q => Finset.filter (G.Adj q) T;\n  \u2200 x \u2208 B,\n    \u2200 (P : Finset (Finset V)),\n      (\u2200 q \u2208 B.erase x, row q \u2208 P) \u2192\n        \u2203 z,\n          \u2211 M \u2208 P, z M + 1 = B.card \u2227\n            (\u2200 i \u2208 T,\n                (ChargeFlip.dn G T i + if i \u2208 row x then 1 else 0) + \u2211 M \u2208 P, (if i \u2208 M then 1 else 0) * z M =\n                  ChargeFlip.dn G W i) \u2227\n              \u2200 u \u2208 T,\n                \u2200 v \u2208 T,\n                  G.Adj u v \u2192\n                    have U := ChargeFlip.residual G T u v;\n                    have r :=\n                      \u2211 i \u2208 U, ChargeFlip.dn G U i +\n                        2 * (ChargeFlip.rowCost U u v (row x) + \u2211 M \u2208 P, ChargeFlip.rowCost U u v M * z M);\n                    10 \u2264 r \u2227 r \u2264 2 * m",
+  "statement_sha256": "f518bc12d0c1121b3e9f9cf2b6b82eb5fefcb135a5b7f10a3e8a0d7367eeb8c0",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
