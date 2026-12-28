@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Separated",
+        "sha256": "ef60d1189685857fe4b5f3ea77e61ee7d3798e2cbc8841f80d05a622113fbb2e",
+        "replay": "replaying Separated"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "cd9b44d53c31b0476014b8af290ff2c10897dc39ff976697aad17a0eea6300a3",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.separated_count",
+    "statement": "NumberCube.separated_count {A H : Type} [Fintype A] [Fintype H] (link : H × Fin 3 ≃ A × Fin 2) (x : A → ℤ) (w : H → ℤ)\n  {C L e : ℤ} (gap : L ≤ C) (lo : 0 ≤ e) (hi : e ≤ L) (hx : ∀ (a : A), NumberCube.inBlocks C L e (x a))\n  (hy : ∀ (h : H) (i : Fin 3), NumberCube.inBlocks C L e (x (link (h, i)).1 + w h)) :\n  3 ∣ ∑ a, NumberCube.upperMark L e (x a) + ∑ h, ∑ i, NumberCube.upperMark L e (x (link (h, i)).1 + w h)",
+    "statement_sha256": "44ebfaf10106a8d11b9b23cef9e60ba71f43b2772192cb6513952a3f1267e77e",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "ec00109a9211f39f0301de792c06c963d08f9954e9846fb2a1d6e9fd74c2660f"
+  },
+  "seconds": 6.895,
+  "indexed": true,
+  "library_id": 1024,
+  "reviewed_source_bytes": 1752,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

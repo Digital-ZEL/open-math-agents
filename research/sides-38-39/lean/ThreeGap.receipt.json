@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "ThreeGap",
+        "sha256": "12620b4000e62f00ac72708543a464a10b745847352c73988082ca8e3c7171db",
+        "replay": "replaying ThreeGap"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "77c93e1427ddde95815f97b37e6e0ed91cb7148de88a7e303ce5b9a9058719f3",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.ThreeGap.minimum",
+    "statement": "NumberCube.ThreeGap.minimum {n s : ℕ} {a c q k r : ℤ} (hn : 3 ≤ n) (hc : c = 15 * ↑n ^ 2 - 9 * ↑s) (hq : c = 3 * q)\n  (hp : 0 < c) (hl : 2 * c ≤ 3 * ↑n ^ 2) (_hk : 0 ≤ k) (hr : 0 ≤ r ∧ r ≤ 2) (he : 3 * k + r ≤ 13)\n  (ha : 0 < NumberCube.endStart n a) (ht : 2 * (NumberCube.endStart n a + 3 * k + r) + 3 * c = 6 * ↑n ^ 2 + 1)\n  (X : NumberCube.Free.Array3 ℤ n) (hs : NumberCube.Free.support X = s)\n  (cy : NumberCube.ThreeGap.Cycles (fun x => ∃ l, NumberCube.Free.line X l = x) (NumberCube.endStart n a) c q r)\n  (fr :\n    NumberCube.ThreeGap.Frame (fun x => ∃ l, NumberCube.Free.line X l = x) (NumberCube.endStart n a) (3 * ↑n ^ 2) c q k\n      r) :\n  IsLeast (NumberCube.fixedSupport n a) s",
+    "statement_sha256": "7b41db272e73e4e31abba3017cb8860e7a7bd34d1cb69bbf1d76bdbda3f30ad1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "5835e305812ae8b2b82be8935ca9621c0fa4297c72b9b6507b671e7ff07f4a0f"
+  },
+  "seconds": 8.883,
+  "indexed": true,
+  "library_id": 1034,
+  "reviewed_source_bytes": 4174,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "SixNine",
+        "sha256": "86f4d8ba73f6d2637fc5b853d523b500a12326047c1cb0b3edc2c543eea7d3ca",
+        "replay": "replaying SixNine"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "e789a5a67b38abdbcbcef794d5888067a963d2e43a9931b1e646c0b3777c9e6b",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.SixNine.label_sets",
+    "statement": "NumberCube.SixNine.label_sets (m x : ℤ) (hm : 0 ≤ m) :\n  (NumberCube.SixNine.occurs id false m x ↔ 0 ≤ x ∧ x < 6 * m + 9) ∧\n    (NumberCube.SixNine.occurs id true m x ↔ 0 ≤ x ∧ x < 6 * m + 9) ∧\n      (NumberCube.SixNine.occurs NumberCube.SixNine.edges false m x ↔ 3 * m + 4 ≤ x ∧ x < 9 * m + 13) ∧\n        (NumberCube.SixNine.occurs NumberCube.SixNine.edges true m x ↔\n          3 * m + 2 ≤ x ∧ x < 9 * m + 14 ∧ (x < 5 * m + 5 ∨ 5 * m + 7 < x))",
+    "statement_sha256": "67c44897cad549027c4649a5e1d7f5dacd36c0b9bf94f9bcf493affa85bedbff",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "275858623ded8b89f7950399eb5c468c46e95ae4ba56d185b0fc4dc5d0f0b656"
+  },
+  "seconds": 10.39,
+  "indexed": true,
+  "library_id": 1058,
+  "reviewed_source_bytes": 3974,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
