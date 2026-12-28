@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Fourteen15",
+        "sha256": "491b2935c1e5630553cbdf2958fa3fb4adbbd2267c8184f04365c1ce3a5a80e8",
+        "replay": "replaying Fourteen15"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "eed16f96fd17b08dc803a3c7dd03c3f0dabc62c638e19d11e80d4fd19061a205",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Fourteen15.attained",
+    "statement": "NumberCube.Fourteen15.attained (a : ℤ) (lo : 88 ≤ NumberCube.endStart 14 a) (hi : NumberCube.endStart 14 a ≤ 115) :\n  max 294 (327 - NumberCube.allowance 14 a) ∈ NumberCube.fixedSupport 14 a",
+    "statement_sha256": "9c0fd9fca7b51ef4d4596e7b6e580563e3dd104d24f89e662e9035c1c4cb88fc",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 160.265,
+  "indexed": true,
+  "library_id": 217,
+  "reviewed_source_bytes": 236983,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
