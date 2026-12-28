@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Eighteen24",
+        "sha256": "563aa3d07c60e7261cf3dfccd5e007916250fb284913aedca3d210da969fe4f3",
+        "replay": "replaying Eighteen24"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "3dab0d982f0a725bbf5bd9450b3f05325ea21fbc676aaa5aac2021ea0cee04aa",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Eighteen24.attained",
+    "statement": "NumberCube.Eighteen24.attained (a : ℤ) (lo : -153 ≤ NumberCube.endStart 18 a) (hi : NumberCube.endStart 18 a ≤ -140) :\n  max 486 (540 - NumberCube.allowance 18 a) ∈ NumberCube.fixedSupport 18 a",
+    "statement_sha256": "211c59bf454242b3ef83a1d962d7732a21a20239f2c07f16f06652c7cf9bf9c3",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 190.548,
+  "indexed": true,
+  "library_id": 477,
+  "reviewed_source_bytes": 261829,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

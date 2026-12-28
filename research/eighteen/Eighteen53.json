@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Eighteen53",
+      "sha256": "30d1ef192d5c188f409e953b28d96b1d5148f7260f1ed602e3ab7e82ff99e5fd"
+    }
+  ],
+  "theorem": "NumberCube.Eighteen53.attained",
+  "statement_sha256": "9b041388c134f8e64b0e45a14ff6f817c26234419f05cb046802fa8450fd5c16"
+}
