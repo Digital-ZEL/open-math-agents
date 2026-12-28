@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Window24",
+      "sha256": "8a1a420cc88c4949f30b1f9592eb8df3ba392500d2a7364a22a0b5d8af5cc804"
+    }
+  ],
+  "theorem": "NumberCube.window24",
+  "statement_sha256": "4155cfaa09c558e8cbf5f26b5029a4fcabeca86f3301fcd1388561adf32190e6"
+}

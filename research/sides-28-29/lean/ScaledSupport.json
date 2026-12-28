@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ScaledSupport",
+      "sha256": "cf7b263f8b0491f898dc7c87e7625be2f58a247c82f638692cf1fc6076c2836b"
+    }
+  ],
+  "theorem": "NumberCube.scaled_support_lower",
+  "statement_sha256": "d25c9c6e930039d386d3a1f44d2629b66285ac71ac5d5bb2b41d4635b6fc3bf2"
+}

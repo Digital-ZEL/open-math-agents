@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Window25",
+        "sha256": "e5e49c8c409b5126bdbac20f9cb73be53ff0c9a0d7277ca01562cba01fff137f",
+        "replay": "replaying Window25"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "e5457bd0cfb4eed32a457802f064afaaf8588bf1011874bad5a0a2617eb2d7df",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.window25",
+    "statement": "NumberCube.window25 (a : ℤ) (lo : 475 ≤ NumberCube.endStart 25 a) (hi : NumberCube.endStart 25 a ≤ 490) :\n  IsLeast (NumberCube.fixedSupport 25 a)\n    (if NumberCube.endStart 25 a = 475 then 938 else if NumberCube.endStart 25 a = 490 then 940 else 939)",
+    "statement_sha256": "556b0ad6f59ffce85cc8b93696d4bb496d0c441de4afa356d7fe492e73cf058d",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "89538e0ab312861766673f02ac7397582da4b63c5f59c72ec4247aa200d73661"
+  },
+  "seconds": 7.205,
+  "indexed": true,
+  "library_id": 953,
+  "reviewed_source_bytes": 1329,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

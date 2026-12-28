@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "DistinctLabels",
+        "sha256": "e27b750ad4015e2f9620997e1f52ed88ab3ff23a7a9e68198a00ce001a5facd4",
+        "replay": "replaying DistinctLabels"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "cdf0a72bf613cb6cb5d1c3edc1fb5a2974b10a7f3128ddab01373485664cbffb",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.bounded_distinct_labels",
+    "statement": "NumberCube.bounded_distinct_labels {P L : Type} [DecidableEq L] (U : Finset L) (I : P → Finset L) (D : Finset P)\n  (hi : ∀ (p : P), I p ⊆ U ∧ (I p).card = 3) (hs : ∀ i ∈ U, ∀ j ∈ U, (∀ p ∈ D, i ∈ I p ↔ j ∈ I p) → i = j) :\n  ∃ v, (∀ (p : P), 1 ≤ v p ∧ v p ≤ 3 * (U.card - 3) + 1) ∧ Set.InjOn (fun i => ∑ p ∈ D, if i ∈ I p then v p else 0) ↑U",
+    "statement_sha256": "91033499977ecfe783a48b85738bef7f873e9542ff8c6d2d327b14ee1234e338",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "da9873da53d368cb599852086da135c8c0a7d7b1f01c243ec5acafe6fda2cbac"
+  },
+  "seconds": 6.857,
+  "indexed": true,
+  "library_id": 989,
+  "reviewed_source_bytes": 3225,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

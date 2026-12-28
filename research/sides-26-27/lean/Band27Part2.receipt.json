@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Band27Part2",
+        "sha256": "ef803feecef8e132dadfd4ecf0579011e004b7307e8cfac0020875e045b10098",
+        "replay": "replaying Band27Part2"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "e70e9e01de7196560ce4a329cde1ceac7a4a1ae63f4c90b9293cac7687634fb1",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Band27Part2.sharp",
+    "statement": "NumberCube.Band27Part2.sharp (a : ℤ) (h : NumberCube.endStart 27 a ∈ NumberCube.Band27Part2.starts) :\n  IsLeast (NumberCube.fixedSupport 27 a) (NumberCube.correctedFloor 27 a)",
+    "statement_sha256": "252ac17b4b56658a18f5f503b500fb21493880f911d27628abf93e29aa5b5320",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "a6ed9d41462a87195d46a69cf93fc5e9e3361cb44a97908d9eb0ed7dfed8070f"
+  },
+  "seconds": 147.42,
+  "indexed": true,
+  "library_id": 965,
+  "reviewed_source_bytes": 264362,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Window24",
+        "sha256": "8a1a420cc88c4949f30b1f9592eb8df3ba392500d2a7364a22a0b5d8af5cc804",
+        "replay": "replaying Window24"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "3390e1b0d9c91d7f1fb9935ca0095c6e0e131f05a29f6d87558478c0714a67a6",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.window24",
+    "statement": "NumberCube.window24 (a : ℤ) (lo : 1094 ≤ NumberCube.endStart 24 a) (hi : NumberCube.endStart 24 a ≤ 1108) :\n  IsLeast (NumberCube.fixedSupport 24 a)\n    (if NumberCube.endStart 24 a = 1094 then 913 else if NumberCube.endStart 24 a = 1108 then 915 else 914)",
+    "statement_sha256": "4155cfaa09c558e8cbf5f26b5029a4fcabeca86f3301fcd1388561adf32190e6",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "f4f52061e47ce257aa777d23c8501b37a944cdef510a3503cc3b236e8379132b"
+  },
+  "seconds": 6.91,
+  "indexed": true,
+  "library_id": 947,
+  "reviewed_source_bytes": 1628,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Window26",
+        "sha256": "80fcc9f4b0aa487023aea97f681ec8c967f6d68d702c3f1edb83927f51866104",
+        "replay": "replaying Window26"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "d72a9f31dcf069499038b8bb514b00580c7e6ad575cd8eee12d6354e9ed93262",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.window26",
+    "statement": "NumberCube.window26 (a : ℤ) (lo : 1088 ≤ NumberCube.endStart 26 a) (hi : NumberCube.endStart 26 a ≤ 1102) :\n  IsLeast (NumberCube.fixedSupport 26 a)\n    (if NumberCube.endStart 26 a = 1088 then 1057 else if NumberCube.endStart 26 a = 1102 then 1059 else 1058)",
+    "statement_sha256": "b63b070a597da9f4022415ee1ec1a4943f3a9a897d9f6954205480d0f0dde590",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "aa1faa70462c09e301d05a6a2a3d6abf32d93a402ec8cd14d63432ef1afb6423"
+  },
+  "seconds": 6.877,
+  "indexed": true,
+  "library_id": 964,
+  "reviewed_source_bytes": 1643,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
