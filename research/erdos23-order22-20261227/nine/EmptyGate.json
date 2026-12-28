@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "EmptyStep",
+      "sha256": "c66c37e6c17e2c6c814d17dcc52863ec7617395a38b4c54355963d253b0c11a4"
+    }
+  ],
+  "theorem": "EmptyStep.discharge",
+  "statement_sha256": "2a40e5a64ad14fd8c9eb0649ead3fba7bd9b8fdf7ec361a2e90b7becc4a6ecb9"
+}

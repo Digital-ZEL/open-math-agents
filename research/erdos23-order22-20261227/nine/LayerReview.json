@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Layer9",
+        "sha256": "02282520f26e316c32014da0bcfc84313aa1987760c9e3412c99c344c736af21",
+        "replay": "replaying Layer9"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "76689b0e81a31543efeb34f840cc7234fc3f347895460ec0645380be9961c5ee",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Layer9.exactImage",
+    "statement": "Layer9.exactImage {n : ℕ} (a k : ℕ) (sc : ℕ → PrefixTree.Edges n → Bool) (code : PrefixTree.Edges n → ℕ) (m : ℕ) :\n  m ∈ Layer9.children a k sc code ↔ ∃ F ∈ PrefixTree.enumerate a sc (k + 1), code F = m",
+    "statement_sha256": "8b47123d5fb0e6c4b329e8087a733cd0fd3a112e0c259565d2e240fba7fac252",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 16.94,
+  "indexed": true,
+  "library_id": 981,
+  "reviewed_source_bytes": 855,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

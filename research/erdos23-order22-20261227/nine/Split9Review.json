@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "TailSplit",
+        "sha256": "7f4c2f0244f034d2c4a12de85989d184a25d1f607f6e6efbdab68fb98ebb1ff4",
+        "replay": "replaying TailSplit"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "7069624e85e13c6cb7b9a906895cb50ec6bf5fc440497591156359c8f7c7e549",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "TailBound.split",
+    "statement": "TailBound.split {n : ℕ} {D : BaseCut.Matrix n → Prop} (z : Fin n) (k : ℕ) (hn : k ≤ n) (a hi : ℕ)\n  (pick : Adaptive.Hints n) (alt : BranchCut.Graph n → Bool)\n  (valid : ∀ (g : BranchCut.Graph n), alt g = true → D (BranchCut.rel g))\n  (parts :\n    ∀ P ∈ PrefixTree.enumerate a (TailBound.screen z 36 hi a pick) k,\n      ∃ supply,\n        WalkLeaves.walk a (TailBound.screen z 36 hi a pick) (fun E => ProofLeaves.accept alt a E (supply E)) (n - k) k\n            P =\n          true)\n  (E : PrefixTree.Edges n) :\n  E ∈ PrefixTree.enumerate a (TailBound.screen z 36 hi a pick) n →\n    ∃ p, D (Orderly.act (PrefixTree.adj E) p) ∨ ∃ C w, BranchCut.test (ProofLeaves.permGraph E p) a C w = true",
+    "statement_sha256": "c92b701897fc2263cb9ecc75c4f68905d34998e5fa9ca37e63853d3060e3d032",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 17.748,
+  "indexed": true,
+  "library_id": 980,
+  "reviewed_source_bytes": 2530,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

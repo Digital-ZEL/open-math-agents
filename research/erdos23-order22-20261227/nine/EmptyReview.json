@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "EmptyStep",
+        "sha256": "c66c37e6c17e2c6c814d17dcc52863ec7617395a38b4c54355963d253b0c11a4",
+        "replay": "replaying EmptyStep"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "54e2b1aca2201fc6d96e5d84172df3bb3013a5a40328849173ef8b7307d9a17d",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "EmptyStep.discharge",
+    "statement": "EmptyStep.discharge {n : ℕ} (a k : ℕ) (sc : ℕ → PrefixTree.Edges n → Bool) (P : PrefixTree.Edges n)\n  (h : WalkLeaves.walk a sc (fun x => false) 1 k P = true) (r : ℕ) (ok : PrefixTree.Edges n → Bool) :\n  WalkLeaves.walk a sc ok (r + 1) k P = true",
+    "statement_sha256": "2a40e5a64ad14fd8c9eb0649ead3fba7bd9b8fdf7ec361a2e90b7becc4a6ecb9",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 16.98,
+  "indexed": true,
+  "library_id": 986,
+  "reviewed_source_bytes": 514,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

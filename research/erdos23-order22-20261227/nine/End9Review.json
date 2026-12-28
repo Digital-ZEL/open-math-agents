@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "TailEnd",
+        "sha256": "deeb212772be011a232aa9b622327e7f2e51e49164cf7fd3db241331c3ec2eb6",
+        "replay": "replaying TailEnd"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "324ea5b260cded4203a0d3f453bc9d8d725209409dbc48433648bb6a3189ae36",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "TailEnd.remaining",
+    "statement": "TailEnd.remaining (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (left : BranchCut.Graph 13 → Option Core13.Row)\n  (right : BranchCut.Graph 14 → Option Core14.Row)\n  (small :\n    ∀ P ∈ PrefixTree.enumerate 8 (TailBound.screen 0 36 54 8 s) 9,\n      ∃ u,\n        WalkLeaves.walk 8 (TailBound.screen 0 36 54 8 s)\n            (fun E => ProofLeaves.accept (TwoBooleans.packed13 left) 8 E (u E)) 4 9 P =\n          true)\n  (large :\n    ∀ P ∈ PrefixTree.enumerate 7 (TailBound.screen 0 36 56 7 t) 9,\n      ∃ v,\n        WalkLeaves.walk 7 (TailBound.screen 0 36 56 7 t)\n            (fun E => ProofLeaves.accept (TwoBooleans.packed14 right) 7 E (v E)) 5 9 P =\n          true) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "f23bb350f700222057add63ea4983bdba86d7ee476d26879f217a3711fa1ab11",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 160.378,
+  "indexed": true,
+  "library_id": 985,
+  "reviewed_source_bytes": 3107,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "TailSplit",
+      "sha256": "7f4c2f0244f034d2c4a12de85989d184a25d1f607f6e6efbdab68fb98ebb1ff4"
+    }
+  ],
+  "theorem": "TailBound.split",
+  "statement_sha256": "c92b701897fc2263cb9ecc75c4f68905d34998e5fa9ca37e63853d3060e3d032"
+}

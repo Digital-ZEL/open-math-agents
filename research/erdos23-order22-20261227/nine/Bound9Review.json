@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "TailBound",
+        "sha256": "18d12dbf310ae1d1a21030cc98601e84a4bf5413c6b76114f836e56facb96dcb",
+        "replay": "replaying TailBound"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "d86067890ac88e9c85555a602c25f4fc3543423c7fdcbf0e8dad567a7494c025",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "TailBound.capacity",
+    "statement": "TailBound.capacity {n a lo hi : ℕ} {H : BaseCut.Matrix n} (peak : RangeTree.Peak H a lo hi) (r : Fin n)\n  (empty : Blank.EmptyRow H r) :\n  2 * lo ≤ 2 * PrefixTree.volume (PrefixTree.slice H ↑r) + (PrefixTree.late n ↑r).card ^ 2",
+    "statement_sha256": "aa2f5ddd4532e29f65e143ec7189435b8a79765b1c521d33b7682a499627d8aa",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 17.646,
+  "indexed": true,
+  "library_id": 977,
+  "reviewed_source_bytes": 4821,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

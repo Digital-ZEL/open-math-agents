@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "TailBound",
+        "sha256": "18d12dbf310ae1d1a21030cc98601e84a4bf5413c6b76114f836e56facb96dcb",
+        "replay": "replaying TailBound"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "7d73dd55922588e4d15ca8a28eed0c8511e407dee8f8c4f180323661fcf20141",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "TailBound.complete",
+    "statement": "TailBound.complete {n a lo hi : ℕ} {H : BaseCut.Matrix n} (h : RangeTree.Band H a lo hi) (z : Fin n) (hz : ↑z = 0)\n  (pick : Adaptive.Hints n) :\n  ∃ p,\n    ∃ E ∈ PrefixTree.enumerate a (TailBound.screen z lo hi a pick) n,\n      PrefixTree.adj E = Orderly.act H p ∧ RangeTree.Peak (PrefixTree.adj E) a lo hi",
+    "statement_sha256": "148b8c4eeb7814acdab7db2cc2b726bee60a8b61a0a6dd4a4355abf9aa7c553a",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 17.208,
+  "indexed": true,
+  "library_id": 979,
+  "reviewed_source_bytes": 4821,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

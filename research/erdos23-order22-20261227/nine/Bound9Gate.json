@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "TailBound",
+      "sha256": "18d12dbf310ae1d1a21030cc98601e84a4bf5413c6b76114f836e56facb96dcb"
+    }
+  ],
+  "theorem": "TailBound.capacity",
+  "statement_sha256": "aa2f5ddd4532e29f65e143ec7189435b8a79765b1c521d33b7682a499627d8aa"
+}

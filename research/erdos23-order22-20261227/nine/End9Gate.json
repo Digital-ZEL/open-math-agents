@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "TailEnd",
+      "sha256": "deeb212772be011a232aa9b622327e7f2e51e49164cf7fd3db241331c3ec2eb6"
+    }
+  ],
+  "theorem": "TailEnd.remaining",
+  "statement_sha256": "f23bb350f700222057add63ea4983bdba86d7ee476d26879f217a3711fa1ab11"
+}
