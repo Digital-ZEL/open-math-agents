@@ -1,0 +1,34 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "TailCuts",
+        "sha256": "99fce3b76adce2581fb343b058d0c92faf056ab71eb3548437f4149a25422250",
+        "replay": "replaying TailCuts"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "a40106543a1c05240d9093cf28807c9b11297bc3ce2eeb8f98d12f4ec0a4628d",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "TailCuts.verified",
+    "statement": "TailCuts.verified : TailCuts.allCosts",
+    "statement_sha256": "19ae94b4c3d3fb457578e111f45e7c94944b0116eaba7b931a16271b4d159169",
+    "axioms": [
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 107.104,
+  "indexed": true,
+  "library_id": 256,
+  "reviewed_source_bytes": 438058,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

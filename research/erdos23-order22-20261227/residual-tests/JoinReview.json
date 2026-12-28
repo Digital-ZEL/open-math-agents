@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Cut27",
+        "sha256": "9ecb2a30094b84fe87eb587c7a96cebc7be2646510b89191bb969195763e66c8",
+        "replay": "replaying Cut27"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "951f8bd216da030ba555e1743ed05eec5e4d50afd1adc6c4e500afb83b842bcc",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Cut27.remaining",
+    "statement": "Cut27.remaining (r : CutSeven27.Regular) (s : CutSeven27.Seven) (e : Down28.Eight) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "a1f76c4e8733c5b3e9a290a27cf460f91d3f3d13e94b9d7ccad38cf849326785",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 172.441,
+  "indexed": true,
+  "library_id": 166,
+  "reviewed_source_bytes": 3908,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

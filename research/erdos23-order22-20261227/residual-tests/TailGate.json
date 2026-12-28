@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "TailCuts",
+      "sha256": "99fce3b76adce2581fb343b058d0c92faf056ab71eb3548437f4149a25422250"
+    }
+  ],
+  "theorem": "TailCuts.verified",
+  "statement_sha256": "19ae94b4c3d3fb457578e111f45e7c94944b0116eaba7b931a16271b4d159169"
+}

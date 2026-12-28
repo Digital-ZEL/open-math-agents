@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "JointGap",
+      "sha256": "883581c2665083dede5b7619c242a2b84a53d1f97752b5d06acf58e01e713571"
+    }
+  ],
+  "theorem": "Remainder.joint",
+  "statement_sha256": "0897391572e509e728c46c241689f2ea1efb90c9886ef8c3704a0c6df69de886"
+}

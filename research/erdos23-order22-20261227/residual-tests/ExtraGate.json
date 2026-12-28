@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ExtraCuts",
+      "sha256": "e0c07e0c1199916e0babf88024db7e463d69af63bd6c9dd2ac3c6117fd0cbae5"
+    }
+  ],
+  "theorem": "ExtraCuts.verified",
+  "statement_sha256": "897c83a01b3298e0e45cc48d4da58889f81cfc4dac58770ddcdea070573df864"
+}

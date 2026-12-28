@@ -1,0 +1,34 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "ExtraCuts",
+        "sha256": "e0c07e0c1199916e0babf88024db7e463d69af63bd6c9dd2ac3c6117fd0cbae5",
+        "replay": "replaying ExtraCuts"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "48540e8734410af1ed9a58701db18c47bb7ed1ed7cba177c160a3cbeebba5284",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "ExtraCuts.verified",
+    "statement": "ExtraCuts.verified : ExtraCuts.allCosts",
+    "statement_sha256": "897c83a01b3298e0e45cc48d4da58889f81cfc4dac58770ddcdea070573df864",
+    "axioms": [
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 13.331,
+  "indexed": true,
+  "library_id": 266,
+  "reviewed_source_bytes": 35289,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

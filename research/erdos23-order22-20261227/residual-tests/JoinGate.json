@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Cut27",
+      "sha256": "9ecb2a30094b84fe87eb587c7a96cebc7be2646510b89191bb969195763e66c8"
+    }
+  ],
+  "theorem": "Cut27.remaining",
+  "statement_sha256": "a1f76c4e8733c5b3e9a290a27cf460f91d3f3d13e94b9d7ccad38cf849326785"
+}

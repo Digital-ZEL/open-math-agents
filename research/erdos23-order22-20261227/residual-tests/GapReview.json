@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "JointGap",
+        "sha256": "883581c2665083dede5b7619c242a2b84a53d1f97752b5d06acf58e01e713571",
+        "replay": "replaying JointGap"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "7a7e24af87db811ebfdd55caf6fc8e24cf9dd1b358f4e9b49dca5906713f73f3",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Remainder.joint",
+    "statement": "Remainder.joint {V I : Type} [DecidableEq V] [DecidableEq I] (L : Finset I) (A : I → Finset V) (U : Finset V) (a m : ℕ)\n  (d : V → ℕ) (cap : ∀ x ∈ U, d x + Remainder.hits L A x ≤ a)\n  (hard : 18 + ∑ x ∈ U, d x ≤ m + ∑ i ∈ L, Remainder.fee (A i) U) (P : Finset I) :\n  P ⊆ L →\n    18 + 2 * ∑ x ∈ U, d x + ∑ x ∈ U, (a - (d x + Remainder.hits L A x)) +\n        ∑ i ∈ P, ((A i ∩ U).card - Remainder.fee (A i) U) ≤\n      m + U.card * a",
+    "statement_sha256": "0897391572e509e728c46c241689f2ea1efb90c9886ef8c3704a0c6df69de886",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 16.041,
+  "indexed": true,
+  "library_id": 250,
+  "reviewed_source_bytes": 1644,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
