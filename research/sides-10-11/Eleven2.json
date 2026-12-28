@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Eleven2",
+      "sha256": "8d30574d86b238653514150232e583a51287356af08e292ff95a324244d4d296"
+    }
+  ],
+  "theorem": "NumberCube.Eleven2.attained",
+  "statement_sha256": "fe931994d07131293bb00983bb22ff42536a3f84477c3b151f9c018cafcf1939"
+}

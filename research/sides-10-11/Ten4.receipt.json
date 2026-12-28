@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Ten4",
+        "sha256": "57a0ae3554e6e5258053dbc0d225ac4abb4a7cfe2522edf5848cee9cf4695594",
+        "replay": "replaying Ten4"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "f5cfc6dbc5c53812290d6a612489583735ae12cb90b982bd53ba2c4dc079ae16",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Ten4.attained",
+    "statement": "NumberCube.Ten4.attained (a : ℤ) (lo : 117 ≤ NumberCube.endStart 10 a) (hi : NumberCube.endStart 10 a ≤ 197) :\n  max 150 (167 - NumberCube.allowance 10 a) ∈ NumberCube.fixedSupport 10 a",
+    "statement_sha256": "15e36ee3f2c38134629f26f10cdf6db0b55d02080341906ca102d04e85fd86c9",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 148.334,
+  "indexed": true,
+  "library_id": 160,
+  "reviewed_source_bytes": 268980,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

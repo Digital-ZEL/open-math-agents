@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Ten3",
+        "sha256": "034ff3adc4935fce95b87aaf24868d934049af89574d8c523a73d4738e1f84ca",
+        "replay": "replaying Ten3"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "822512d46ddc31effb83450857703a01337bc65530ec20be42d714371e6b2d54",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Ten3.attained",
+    "statement": "NumberCube.Ten3.attained (a : ℤ) (lo : 30 ≤ NumberCube.endStart 10 a) (hi : NumberCube.endStart 10 a ≤ 116) :\n  max 150 (167 - NumberCube.allowance 10 a) ∈ NumberCube.fixedSupport 10 a",
+    "statement_sha256": "d1c5eb863bd247f45ef4cdcc836372b0887a0dfc039e7e20c5c82dbc63a89139",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 160.903,
+  "indexed": true,
+  "library_id": 161,
+  "reviewed_source_bytes": 287715,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

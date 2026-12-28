@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Ten4",
+      "sha256": "57a0ae3554e6e5258053dbc0d225ac4abb4a7cfe2522edf5848cee9cf4695594"
+    }
+  ],
+  "theorem": "NumberCube.Ten4.attained",
+  "statement_sha256": "15e36ee3f2c38134629f26f10cdf6db0b55d02080341906ca102d04e85fd86c9"
+}

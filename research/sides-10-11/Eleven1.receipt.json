@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Eleven1",
+        "sha256": "6ae97638152ff6875fadd0753ecb88a0385801f4ca9635cf936862881cc458bd",
+        "replay": "replaying Eleven1"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "60f89763b89058ba2fc9bbd3e53b0df54bce9988268e37ec6fcfffd9d0255b5e",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Eleven1.attained",
+    "statement": "NumberCube.Eleven1.attained (a : ℤ) (lo : -181 ≤ NumberCube.endStart 11 a) (hi : NumberCube.endStart 11 a ≤ -115) :\n  (if NumberCube.endStart 11 a ≤ 0 then 181\n    else if NumberCube.endStart 11 a = 98 then 183 else max 182 (202 - NumberCube.allowance 11 a)) ∈\n    NumberCube.fixedSupport 11 a",
+    "statement_sha256": "e46099e4b51cf2bbf967604bcb8a5d8277ca4c69f0d5f5e1371d511552365e0d",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 182.444,
+  "indexed": true,
+  "library_id": 171,
+  "reviewed_source_bytes": 287051,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

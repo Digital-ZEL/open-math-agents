@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Ten",
+        "sha256": "580ccd0c1deabc4bf9dce3b23ee6c82ff224835961c9210c79477bb786d3b3a9",
+        "replay": "replaying Ten"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "071ea8075c237259f0ce46fa342ca10a5e9419cd14f77875f385c9f75372af62",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.ten_all",
+    "statement": "NumberCube.ten_all (a : ℤ) : IsLeast (NumberCube.fixedSupport 10 a) (max 150 (167 - NumberCube.allowance 10 a))",
+    "statement_sha256": "cb7b987a118ede31a53cc28f1b4a2dfeefcb175a5915f70767f3b089141db455",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 10.05,
+  "indexed": true,
+  "library_id": 159,
+  "reviewed_source_bytes": 1152,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
