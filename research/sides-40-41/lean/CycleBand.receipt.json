@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "CycleBand",
+        "sha256": "744e6de2fd8ce9f7a3cc463c678efb401e64415e0e84cb73cc7e028a15da8bc0",
+        "replay": "replaying CycleBand"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "9a88669f1e9bb2d232a3caa90cf7cfc13e0f36ced671627fd4339f700fa33cc0",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.SixNine.minimum",
+    "statement": "NumberCube.SixNine.minimum {n s : ℕ} {a m k r : ℤ} (hn : 3 ≤ n) (hm : 0 ≤ m) (hc : 6 * m + 9 = 15 * ↑n ^ 2 - 9 * ↑s)\n  (hl : 2 * (6 * m + 9) ≤ 3 * ↑n ^ 2) (hk : 0 ≤ k) (hr : 0 ≤ r ∧ r ≤ 2) (he : 3 * k + r ≤ 13)\n  (ha : 0 < NumberCube.endStart n a) (ht : 2 * (NumberCube.endStart n a + 3 * k + r) + 3 * (6 * m + 9) = 6 * ↑n ^ 2 + 1)\n  (X : NumberCube.Free.Array3 ℤ n) (hs : NumberCube.Free.support X = s)\n  (cy : NumberCube.SixNine.Realizes (fun x => ∃ l, NumberCube.Free.line X l = x) (NumberCube.endStart n a) m r)\n  (fr :\n    NumberCube.ThreeGap.Frame (fun x => ∃ l, NumberCube.Free.line X l = x) (NumberCube.endStart n a) (3 * ↑n ^ 2)\n      (6 * m + 9) (2 * m + 3) k r) :\n  IsLeast (NumberCube.fixedSupport n a) s",
+    "statement_sha256": "1a1aa2a725e9468e2e378a6fa1fb68fbeedcf39830b23da688b478aadd27c622",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "6b9a5cdc34fae1abb9c946ccaa7033e5a980b377a751500a8270321b179f2ed3"
+  },
+  "seconds": 7.495,
+  "indexed": true,
+  "library_id": 1059,
+  "reviewed_source_bytes": 2217,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

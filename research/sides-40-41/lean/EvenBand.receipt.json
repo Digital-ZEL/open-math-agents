@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "EvenBand",
+        "sha256": "29fe4118c9504a85956ada177a6934c022aaf7d47db8db178b66ac841e5ae080",
+        "replay": "replaying EvenBand"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "d2d48e2ac2a81127864fec1ce56a2364dd190677416a0417e4b00948166f979d",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.EvenSix.minimum",
+    "statement": "NumberCube.EvenSix.minimum {n s : ℕ} {a c m k r : ℤ} (hn : 3 ≤ n) (hm : 0 ≤ m) (hc : c = 6 * m + 30 - 6 * r)\n  (hsz : c = 15 * ↑n ^ 2 - 9 * ↑s) (hl : 2 * c ≤ 3 * ↑n ^ 2) (_hk : 0 ≤ k) (hr : 0 ≤ r ∧ r ≤ 2) (he : 3 * k + r ≤ 12)\n  (ha : 0 < NumberCube.endStart n a) (ht : 2 * (NumberCube.endStart n a + 3 * k + r) + 3 * c = 6 * ↑n ^ 2)\n  (X : NumberCube.Free.Array3 ℤ n) (hs : NumberCube.Free.support X = s)\n  (inc :\n    NumberCube.EvenSix.Realizes (fun x => ∃ l, NumberCube.Free.line X l = x) (NumberCube.endStart n a) (3 * ↑n ^ 2) c m\n      k r) :\n  IsLeast (NumberCube.fixedSupport n a) s",
+    "statement_sha256": "dcb05aa8b71d926a4daa927efa5308009372fc85ef7b3eb2966d9f2dcbc07722",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "712449962656e22d9bb380f5cb75f859f345df53d1a3851496668f5146c5520b"
+  },
+  "seconds": 8.905,
+  "indexed": true,
+  "library_id": 1108,
+  "reviewed_source_bytes": 4933,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Band40Part6",
+        "sha256": "dd239b8ba9af51bd5afaed817abc22f2beecfaaa360e11181f18bd34f383e9ae",
+        "replay": "replaying Band40Part6"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "dac852aab96e1872cb6f92d3bce572b3ee0379d765ac73357d2c2f8694b293ff",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Band40Part6.sharp",
+    "statement": "NumberCube.Band40Part6.sharp (a : ℤ) (h : NumberCube.endStart 40 a ∈ NumberCube.Band40Part6.starts) :\n  IsLeast (NumberCube.fixedSupport 40 a) (NumberCube.correctedFloor 40 a)",
+    "statement_sha256": "1560029d26d43d28fce914ca1e13a23b8fbce198ac069600d61dd97344c51f24",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "83377ad2f9f1011309c6aea9311ccd309f6064a48abde8045c418907cd0cdb6c"
+  },
+  "seconds": 302.213,
+  "indexed": true,
+  "library_id": 1106,
+  "reviewed_source_bytes": 449043,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

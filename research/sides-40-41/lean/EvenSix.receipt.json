@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "EvenSix",
+        "sha256": "a1af78a6f3c21dbfbeb78f3242ccc70b132b3ca939c348e2b880e5774188a176",
+        "replay": "replaying EvenSix"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "4f72ba0e68745facdf37dd14e613992700222ee282e34fe841837965c0a8c2bd",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.EvenSix.label_sets",
+    "statement": "NumberCube.EvenSix.label_sets (m x : ℤ) (hm : 0 ≤ m) :\n  (NumberCube.EvenSix.has0 id m x ↔ 0 ≤ x ∧ x < 6 * m + 30) ∧\n    (NumberCube.EvenSix.has0 NumberCube.SixNine.edges m x ↔\n        3 * m + 12 ≤ x ∧ x < 9 * m + 45 ∧ (x < 4 * m + 17 ∨ 4 * m + 19 < x)) ∧\n      (NumberCube.EvenSix.has1 id m x ↔ 0 ≤ x ∧ x < 6 * m + 24) ∧\n        (NumberCube.EvenSix.has1 NumberCube.SixNine.edges m x ↔\n            3 * m + 7 ≤ x ∧ x < 9 * m + 37 ∧ (x < 4 * m + 7 ∨ 4 * m + 9 < x) ∧ (x < 5 * m + 22 ∨ 5 * m + 24 < x)) ∧\n          (NumberCube.EvenSix.has2 id m x ↔ 0 ≤ x ∧ x < 6 * m + 18) ∧\n            (NumberCube.EvenSix.has2 NumberCube.SixNine.edges m x ↔\n              3 * m + 5 ≤ x ∧ x < 9 * m + 29 ∧ (x < 4 * m + 12 ∨ 4 * m + 14 < x) ∧ (x < 7 * m + 16 ∨ 7 * m + 18 < x))",
+    "statement_sha256": "8235edbc3f47993c510b8b41431c17a9d6b6db85f70a7169f6a6fa65d89b71c5",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "7d9fafac483a6e06d6c7a5c0f5b9dba7e44f8f4b251561922b71c0247ca6a77d"
+  },
+  "seconds": 23.906,
+  "indexed": true,
+  "library_id": 1101,
+  "reviewed_source_bytes": 6130,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

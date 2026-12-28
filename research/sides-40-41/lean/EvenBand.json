@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "EvenBand",
+      "sha256": "29fe4118c9504a85956ada177a6934c022aaf7d47db8db178b66ac841e5ae080"
+    }
+  ],
+  "theorem": "NumberCube.EvenSix.minimum",
+  "statement_sha256": "dcb05aa8b71d926a4daa927efa5308009372fc85ef7b3eb2966d9f2dcbc07722"
+}
