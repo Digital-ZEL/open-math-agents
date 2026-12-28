@@ -1,0 +1,28 @@
+{
+  "library_id": 218,
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "SharpRow",
+      "sha256": "452120c484d590df48eaefcdc8ed40f5520418c8bae637e18f78c3fd2b922f3a",
+      "replay": "replaying SharpRow"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "def73dc6b4847a496286379d30925db733a8780394ef262c557820c360c914d2",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "ChargeFlip.sharpRow",
+  "statement": "ChargeFlip.sharpRow {V : Type} [DecidableEq V] (G : SimpleGraph V) (W : Finset V) (size : W.card = 22)\n  (tri : G.CliqueFree 3) (reg : \u2200 i \u2208 W, ChargeFlip.dn G W i = 7)\n  (hard : \u00ac\u2203 c, (\u2211 i \u2208 W, \u2211 j \u2208 W, if G.Adj i j \u2227 c i = c j then 1 else 0) \u2264 32) (x y : V) (hx : x \u2208 W) (hy : y \u2208 W)\n  (xy : G.Adj x y) :\n  have A := Finset.filter (G.Adj x) W;\n  have B := Finset.filter (G.Adj y) W;\n  have D := W \\ (A \u222a B);\n  \u2200 p \u2208 A,\n    have J := Finset.filter (G.Adj p) D;\n    J.card + \u2211 i \u2208 J, ChargeFlip.dn G D i \u2264 14",
+  "statement_sha256": "a09a57b7db712cd9eb71945df7d0943fac0641ae816e29df09980b55ceb7ed87",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}

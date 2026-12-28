@@ -1,0 +1,26 @@
+{
+  "library_id": 233,
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "FinalCuts",
+      "sha256": "10108fd673965db3effbdbeba79ad822e7f5338452189ac32e11c2e51fe7256d",
+      "replay": "replaying FinalCuts"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "43ab358ef9232f105b8214c22554d569e805803697101a6a9fb6782a81bf6b87",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "FinalCuts.verified",
+  "statement": "FinalCuts.verified : FinalCuts.allCounts",
+  "statement_sha256": "7eb9ec09b2eeba1936ed98d1dc67f3744b950208b3bdeaaa150346a0c39473ca",
+  "axioms": [
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
