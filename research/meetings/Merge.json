@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Merge",
+      "sha256": "bc622523062d81ec59044d1e1bd236d42f2f308239cf2b41490bb799d15d84cf"
+    }
+  ],
+  "theorem": "NextSquare.reduced_unmerged",
+  "statement_sha256": "c144e5e08fb218b88b0f4b0949ab70ff78b1f0c9cc7aba44e8c2d903ab0b637a"
+}

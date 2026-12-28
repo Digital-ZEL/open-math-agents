@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Ancestors",
+      "sha256": "499d950590c45f6670af889a25e03b94605f1e0df7eab0284df6c994c06def79"
+    }
+  ],
+  "theorem": "NextSquare.hit_spec",
+  "statement_sha256": "6ecb2c966276e1d362b77adfb5e6a63e9c20bf94057297e39b3d9ffa20923cec"
+}

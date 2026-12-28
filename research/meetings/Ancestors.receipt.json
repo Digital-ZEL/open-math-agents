@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Ancestors",
+        "sha256": "499d950590c45f6670af889a25e03b94605f1e0df7eab0284df6c994c06def79",
+        "replay": "replaying Ancestors"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "e522a28063700f1274476772773516b0295f592730b28ec03843c02227fd1066",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NextSquare.hit_spec",
+    "statement": "NextSquare.hit_spec (d x : ℕ) : NextSquare.hit d x = true ↔ NextSquare.meets d x",
+    "statement_sha256": "6ecb2c966276e1d362b77adfb5e6a63e9c20bf94057297e39b3d9ffa20923cec",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 9.984,
+  "indexed": true,
+  "library_id": 703,
+  "reviewed_source_bytes": 2468,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

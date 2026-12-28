@@ -1,0 +1,71 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Square",
+        "sha256": "1b839692c5586b3cbb5b3382f5df6503a8b83bb2620674103dffea8d394ade07",
+        "replay": "replaying Square"
+      },
+      {
+        "name": "Reduction",
+        "sha256": "81de2eec43a42dad6c393d97e52aa658eb29f851fe16fd96292874146c29c9fe",
+        "replay": "replaying Reduction"
+      },
+      {
+        "name": "Stronger",
+        "sha256": "b5260c0870a266eafff6e87d15dbd6557b03e03c27e247a2a60359980a9ae773",
+        "replay": "replaying Stronger"
+      },
+      {
+        "name": "Runs",
+        "sha256": "90e382eb2cb42b9c1b4b53bcff64dd16317cd23024cb174ae7e12141609c4aea",
+        "replay": "replaying Runs"
+      },
+      {
+        "name": "Landing",
+        "sha256": "b04a072a61073f5f91ceab390cfa6feb3d52ff2250e1968cb9ca284da45464db",
+        "replay": "replaying Landing"
+      },
+      {
+        "name": "Merge",
+        "sha256": "bc622523062d81ec59044d1e1bd236d42f2f308239cf2b41490bb799d15d84cf",
+        "replay": "replaying Merge"
+      },
+      {
+        "name": "Ancestors",
+        "sha256": "499d950590c45f6670af889a25e03b94605f1e0df7eab0284df6c994c06def79",
+        "replay": "replaying Ancestors"
+      },
+      {
+        "name": "Residual",
+        "sha256": "64299585436f50af6726415a39bcd95c7893e578442c3af6c685a4aa35d8cda7",
+        "replay": "replaying Residual"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "15241278064f3c74c7979cf669427a52dac84b9a01b5826a1162003c099dd33b",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NextSquare.filtered_reduction",
+    "statement": "NextSquare.filtered_reduction (budget : ℕ → ℕ) (pos : ∀ (x : ℕ), 1 ≤ budget x) :\n  (∀ (x : ℕ), 1 ≤ x → ∃ i, NextSquare.f^[i] x = 1 ∨ NextSquare.f^[i] x = 11) ↔\n    ∀ (x : ℕ),\n      5 ≤ x.sqrt →\n        x % 2 = 1 →\n          x.sqrt % 2 = 1 →\n            (NextSquare.f x).sqrt % 2 = 1 →\n              (∀ (m : ℕ), 0 < m → m < x → NextSquare.f m ≠ x) →\n                NextSquare.Interrupted x →\n                  NextSquare.hit (budget x) x = false → ∃ i, NextSquare.earlier x (NextSquare.f^[i] x)",
+    "statement_sha256": "0475322318093fbe472698209717756248ba9b4e33e6cafd5fffa9b0d9b0e8fc",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 58.04,
+  "indexed": true,
+  "library_id": 707,
+  "reviewed_source_bytes": 30725,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

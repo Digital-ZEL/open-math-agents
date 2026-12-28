@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Merge",
+        "sha256": "bc622523062d81ec59044d1e1bd236d42f2f308239cf2b41490bb799d15d84cf",
+        "replay": "replaying Merge"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "3611f8f1543b5a5b7b77e86dfd7c024b672ca7f18e975e9da818a068b38debe8",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NextSquare.reduced_unmerged",
+    "statement": "NextSquare.reduced_unmerged (budget : ℕ → ℕ) (pos : ∀ (x : ℕ), 1 ≤ budget x) :\n  (∀ (x : ℕ), 1 ≤ x → ∃ i, NextSquare.f^[i] x = 1 ∨ NextSquare.f^[i] x = 11) ↔\n    ∀ (x : ℕ),\n      5 ≤ x.sqrt →\n        x % 2 = 1 →\n          x.sqrt % 2 = 1 →\n            (NextSquare.f x).sqrt % 2 = 1 →\n              (∀ (m : ℕ), 0 < m → m < x → NextSquare.f m ≠ x) →\n                NextSquare.Interrupted x →\n                  ¬NextSquare.meets (budget x) x → ∃ i, NextSquare.earlier x (NextSquare.f^[i] x)",
+    "statement_sha256": "c144e5e08fb218b88b0f4b0949ab70ff78b1f0c9cc7aba44e8c2d903ab0b637a",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 12.104,
+  "indexed": true,
+  "library_id": 702,
+  "reviewed_source_bytes": 4497,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

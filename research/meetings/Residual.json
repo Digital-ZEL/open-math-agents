@@ -1,0 +1,39 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Square",
+      "sha256": "1b839692c5586b3cbb5b3382f5df6503a8b83bb2620674103dffea8d394ade07"
+    },
+    {
+      "name": "Reduction",
+      "sha256": "81de2eec43a42dad6c393d97e52aa658eb29f851fe16fd96292874146c29c9fe"
+    },
+    {
+      "name": "Stronger",
+      "sha256": "b5260c0870a266eafff6e87d15dbd6557b03e03c27e247a2a60359980a9ae773"
+    },
+    {
+      "name": "Runs",
+      "sha256": "90e382eb2cb42b9c1b4b53bcff64dd16317cd23024cb174ae7e12141609c4aea"
+    },
+    {
+      "name": "Landing",
+      "sha256": "b04a072a61073f5f91ceab390cfa6feb3d52ff2250e1968cb9ca284da45464db"
+    },
+    {
+      "name": "Merge",
+      "sha256": "bc622523062d81ec59044d1e1bd236d42f2f308239cf2b41490bb799d15d84cf"
+    },
+    {
+      "name": "Ancestors",
+      "sha256": "499d950590c45f6670af889a25e03b94605f1e0df7eab0284df6c994c06def79"
+    },
+    {
+      "name": "Residual",
+      "sha256": "64299585436f50af6726415a39bcd95c7893e578442c3af6c685a4aa35d8cda7"
+    }
+  ],
+  "theorem": "NextSquare.filtered_reduction",
+  "statement_sha256": "0475322318093fbe472698209717756248ba9b4e33e6cafd5fffa9b0d9b0e8fc"
+}
