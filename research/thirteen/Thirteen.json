@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Thirteen",
+      "sha256": "12bb5e3ed987aa6ace940614bb7b92f6966be66b6541c83f4f91b3a627ba921e"
+    }
+  ],
+  "theorem": "NumberCube.thirteen_all",
+  "statement_sha256": "cbf59885ea2aec3a4ee292a81ea5693f279cdd1937ed9738f2ed0e820b3627b3"
+}

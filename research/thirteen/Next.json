@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Next",
+      "sha256": "7fad21100dd2f27ce49d26ca563c324265e6cb1505187f4c03a0923a37e08ba2"
+    }
+  ],
+  "theorem": "NumberCube.Span14.sharp",
+  "statement_sha256": "0424e58762b728fbfee09ca99ef40b89d3e79565b8c02c2c3c7020d6de835516"
+}

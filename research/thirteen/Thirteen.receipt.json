@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Thirteen",
+        "sha256": "12bb5e3ed987aa6ace940614bb7b92f6966be66b6541c83f4f91b3a627ba921e",
+        "replay": "replaying Thirteen"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "e13598dd83ad5044cfc30aac8febaf4993bf8815612b3fddcd8e1f9cfd88c5f0",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.thirteen_all",
+    "statement": "NumberCube.thirteen_all (a : ℤ) : IsLeast (NumberCube.fixedSupport 13 a) (NumberCube.thirteenCost a)",
+    "statement_sha256": "cbf59885ea2aec3a4ee292a81ea5693f279cdd1937ed9738f2ed0e820b3627b3",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 9.22,
+  "indexed": true,
+  "library_id": 203,
+  "reviewed_source_bytes": 3141,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

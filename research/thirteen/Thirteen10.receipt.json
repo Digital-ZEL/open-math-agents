@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Thirteen10",
+        "sha256": "417ba6a53da837529d7ed257ce8e132c75cd706461e99bb762302c1cfc45d8cc",
+        "replay": "replaying Thirteen10"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "31d9c081a2c23ffddd940edc69c650c844b7ddebf49a8cb6eb419ff5121c7e8a",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Thirteen10.attained",
+    "statement": "NumberCube.Thirteen10.attained (a : ℤ) (lo : 180 ≤ NumberCube.endStart 13 a) (hi : NumberCube.endStart 13 a ≤ 225) :\n  (if NumberCube.endStart 13 a ≤ 0 then 253\n    else if NumberCube.endStart 13 a = 134 then 255 else max 254 (282 - NumberCube.allowance 13 a)) ∈\n    NumberCube.fixedSupport 13 a",
+    "statement_sha256": "227f92d0bc940f7e34a33372cddfb0d0efce605b14f894cf0de82cd9bd622351",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 225.786,
+  "indexed": true,
+  "library_id": 199,
+  "reviewed_source_bytes": 312297,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
