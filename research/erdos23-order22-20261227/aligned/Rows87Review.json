@@ -1,0 +1,34 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Aligned",
+        "sha256": "e38ca89f4e0c2aee173f67a8456a1bf78a4805e9d19dceebcc349f78fd2e67d1",
+        "replay": "replaying Aligned"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "6e91a7120d2de306d653904aad628f6fb0d1e05a2bb0a8d332b2ff61a7676881",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Aligned.verified",
+    "statement": "Aligned.verified :\n  Aligned.rows.length = 87 ∧ (List.map Prod.fst Aligned.rows).Nodup ∧ Aligned.rows.all Aligned.valid = true",
+    "statement_sha256": "44521634ef71dd81deda59ce8a7cf05bcf39c47c84a1d87ed4560221896bb63d",
+    "axioms": [
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 80.34,
+  "indexed": true,
+  "library_id": 1015,
+  "reviewed_source_bytes": 28060,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

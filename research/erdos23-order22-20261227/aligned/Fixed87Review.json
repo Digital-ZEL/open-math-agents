@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Saturated",
+        "sha256": "b7f7594c22b1160f81eda3e24ec203517d1dbc2b9f2f15a2ac593610cf5cd59d",
+        "replay": "replaying Saturated"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "9f374c50c9530fcd52d8d881d0e90166169a2dde9cf15d3a5868d018b9c6940f",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Saturated.forced",
+    "statement": "Saturated.forced {H : BaseCut.Matrix 13} (peak : RangeTree.Peak H 8 36 54)\n  (visible : ∀ (x y : Fin 13), ↑x < 12 → ↑y < 12 → (H x y ↔ Aligned.graph Saturated.m x y = true)) : TwoTrees.Row13 H",
+    "statement_sha256": "3952af147485e6c58c239995645b045904654caa33696cb6bb6219824890ad98",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 175.064,
+  "indexed": true,
+  "library_id": 1017,
+  "reviewed_source_bytes": 2103,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

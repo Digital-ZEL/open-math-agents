@@ -1,0 +1,16 @@
+import Masks13
+namespace Aligned
+open Core13
+set_option maxHeartbeats 900000000
+set_option maxRecDepth 120000
+def graph (m : Nat) (x y : I) : Bool :=
+  let i := max x.val y.val
+  let j := min x.val y.val
+  decide (i ≠ j) && m.testBit (i * (i-1) / 2 + j)
+def rows : List (Nat × Row) := [
+TABLE]
+def valid (t : Nat × Row) : Bool :=
+  Quick13.good t.2 && decide (∀ x y, graph t.1 x y = edge t.2.g x y)
+theorem verified : rows.length = 87 ∧ (rows.map Prod.fst).Nodup ∧
+    rows.all valid = true := by decide +kernel
+end Aligned

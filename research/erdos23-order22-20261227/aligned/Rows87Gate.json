@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Aligned",
+      "sha256": "e38ca89f4e0c2aee173f67a8456a1bf78a4805e9d19dceebcc349f78fd2e67d1"
+    }
+  ],
+  "theorem": "Aligned.verified",
+  "statement_sha256": "44521634ef71dd81deda59ce8a7cf05bcf39c47c84a1d87ed4560221896bb63d"
+}
