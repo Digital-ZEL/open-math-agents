@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Finish64",
+        "sha256": "7981b80f9d42aee635fee93f84e293a99049280cace3ab8244da292c4e4fe411",
+        "replay": "replaying Finish64"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "3db239c96e152ac027979cc3b75a7332fa9e2908bf9524b6d7bdc4d0df1d3f66",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Finish64.remaining",
+    "statement": "Finish64.remaining (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (right : BranchCut.Graph 14 → Option Core14.Row)\n  (small :\n    ∀ P ∈ PrefixTree.enumerate 8 (OpenSetBound.screen 0 36 54 8 s) 11,\n      ∃ u, Paired64.check s (fun E => ProofLeaves.accept Finish64.hit 8 E (u E)) P = true)\n  (large :\n    ∀ P ∈ PrefixTree.enumerate 7 (OpenSetBound.screen 0 36 56 7 t) 11,\n      ∃ v,\n        WalkLeaves.walk 7 (OpenSetBound.screen 0 36 56 7 t)\n            (fun E => ProofLeaves.accept (TwoBooleans.packed14 right) 7 E (v E)) 3 11 P =\n          true) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "9c1157fa61820398bf835ecc64a38ccbd70baebe53b761f307cf3eccad54d0fb",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 178.337,
+  "indexed": true,
+  "library_id": 1049,
+  "reviewed_source_bytes": 1187,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

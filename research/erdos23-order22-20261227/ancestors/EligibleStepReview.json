@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Eligible",
+        "sha256": "efc18eb08e3f299c8666f5c11fef89f377bdc59aad84bc66dc7d377600040b00",
+        "replay": "replaying Eligible"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "f1ff35af9504fe01164e6e6a7a3585a8c460547083d1beedf63fe7a4051c96e7",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Eligible.extend",
+    "statement": "Eligible.extend {n a lo hi : ℕ} {H : BaseCut.Matrix n} (peak : RangeTree.Peak H a lo hi) (z : Fin n) (hz : ↑z = 0)\n  (k : ℕ) (hk : k < n) : PrefixTree.slice H (k + 1) ∈ Eligible.nextRows z a k (PrefixTree.slice H k)",
+    "statement_sha256": "2bd34b01c29c44a88cec422bbfdb3e22a601ebb04bd978bf2d74b47edba58072",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 116.659,
+  "indexed": true,
+  "library_id": 1041,
+  "reviewed_source_bytes": 2740,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

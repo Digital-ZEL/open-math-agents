@@ -1,0 +1,35 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Index64",
+        "sha256": "b8890ba75420fa6d0659014fdaf02238372f73189b666cb629a4e156f29e9866",
+        "replay": "replaying Index64"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "b00d42eced1e57d317e1ea9a36fe9a1e0f62dc67209ffe97d6dfb52ce862f639",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Index64.sound",
+    "statement": "Index64.sound {rows : Index64.Records} (ok : List.all rows Aligned.valid = true) (index : Index64.Positions)\n  (g : BranchCut.Graph 13) (h : Index64.query (List.toArray rows) index g = true) : TwoTrees.Row13 (BranchCut.rel g)",
+    "statement_sha256": "f6221aae4f6449fcd8026b2e1796d54ee687e64354de1dafd3b0d28adb5df7ce",
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 252.63,
+  "indexed": true,
+  "library_id": 1046,
+  "reviewed_source_bytes": 2909,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

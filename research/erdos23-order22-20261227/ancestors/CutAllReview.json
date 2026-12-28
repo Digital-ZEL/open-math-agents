@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Cut64",
+        "sha256": "ed49ed82f2adfe63d94436696683142893b0e3636a787b4a25b08ec57bc7c68e",
+        "replay": "replaying Cut64"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "0449be8013d1171c6f2bee811a72570a9dee25e3517f1b5420aa6594b7ed49bf",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Cut64.bound",
+    "statement": "Cut64.bound {V α : Type} [LinearOrder V] (G : SimpleGraph V) (T : Finset V) (N : Finset α) (A : α → Finset V)\n  (n : N.card = 8) (fr : ∀ i ∈ N, A i ⊆ T ∧ GraphCost.Free G (A i)) (m : ℕ) (listed : m ∈ Cut64.masks)\n  (e : Core13.I ≃ ↑↑T) (eq : ∀ (x y : Core13.I), G.Adj ↑(e x) ↑(e y) ↔ Aligned.graph m x y = true) :\n  ∃ S ⊆ T, GraphCost.loss G T S + ∑ i ∈ N, GraphCost.fee (A i) S ≤ 17",
+    "statement_sha256": "62c0b4ac229c944578a6d37d0e8b7ef5f0f6abd5671d9b630b834678ce49edb7",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 100.308,
+  "indexed": true,
+  "library_id": 1048,
+  "reviewed_source_bytes": 957,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Paired64",
+        "sha256": "5a18e0b3e07d211956307f2aa1a27d77ae0a9543330fe68a0562fb99cf762153",
+        "replay": "replaying Paired64"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "36a6239e9bdcb79542842fc09a7078786548dbd59d50edced1f61db1cabdffb5",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Paired64.reach",
+    "statement": "Paired64.reach {D : BaseCut.Matrix 13 → Prop} (s : Adaptive.Hints 13) (alt : BranchCut.Graph 13 → Bool)\n  (sound : ∀ (g : BranchCut.Graph 13), alt g = true → D (BranchCut.rel g))\n  (small :\n    ∀ P ∈ PrefixTree.enumerate 8 (OpenSetBound.screen 0 36 54 8 s) 11,\n      ∃ u, Paired64.check s (fun E => ProofLeaves.accept alt 8 E (u E)) P = true)\n  (H : BaseCut.Matrix 13) (h : RangeTree.Band H 8 36 54) :\n  ∃ p, D (Orderly.act H p) ∨ BaseCut.Weights (Orderly.act H p) 8",
+    "statement_sha256": "c8645a4ced6e08c8ec64199643c88297ff402be8058c753cb3a5fc2cad7a7a72",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 120.061,
+  "indexed": true,
+  "library_id": 1042,
+  "reviewed_source_bytes": 3043,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

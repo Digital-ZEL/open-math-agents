@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Eligible",
+      "sha256": "efc18eb08e3f299c8666f5c11fef89f377bdc59aad84bc66dc7d377600040b00"
+    }
+  ],
+  "theorem": "Eligible.extend",
+  "statement_sha256": "2bd34b01c29c44a88cec422bbfdb3e22a601ebb04bd978bf2d74b47edba58072"
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Cut64",
+      "sha256": "ed49ed82f2adfe63d94436696683142893b0e3636a787b4a25b08ec57bc7c68e"
+    }
+  ],
+  "theorem": "Cut64.bound",
+  "statement_sha256": "62c0b4ac229c944578a6d37d0e8b7ef5f0f6abd5671d9b630b834678ce49edb7"
+}

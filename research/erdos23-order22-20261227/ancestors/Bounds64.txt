@@ -1,0 +1,58 @@
+import Census79
+/-! Linear checks within blocks. Numeric intervals separate the blocks and
+a parent predicate separates new records from the earlier census. -/
+namespace Bounds64
+abbrev Rows := List (Nat × Core13.Row)
+def prior (m : Nat) : Bool :=
+  let x := m % 73786976294838206464
+  TREE
+
+structure Good (xs : Rows) (lo hi n : Nat) : Prop where
+  size : xs.length = n
+  checked : xs.all Aligned.valid = true
+  unique : (xs.map Prod.fst).Nodup
+  limits : ∀ x ∈ xs.map Prod.fst, lo ≤ x ∧ x < hi ∧ prior x = false
+
+variable {xs ys : Rows} {lo hi mid n k : Nat}
+theorem block (h : xs.length = n) (ok : xs.all Aligned.valid = true)
+    (inc : Census79.increasing lo (xs.map Prod.fst) = true)
+    (fresh : (xs.map Prod.fst).all (fun x => decide (x < hi) && !prior x) = true) :
+    Good xs lo hi n := by
+  obtain ⟨lower,nd⟩ := Census79.ordered inc
+  refine ⟨h,ok,nd,fun x hx => ⟨lower x hx,?_⟩⟩
+  have pass := List.all_eq_true.mp fresh x hx
+  simpa using pass
+
+theorem join (left : Good xs lo mid n) (right : Good ys mid hi k)
+    (a : lo ≤ mid) (b : mid ≤ hi) : Good (xs ++ ys) lo hi (n+k) := by
+  constructor
+  · rw [List.length_append,left.size,right.size]
+  · rw [List.all_append,left.checked,right.checked]; rfl
+  · rw [List.map_append]
+    refine List.nodup_append.mpr ⟨left.unique,right.unique,fun x hx y hy => ?_⟩
+    exact Nat.ne_of_lt (Nat.lt_of_lt_of_le (left.limits x hx).2.1 (right.limits y hy).1)
+  · rw [List.map_append]
+    intro x hx
+    rcases List.mem_append.mp hx with h|h
+    · obtain ⟨l,u,f⟩ := left.limits x h
+      exact ⟨l,Nat.lt_of_lt_of_le u b,f⟩
+    obtain ⟨l,u,f⟩ := right.limits x h
+    exact ⟨Nat.le_trans a l,u,f⟩
+
+set_option maxRecDepth 32000
+set_option maxHeartbeats 30000000
+theorem earlier : (Census79.rows.map Prod.fst).all prior = true := by decide +kernel
+
+theorem combine (g : Good xs lo hi n) (other : ys.length = 3045 ∧ (ys.map Prod.fst).Nodup ∧ ys.all Aligned.valid = true) (past : (ys.map Prod.fst).all prior = true) :
+    (xs ++ ys).length = n+3045 ∧
+    ((xs ++ ys).map Prod.fst).Nodup ∧
+    (xs ++ ys).all Aligned.valid = true := by
+  obtain ⟨len,nd,valid⟩ := other
+  rw [List.length_append,g.size,len,List.map_append,List.all_append,g.checked,valid]
+  refine ⟨rfl,List.nodup_append.mpr ⟨g.unique,nd,?_⟩,rfl⟩
+  intro x hx y hy eq
+  subst y
+  have h := List.all_eq_true.mp past x hy
+  rw [(g.limits x hx).2.2] at h
+  contradiction
+end Bounds64

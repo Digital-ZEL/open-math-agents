@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Paired64",
+      "sha256": "5a18e0b3e07d211956307f2aa1a27d77ae0a9543330fe68a0562fb99cf762153"
+    }
+  ],
+  "theorem": "Paired64.reach",
+  "statement_sha256": "c8645a4ced6e08c8ec64199643c88297ff402be8058c753cb3a5fc2cad7a7a72"
+}

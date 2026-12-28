@@ -1,0 +1,35 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Mass64",
+        "sha256": "5e55b00e3ed7b3ffa0ae3e3ee046373474307c968f79544190309e8b3cb57158",
+        "replay": "replaying Mass64"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "e4836139325ad87c8b78f8c599122d3f9ce2e6104cf116119d8a1bd214528629",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Mass64.verified",
+    "statement": "Mass64.verified :\n  List.length Mass64.rows = 66072 ∧ (List.map Prod.fst Mass64.rows).Nodup ∧ List.all Mass64.rows Aligned.valid = true",
+    "statement_sha256": "0d4f2de3b909b4393972e182b00ed424b7edd72f8a2ccaba4482156323001b07",
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 2.085,
+  "indexed": true,
+  "library_id": 1047,
+  "reviewed_source_bytes": 3173,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

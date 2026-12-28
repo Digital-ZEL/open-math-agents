@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Finish64",
+      "sha256": "7981b80f9d42aee635fee93f84e293a99049280cace3ab8244da292c4e4fe411"
+    }
+  ],
+  "theorem": "Finish64.remaining",
+  "statement_sha256": "9c1157fa61820398bf835ecc64a38ccbd70baebe53b761f307cf3eccad54d0fb"
+}
