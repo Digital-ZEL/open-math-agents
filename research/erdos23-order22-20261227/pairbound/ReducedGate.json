@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Outside22",
+      "sha256": "723f8516a637daa0d429bbaf5accfb08127920704229c06635ae1f59fb68f515"
+    }
+  ],
+  "theorem": "Outside22.remaining",
+  "statement_sha256": "a6abdb38949f267357f96729bc9172464ac6479fc854e6e06860520b60ab589a"
+}

@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "PairCapacity",
+      "sha256": "47cfd05aded0429d08cacf99f56efe5ed420164c38f96d40ca3486f8d87e5a4e",
+      "replay": "replaying PairCapacity"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "9ebfd4d96067a08f0b00f4fcd42811c3b2c4d1d05a1a46cb680b4e7e5d1ebcaf",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Joint.capacity",
+  "statement": "Joint.capacity {n a lo hi : ℕ} {H : BaseCut.Matrix n} (peak : RangeTree.Peak H a lo hi) (k d : ℕ)\n  (cap : ∀ (x : Fin n), BaseCut.deg H x ≤ d) :\n  have E := PrefixTree.slice H k;\n  have t := (PrefixTree.late n k).card;\n  lo ≤ PrefixTree.volume E + 2 * (t * OpenSetBound.alpha E k d) ∨\n    2 * lo ≤ 2 * PrefixTree.volume E + 4 * Fork.reduced E k d + t ^ 2",
+  "statement_sha256": "fd96d33e7f58059744119cd1e2563aa0f4300c9fd6b2bff7a8a7f3ec9b51d1b2",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Joint",
+      "sha256": "47cfd05aded0429d08cacf99f56efe5ed420164c38f96d40ca3486f8d87e5a4e"
+    }
+  ],
+  "theorem": "Joint.capacity",
+  "statement_sha256": "fd96d33e7f58059744119cd1e2563aa0f4300c9fd6b2bff7a8a7f3ec9b51d1b2"
+}

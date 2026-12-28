@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Certified",
+        "sha256": "05647a0c94298a79efc44433cff786b8bf2be3d7ce04e9ce4a7ee18aa265f77c",
+        "replay": "replaying Certified"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "5d39eaebb9ba90d64a3b7c0c05cdd1c152626c06961583f8962bcebbf86dc79f",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Certified.exclusions",
+    "statement": "Certified.exclusions :\n  Certified.small.length = 1461 ∧\n    Certified.small.Nodup ∧\n      Certified.large.length = 8 ∧\n        Certified.large.Nodup ∧\n          (∀ P ∈ Certified.small, ¬∃ H, RangeTree.Peak H 8 36 54 ∧ PrefixTree.slice H 11 = P) ∧\n            ∀ P ∈ Certified.large, ¬∃ H, RangeTree.Peak H 7 36 56 ∧ PrefixTree.slice H 11 = P",
+    "statement_sha256": "ca322eaad8a9278f5b6c42985b3a6971f0a59d36421dd4b8af9bbfc86b5e7421",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 30.024,
+  "indexed": true,
+  "library_id": 1063,
+  "reviewed_source_bytes": 1746,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
