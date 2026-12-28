@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "PrefixTree",
+        "sha256": "e4f43fada2303d414fafda4a2d4a2e7bf30499a0302a9ccfda02667053a488ff",
+        "replay": "replaying PrefixTree"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "401507092ec4814816c211d33c13ef241dd0babd1de4397636a19f048b2076d8",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "PrefixTree.complete",
+    "statement": "PrefixTree.complete {n a : ℕ} (H : BaseCut.Matrix n) (h : BaseCut.Input H a) (tests : ℕ → List (Equiv.Perm (Fin n))) :\n  ∃ p,\n    ∃ E ∈ PrefixTree.enumerate a (PrefixTree.keep a tests) n,\n      PrefixTree.adj E = Orderly.act H p ∧ Orderly.Domain (PrefixTree.adj E) a",
+    "statement_sha256": "878e0f412a8f3dc5e0cca21ea6024ce37e0c350fe59ad39d9ef253473c93ed3d",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 29.036,
+  "indexed": true,
+  "library_id": 561,
+  "reviewed_source_bytes": 5374,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

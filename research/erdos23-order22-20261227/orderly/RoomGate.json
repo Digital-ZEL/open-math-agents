@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Capacity",
+      "sha256": "7cd230aa62ef81ef0ec7c6fd8aa85af9dd4cf12e18fcb8bd35f7b8e6aed4e3ad"
+    }
+  ],
+  "theorem": "PrefixTree.screened",
+  "statement_sha256": "4871aca6c17891466107e4d55b1e01a1ee62eaa42f1cf021dd2a67aee7e41a5b"
+}

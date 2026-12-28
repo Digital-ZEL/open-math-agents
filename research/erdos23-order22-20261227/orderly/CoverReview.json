@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Orderly",
+        "sha256": "a26b85669e741ae7fac21aa24695daf7c77cc16887ae5a74be38d6ce0b7252f6",
+        "replay": "replaying Orderly"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "7df589f2b2990d9732745e32352c54fc19bee1ba957a38a870658e36b1ef0ae0",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Orderly.covers",
+    "statement": "Orderly.covers {n a : ℕ} (H : BaseCut.Matrix n) (h : BaseCut.Input H a) : ∃ p, Orderly.Domain (Orderly.act H p) a",
+    "statement_sha256": "cae66fd8e02014eacd3e51791b6b8aa9be8b01c142e4fa84a0b0409b966d2423",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 24.203,
+  "indexed": true,
+  "library_id": 559,
+  "reviewed_source_bytes": 2849,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

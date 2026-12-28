@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Tree22",
+      "sha256": "484970ed09554fa38817c96bfbb2d424ffdf65aa192ed723af67b5ad757a05a1"
+    }
+  ],
+  "theorem": "Tree22.remaining",
+  "statement_sha256": "5e7a72eaf988671e41e3d1faa3c9ccbcb0763d99e203c20c2daf7d084568fe16"
+}

@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Canonical22",
+        "sha256": "dc8c7cba377207446303db7790584696ff2d97e161d558febc7d27ea1f7d0edf",
+        "replay": "replaying Canonical22"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "82242267db026ecbb1d5b094b2dccd856a7267c79626bdc0be3189089878590d",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Canonical22.remaining",
+    "statement": "Canonical22.remaining (small : Canonical22.Verify 8 Canonical22.Single13)\n  (large : Canonical22.Verify 7 Canonical22.Single14) (reg : CutSeven27.Regular) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "128afb99d80b41b7ebee42aee0c16898524ee536222bfc7541ff3509543dbb4a",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 213.892,
+  "indexed": true,
+  "library_id": 569,
+  "reviewed_source_bytes": 1052,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

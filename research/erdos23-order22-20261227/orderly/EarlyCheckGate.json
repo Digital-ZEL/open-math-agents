@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Early",
+      "sha256": "b9802c81769d4c2da96d8c831a89c4388fc2a3f53ae9a48e3115918437001a7a"
+    }
+  ],
+  "theorem": "PrefixTree.same",
+  "statement_sha256": "0acb2be446cfa8ff7237d0cb897ffd9e051c1fcb45ea96cad03dc6ae9959a7aa"
+}

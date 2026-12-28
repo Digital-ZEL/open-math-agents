@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Orderly",
+      "sha256": "a26b85669e741ae7fac21aa24695daf7c77cc16887ae5a74be38d6ce0b7252f6"
+    }
+  ],
+  "theorem": "Orderly.covers",
+  "statement_sha256": "cae66fd8e02014eacd3e51791b6b8aa9be8b01c142e4fa84a0b0409b966d2423"
+}

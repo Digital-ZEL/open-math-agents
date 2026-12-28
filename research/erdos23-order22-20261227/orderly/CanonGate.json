@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Canonical22",
+      "sha256": "dc8c7cba377207446303db7790584696ff2d97e161d558febc7d27ea1f7d0edf"
+    }
+  ],
+  "theorem": "Canonical22.remaining",
+  "statement_sha256": "128afb99d80b41b7ebee42aee0c16898524ee536222bfc7541ff3509543dbb4a"
+}

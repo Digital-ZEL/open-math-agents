@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "BoundedTree",
+      "sha256": "a9dcbdcf1035ae06bcc53dd771d0c8ac540744118ac2d36724867d663d43cf47"
+    }
+  ],
+  "theorem": "BoundedTree.remaining",
+  "statement_sha256": "366af7f684feefbbde801c3153c11448f77f79ff807880e52f8aefd86311fbea"
+}

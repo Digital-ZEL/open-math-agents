@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "BoundedTree",
+        "sha256": "a9dcbdcf1035ae06bcc53dd771d0c8ac540744118ac2d36724867d663d43cf47",
+        "replay": "replaying BoundedTree"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "73f8d352cd95e3dce2d96dba7c1ec23c8cf58d7b9dc9a1d8d16a30da84f605d7",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "BoundedTree.remaining",
+    "statement": "BoundedTree.remaining {s : ℕ → List (Equiv.Perm (Fin 13))} {t : ℕ → List (Equiv.Perm (Fin 14))}\n  (small : BoundedTree.Leaves 8 s Canonical22.Single13) (large : BoundedTree.Leaves 7 t Canonical22.Single14)\n  (reg : CutSeven27.Regular) : OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "366af7f684feefbbde801c3153c11448f77f79ff807880e52f8aefd86311fbea",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 238.245,
+  "indexed": true,
+  "library_id": 578,
+  "reviewed_source_bytes": 960,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

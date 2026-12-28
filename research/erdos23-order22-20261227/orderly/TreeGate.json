@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "PrefixTree",
+      "sha256": "e4f43fada2303d414fafda4a2d4a2e7bf30499a0302a9ccfda02667053a488ff"
+    }
+  ],
+  "theorem": "PrefixTree.complete",
+  "statement_sha256": "878e0f412a8f3dc5e0cca21ea6024ce37e0c350fe59ad39d9ef253473c93ed3d"
+}

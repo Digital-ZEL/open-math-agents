@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Capacity",
+        "sha256": "7cd230aa62ef81ef0ec7c6fd8aa85af9dd4cf12e18fcb8bd35f7b8e6aed4e3ad",
+        "replay": "replaying Capacity"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "6801e1d652cb10d6cf24611366133dad184c8559c2fb46e244439f0cfb58f263",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "PrefixTree.screened",
+    "statement": "PrefixTree.screened {n a : ℕ} {H : BaseCut.Matrix n} (d : Orderly.Domain H a) (tests : ℕ → List (Equiv.Perm (Fin n))) :\n  PrefixTree.slice H n ∈ PrefixTree.enumerate a (PrefixTree.screen a tests) n",
+    "statement_sha256": "4871aca6c17891466107e4d55b1e01a1ee62eaa42f1cf021dd2a67aee7e41a5b",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 26.988,
+  "indexed": true,
+  "library_id": 562,
+  "reviewed_source_bytes": 2772,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Early",
+        "sha256": "b9802c81769d4c2da96d8c831a89c4388fc2a3f53ae9a48e3115918437001a7a",
+        "replay": "replaying Early"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "895966fb9f52732009edcad17ecb26c02108475d1c3bfbec63a28e4ffd432776",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "PrefixTree.same",
+    "statement": "PrefixTree.same {n : ℕ} (a : ℕ) (test : ℕ → PrefixTree.Edges n → Bool) (k : ℕ) :\n  PrefixTree.early a test k = PrefixTree.enumerate a test k",
+    "statement_sha256": "0acb2be446cfa8ff7237d0cb897ffd9e051c1fcb45ea96cad03dc6ae9959a7aa",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 29.389,
+  "indexed": true,
+  "library_id": 570,
+  "reviewed_source_bytes": 742,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

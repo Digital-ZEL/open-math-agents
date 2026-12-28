@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Tree22",
+        "sha256": "484970ed09554fa38817c96bfbb2d424ffdf65aa192ed723af67b5ad757a05a1",
+        "replay": "replaying Tree22"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "ae2b46529fe43207549bb2facbd550d3b640b3c29c2c2cd72a22a568ae4048d9",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Tree22.remaining",
+    "statement": "Tree22.remaining {s : ℕ → List (Equiv.Perm (Fin 13))} {t : ℕ → List (Equiv.Perm (Fin 14))}\n  (small : Tree22.Leaves 8 s Canonical22.Single13) (large : Tree22.Leaves 7 t Canonical22.Single14)\n  (reg : CutSeven27.Regular) : OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "5e7a72eaf988671e41e3d1faa3c9ccbcb0763d99e203c20c2daf7d084568fe16",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 219.263,
+  "indexed": true,
+  "library_id": 572,
+  "reviewed_source_bytes": 1017,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
