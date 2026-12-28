@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Applications14",
+        "sha256": "c010c9eb6104d626a7fabf4b6972b05af833f4a334cec0c1b67d9c4b1f3d265d",
+        "replay": "replaying Applications14"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "6f3a67590a1e59cf38c301d7e063d0125950b46f47eddabe38070eafb08a4228",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Core14.Universal.cut",
+    "statement": "Core14.Universal.cut {V α : Type} [LinearOrder V] (G : SimpleGraph V) (T : Finset V) (N : Finset α) (A : α → Finset V)\n  (n : N.card = 7) (fr : ∀ i ∈ N, A i ⊆ T ∧ GraphCost.Free G (A i))\n  (listed : ∃ r ∈ Core14.Universal.table, ∃ e, ∀ (x y : Core14.I), G.Adj ↑(e x) ↑(e y) ↔ Core14.edge r.g x y = true) :\n  ∃ S ⊆ T, GraphCost.loss G T S + ∑ i ∈ N, GraphCost.fee (A i) S ≤ 17",
+    "statement_sha256": "4bf45919d0a9970de7749a21ec93e5117303f3ecc3c0bd9410ed0625d424e919",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 24.791,
+  "indexed": true,
+  "library_id": 330,
+  "reviewed_source_bytes": 697,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

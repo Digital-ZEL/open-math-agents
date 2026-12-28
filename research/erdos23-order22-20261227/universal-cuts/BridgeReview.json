@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "FinishUni",
+        "sha256": "ea884c019f5c28458f82260e09507e74b23ce804de879beea43a7156dbfa80e8",
+        "replay": "replaying FinishUni"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "c417eb30a3b72edcc84c792483d8c578b6bbee36ff06f3f3d7c7d6a3be760b2e",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "UniformCover.remaining",
+    "statement": "UniformCover.remaining (r : CutSeven27.Regular) (s : UniformCover.Outside14 Core14.Universal.table)\n  (e : UniformCover.Outside13 Core13.Universal.Uni13B000) : OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "d86125f775d378722c23a289eaa9772d24ad10bc30cfc4734754661c26389ed6",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 172.825,
+  "indexed": true,
+  "library_id": 355,
+  "reviewed_source_bytes": 460,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

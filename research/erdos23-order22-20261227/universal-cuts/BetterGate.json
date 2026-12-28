@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "NineBetter",
+      "sha256": "aea352ab9a4cac5a21a0980107581c4baab484fe4c4935470c15e165c00c145a"
+    }
+  ],
+  "theorem": "Core14.Universal.Nine.cut",
+  "statement_sha256": "20c69767b6b156200f7b904d682ecdb1e1dc07b32378adfe9f847cf939b5b0f6"
+}

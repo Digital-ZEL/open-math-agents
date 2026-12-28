@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Applications14",
+      "sha256": "c010c9eb6104d626a7fabf4b6972b05af833f4a334cec0c1b67d9c4b1f3d265d"
+    }
+  ],
+  "theorem": "Core14.Universal.cut",
+  "statement_sha256": "4bf45919d0a9970de7749a21ec93e5117303f3ecc3c0bd9410ed0625d424e919"
+}

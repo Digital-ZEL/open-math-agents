@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "AllUni13",
+      "sha256": "0d5f3342a3dd151f7affcd2f67b8d8903ac345204ca4f5b22f6b06d54734b8d9"
+    }
+  ],
+  "theorem": "Core13.Universal.verified",
+  "statement_sha256": "7830f3b7d88cab64995d160bfa49b88c86d103ad330952dd75572747e4928d08"
+}

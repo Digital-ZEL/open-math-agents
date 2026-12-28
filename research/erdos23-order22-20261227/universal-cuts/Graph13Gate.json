@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Applications13",
+      "sha256": "ca0ddbe3023da6727466a2c74efe4e20e8b239f132dda82c7d1e0791733e1eef"
+    }
+  ],
+  "theorem": "Core13.Universal.cut",
+  "statement_sha256": "253ba911aafe653e9ba6b5ccb842a80977c97aa44d8d6f1c14df2862fbdd44ac"
+}

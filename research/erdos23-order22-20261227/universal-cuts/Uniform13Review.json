@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "AllUni13",
+        "sha256": "0d5f3342a3dd151f7affcd2f67b8d8903ac345204ca4f5b22f6b06d54734b8d9",
+        "replay": "replaying AllUni13"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "8fd2085581c0dca11bd6e90f267d9dc73123b95fac61d4889e3f8da55338787c",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Core13.Universal.verified",
+    "statement": "Core13.Universal.verified {α : Type} (N : Finset α) (sz : N.card = 8) (r : Core13.Row)\n  (listed : r ∈ Core13.Universal.Uni13B000) (m : α → ℕ) (bound : ∀ i ∈ N, m i < 8192)\n  (ind :\n    ∀ i ∈ N, ∀ (x y : Core13.I), Core13.bit (m i) x = true → Core13.bit (m i) y = true → Core13.edge r.g x y = false) :\n  ∃ s, Core13.base r.g s + 2 * ∑ i ∈ N, Core13.fee (m i) s < 36",
+    "statement_sha256": "7830f3b7d88cab64995d160bfa49b88c86d103ad330952dd75572747e4928d08",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 169.76,
+  "indexed": true,
+  "library_id": 295,
+  "reviewed_source_bytes": 619,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

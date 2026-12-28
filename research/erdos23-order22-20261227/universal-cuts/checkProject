@@ -1,0 +1,11 @@
+set -eu
+mod=$1
+if [[ "$mod" == Uni*B* ]]; then export LEAN_PATH="$PWD"; fi
+export LEAN_NUM_THREADS=1
+sha256sum "$mod.lean" > "$mod.start"
+lean -DautoImplicit=false -o "$mod.olean" "$mod.lean" > "$mod.build" 2>&1 || { head -80 "$mod.build"; exit 1; }
+head -15 "$mod.build"
+leanchecker -v "$mod" > "$mod.replay" 2>&1 || { head -20 "$mod.replay"; exit 1; }
+grep -Fx "replaying $mod" "$mod.replay"
+sha256sum -c "$mod.start"
+sha256sum "$mod.lean" "$mod.olean" > "$mod.sha256"
