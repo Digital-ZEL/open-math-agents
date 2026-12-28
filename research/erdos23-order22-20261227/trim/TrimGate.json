@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Trim",
+      "sha256": "1957f2d6758b11469274fdc74a62f6017015682306ac508b66429b1b4e6a99da"
+    }
+  ],
+  "theorem": "Trim.complete",
+  "statement_sha256": "6a3fb3b26a2ae088f5eb899d1c7453fdc4beb443a3ee6e322b77fe89541b8231"
+}

@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Blank",
+        "sha256": "4f40dd65d8acffddd2698e26984855c4843d36d5c26ac24b13658d96ae11016e",
+        "replay": "replaying Blank"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "cef90d0650865a96a5239ea1d9ea761594897f3ca63de48df71f184eb799ee3a",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Blank.terminate",
+    "statement": "Blank.terminate {n : ℕ} {H : BaseCut.Matrix n} (top : Orderly.Top H) (r s : Fin n) (next : ↑s = ↑r + 1)\n  (hr : Blank.EmptyRow H r) (hs : Blank.EmptyRow H s) (x y : Fin n) : y < x → H x y → x < r",
+    "statement_sha256": "a7484f5ff202226490b8b7949af0838ff2aa07ef830e6ad614bcddc40e33a7f6",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 16.32,
+  "indexed": true,
+  "library_id": 969,
+  "reviewed_source_bytes": 3227,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "TrimEnd",
+      "sha256": "afd1e1e12de058fe8412de688a36711b43d5f84addafd19115b564791f4f7e7c"
+    }
+  ],
+  "theorem": "TrimEnd.remaining",
+  "statement_sha256": "e76b80d30104d5f5ad69b20d19b24206f5f8dbc7b9ff6782a483df9563ff7e1a"
+}

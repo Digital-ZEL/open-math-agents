@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "TrimEnd",
+        "sha256": "afd1e1e12de058fe8412de688a36711b43d5f84addafd19115b564791f4f7e7c",
+        "replay": "replaying TrimEnd"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "0b58438d79108a5df69efc6dc58d92c855351d8fc06e742a0291b4b819d289b6",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "TrimEnd.remaining",
+    "statement": "TrimEnd.remaining (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (left : BranchCut.Graph 13 → Option Core13.Row)\n  (right : BranchCut.Graph 14 → Option Core14.Row)\n  (small :\n    ∀ P ∈ PrefixTree.enumerate 8 (Trim.screen 0 36 54 8 s) 7,\n      ∃ u,\n        WalkLeaves.walk 8 (Trim.screen 0 36 54 8 s) (fun E => ProofLeaves.accept (TwoBooleans.packed13 left) 8 E (u E))\n            6 7 P =\n          true)\n  (large :\n    ∀ P ∈ PrefixTree.enumerate 7 (Trim.screen 0 36 56 7 t) 7,\n      ∃ v,\n        WalkLeaves.walk 7 (Trim.screen 0 36 56 7 t) (fun E => ProofLeaves.accept (TwoBooleans.packed14 right) 7 E (v E))\n            7 7 P =\n          true) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "e76b80d30104d5f5ad69b20d19b24206f5f8dbc7b9ff6782a483df9563ff7e1a",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 154.49,
+  "indexed": true,
+  "library_id": 974,
+  "reviewed_source_bytes": 3043,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

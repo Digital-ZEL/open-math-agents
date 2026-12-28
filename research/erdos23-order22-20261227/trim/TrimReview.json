@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Trim",
+        "sha256": "1957f2d6758b11469274fdc74a62f6017015682306ac508b66429b1b4e6a99da",
+        "replay": "replaying Trim"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "3e45241f7e2bf78fea0476d767b71ede3492ba1fb7031ac18e3ab8ffe5d5c956",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Trim.complete",
+    "statement": "Trim.complete {n a lo hi : ℕ} {H : BaseCut.Matrix n} (h : RangeTree.Band H a lo hi) (z : Fin n) (hz : ↑z = 0)\n  (pick : Adaptive.Hints n) :\n  ∃ p,\n    ∃ E ∈ PrefixTree.enumerate a (Trim.screen z lo hi a pick) n,\n      PrefixTree.adj E = Orderly.act H p ∧ RangeTree.Peak (PrefixTree.adj E) a lo hi",
+    "statement_sha256": "6a3fb3b26a2ae088f5eb899d1c7453fdc4beb443a3ee6e322b77fe89541b8231",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 16.63,
+  "indexed": true,
+  "library_id": 972,
+  "reviewed_source_bytes": 2600,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

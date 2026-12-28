@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Blank",
+      "sha256": "4f40dd65d8acffddd2698e26984855c4843d36d5c26ac24b13658d96ae11016e"
+    }
+  ],
+  "theorem": "Blank.terminate",
+  "statement_sha256": "a7484f5ff202226490b8b7949af0838ff2aa07ef830e6ad614bcddc40e33a7f6"
+}
