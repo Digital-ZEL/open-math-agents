@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "BandLower",
+      "sha256": "2de3361f151a5d994bba1cd4e6ccc70c28c9f5b07d31e014f331a152e45fdd78"
+    }
+  ],
+  "theorem": "NumberCube.large_band_lower",
+  "statement_sha256": "988f85d91879240e4aa95559633dfedde4b2a9e26e72dfddadbb8c5e7b9dc4d6"
+}

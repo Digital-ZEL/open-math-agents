@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Separated",
+      "sha256": "ef60d1189685857fe4b5f3ea77e61ee7d3798e2cbc8841f80d05a622113fbb2e"
+    }
+  ],
+  "theorem": "NumberCube.separated_count",
+  "statement_sha256": "44ebfaf10106a8d11b9b23cef9e60ba71f43b2772192cb6513952a3f1267e77e"
+}

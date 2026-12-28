@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "BandLower",
+        "sha256": "2de3361f151a5d994bba1cd4e6ccc70c28c9f5b07d31e014f331a152e45fdd78",
+        "replay": "replaying BandLower"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "dda0b4d5a7964372ec7954ad2aa431573773d28fb9a3aa72dfbac51e767ee991",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.large_band_lower",
+    "statement": "NumberCube.large_band_lower {n s u : ℕ} {a : ℤ}\n  (band :\n    n = 96 ∧ s = 13833 ∧ 7021 ≤ NumberCube.endStart n a ∧ NumberCube.endStart n a ≤ 7034 ∨\n      n = 99 ∧ s = 14724 ∧ 7642 ≤ NumberCube.endStart n a ∧ NumberCube.endStart n a ≤ 7655 ∨\n        n = 102 ∧ s = 15615 ∧ 7912 ≤ NumberCube.endStart n a ∧ NumberCube.endStart n a ≤ 7925 ∨\n          n = 105 ∧ s = 16560 ∧ 8560 ≤ NumberCube.endStart n a ∧ NumberCube.endStart n a ≤ 8573)\n  (hu : u ∈ NumberCube.fixedSupport n a) : s ≤ u",
+    "statement_sha256": "988f85d91879240e4aa95559633dfedde4b2a9e26e72dfddadbb8c5e7b9dc4d6",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "574eff8f78bdeb83310cf901dd30ca3655fb03c2e42b2d9f80841660a264d202"
+  },
+  "seconds": 10.392,
+  "indexed": true,
+  "library_id": 1040,
+  "reviewed_source_bytes": 1295,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
