@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "OpenSplit",
+        "sha256": "077093fc5e864fb857b1a9e1bb585fa24b8310b290a9e9f4381e05695636c805",
+        "replay": "replaying OpenSplit"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "f9f3cd03af3125849113879b1dd38724c3fee59ad58f8d4724d527c1305feca7",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "OpenSetBound.split",
+    "statement": "OpenSetBound.split {n : ℕ} {D : BaseCut.Matrix n → Prop} (z : Fin n) (k : ℕ) (hn : k ≤ n) (a hi : ℕ)\n  (pick : Adaptive.Hints n) (alt : BranchCut.Graph n → Bool)\n  (valid : ∀ (g : BranchCut.Graph n), alt g = true → D (BranchCut.rel g))\n  (parts :\n    ∀ P ∈ PrefixTree.enumerate a (OpenSetBound.screen z 36 hi a pick) k,\n      ∃ supply,\n        WalkLeaves.walk a (OpenSetBound.screen z 36 hi a pick) (fun E => ProofLeaves.accept alt a E (supply E)) (n - k)\n            k P =\n          true)\n  (E : PrefixTree.Edges n) :\n  E ∈ PrefixTree.enumerate a (OpenSetBound.screen z 36 hi a pick) n →\n    ∃ p, D (Orderly.act (PrefixTree.adj E) p) ∨ ∃ C w, BranchCut.test (ProofLeaves.permGraph E p) a C w = true",
+    "statement_sha256": "a915ee97177d3ecbc65ec178efec19b49b514f7f1578c872999802f426c989be",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 17.202,
+  "indexed": true,
+  "library_id": 1010,
+  "reviewed_source_bytes": 2540,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "OpenSetBound",
+      "sha256": "02ab3d857a1eabb6b4afbfee4c93d53112c872cc7d57b2db94f64be7d69a747f"
+    }
+  ],
+  "theorem": "OpenSetBound.capacity",
+  "statement_sha256": "905fc4dc40cf67351b92a5810f2919260a28e2c4b32a99f4f95d46d8afdabcef"
+}

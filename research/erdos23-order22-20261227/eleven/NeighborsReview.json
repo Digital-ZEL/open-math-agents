@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "OpenSetBound",
+        "sha256": "02ab3d857a1eabb6b4afbfee4c93d53112c872cc7d57b2db94f64be7d69a747f",
+        "replay": "replaying OpenSetBound"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "462e337a1372a74a1753c409bb4128ea7065da66d86afa1e3ca81b3283d7b96b",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "OpenSetBound.capacity",
+    "statement": "OpenSetBound.capacity {n a lo hi : ℕ} {H : BaseCut.Matrix n} (peak : RangeTree.Peak H a lo hi) (k d : ℕ)\n  (cap : ∀ (x : Fin n), BaseCut.deg H x ≤ d) :\n  have E := PrefixTree.slice H k;\n  have t := (PrefixTree.late n k).card;\n  lo ≤ PrefixTree.volume E + t * OpenSetBound.alpha E k d + t * d ∧\n    2 * lo ≤ 2 * PrefixTree.volume E + 4 * (t * OpenSetBound.alpha E k d) + t ^ 2",
+    "statement_sha256": "905fc4dc40cf67351b92a5810f2919260a28e2c4b32a99f4f95d46d8afdabcef",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 17.893,
+  "indexed": true,
+  "library_id": 1008,
+  "reviewed_source_bytes": 4083,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

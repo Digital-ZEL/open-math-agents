@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "OpenEnd",
+      "sha256": "d15213a254bf1fbaf88d2508b2df49b185cb9d3253854f0b5e90bc862edc5bc0"
+    }
+  ],
+  "theorem": "OpenEnd.remaining",
+  "statement_sha256": "df46508972019c4550da37c887e0a0418022ca11862d02ab43a8161973a7d276"
+}

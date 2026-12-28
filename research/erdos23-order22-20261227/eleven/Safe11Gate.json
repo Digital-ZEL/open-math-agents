@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "OpenScreen",
+      "sha256": "55820b77d722e3e5abd633b443b388d2b8aed56e1276269bb0c5f468c588db0b"
+    }
+  ],
+  "theorem": "OpenSetBound.complete",
+  "statement_sha256": "93c1d7118571f2015ce888c529c980d44f567265614d937a5117b456bfde10d8"
+}

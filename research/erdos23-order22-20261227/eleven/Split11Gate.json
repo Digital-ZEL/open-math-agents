@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "OpenSplit",
+      "sha256": "077093fc5e864fb857b1a9e1bb585fa24b8310b290a9e9f4381e05695636c805"
+    }
+  ],
+  "theorem": "OpenSetBound.split",
+  "statement_sha256": "a915ee97177d3ecbc65ec178efec19b49b514f7f1578c872999802f426c989be"
+}
