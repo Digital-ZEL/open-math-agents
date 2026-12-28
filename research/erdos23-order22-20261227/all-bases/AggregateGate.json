@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "NewRows",
+      "sha256": "f160847b4be15c34388c5e9ad6baa0abd6e55ed958897258cbaa69f2d73b81ec"
+    }
+  ],
+  "theorem": "NewRows.certified",
+  "statement_sha256": "3280ee29b622b583f7a55fc25dc9add98397ea905802e76e55af4290305bbeb0"
+}

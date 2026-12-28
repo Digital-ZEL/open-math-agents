@@ -1,0 +1,138 @@
+{
+  "Cap28": {
+    "reviewed_replay": {
+      "verdict": "pass",
+      "modules": [
+        {
+          "name": "Cap28Table",
+          "sha256": "f5d6409b0c1113afabebfef4d5ff02c8e1617a1c28849ad7599d8022b1d2c76e",
+          "replay": "replaying Cap28Table"
+        }
+      ],
+      "scope": "reviewed sources only, relative to local imports",
+      "allowed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "manifest_sha256": "37224d851dbbfeca238a37a9d48a791f80bd0715badd7e131c9b580dc33a809e",
+      "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "theorem": "Core14.Cap28.table_ok",
+      "statement": "Core14.Cap28.table_ok : Core14.Cap28.table.all Quick14.good = true",
+      "statement_sha256": "79f3809910f03e9535b76e203eae2f9d52f399d9e0648c878aac0882a8b0cc1d",
+      "axioms": [
+        "propext"
+      ],
+      "unexpected_axioms": []
+    },
+    "seconds": 17.469,
+    "indexed": true,
+    "library_id": 939,
+    "reviewed_source_bytes": 63813,
+    "prior_min_bytes": null,
+    "shorter_than_prior": false,
+    "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+  },
+  "DenseTop": {
+    "reviewed_replay": {
+      "verdict": "pass",
+      "modules": [
+        {
+          "name": "DenseTopTable",
+          "sha256": "95ce6b3fb29d436da806994501dadc927f215447b7ef9d9335197c045add1190",
+          "replay": "replaying DenseTopTable"
+        }
+      ],
+      "scope": "reviewed sources only, relative to local imports",
+      "allowed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "manifest_sha256": "676e96744d06b8ff065941cb946957957bde1ccddc9fb1bf95cab04490a7481b",
+      "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "theorem": "Core14.DenseTop.table_ok",
+      "statement": "Core14.DenseTop.table_ok : Core14.DenseTop.table.all Quick14.good = true",
+      "statement_sha256": "c5510e581e29f5644dfa69ccf7587349cf3bcb6b2fb73ce8893d53410d93c385",
+      "axioms": [
+        "propext"
+      ],
+      "unexpected_axioms": []
+    },
+    "seconds": 21.259,
+    "indexed": true,
+    "library_id": 941,
+    "reviewed_source_bytes": 110112,
+    "prior_min_bytes": null,
+    "shorter_than_prior": false,
+    "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+  },
+  "HighDegree": {
+    "reviewed_replay": {
+      "verdict": "pass",
+      "modules": [
+        {
+          "name": "HighDegreeTable",
+          "sha256": "a453bb69c22e034c2963a3ebab356aa18cabee015ad5c869b9a6e8553aec9918",
+          "replay": "replaying HighDegreeTable"
+        }
+      ],
+      "scope": "reviewed sources only, relative to local imports",
+      "allowed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "manifest_sha256": "08dafe591c661801853572834faadfd109a80b68a7a9d76564f1c57f514071e1",
+      "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "theorem": "Core14.HighDegree.table_ok",
+      "statement": "Core14.HighDegree.table_ok : Core14.HighDegree.table.all Quick14.good = true",
+      "statement_sha256": "7da31568e6c2a84fd7f2878bfea4b45f13c7b34dc97730ea5ef0e24a18247871",
+      "axioms": [
+        "propext"
+      ],
+      "unexpected_axioms": []
+    },
+    "seconds": 7.818,
+    "indexed": true,
+    "library_id": 930,
+    "reviewed_source_bytes": 1621,
+    "prior_min_bytes": null,
+    "shorter_than_prior": false,
+    "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+  },
+  "TopSmall": {
+    "reviewed_replay": {
+      "verdict": "pass",
+      "modules": [
+        {
+          "name": "TopSmallTable",
+          "sha256": "65fd465832a6c54c729df9fccf78934d54c6416cb2515b294402a6596851a8cb",
+          "replay": "replaying TopSmallTable"
+        }
+      ],
+      "scope": "reviewed sources only, relative to local imports",
+      "allowed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "manifest_sha256": "f05951a9d8d301d51955da4fcd526219a8830952ac78191948e1b3467f6e35d5",
+      "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "theorem": "Core13.TopSmall.table_ok",
+      "statement": "Core13.TopSmall.table_ok : Core13.TopSmall.table.all Quick13.good = true",
+      "statement_sha256": "765cffa9876d7090fa1609a67eec93de1a5e6f40558fba1f4bd537867e45114e",
+      "axioms": [
+        "propext"
+      ],
+      "unexpected_axioms": []
+    },
+    "seconds": 4.725,
+    "indexed": true,
+    "library_id": 931,
+    "reviewed_source_bytes": 282,
+    "prior_min_bytes": null,
+    "shorter_than_prior": false,
+    "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+  }
+}
