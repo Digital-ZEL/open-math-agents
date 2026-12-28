@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Band18Part2",
+        "sha256": "ef109a9aef16738636fd8c7d501cf309e95bc0e2a9ac63506f7e5a5d639c85dc",
+        "replay": "replaying Band18Part2"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "d7bc7fe072a6329ef244a40665b350cdbaca5b9fe0c5ab3bd36ea7185c03a730",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Band18Part2.sharp",
+    "statement": "NumberCube.Band18Part2.sharp (a : ℤ) (lo : 487 ≤ NumberCube.endStart 18 a) (hi : NumberCube.endStart 18 a ≤ 500) :\n  IsLeast (NumberCube.fixedSupport 18 a) 505",
+    "statement_sha256": "3af3609c7ac88c8d0b83277e9612b76ef7fcc46dd497cbafd3fa5f891155dafd",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 149.886,
+  "indexed": true,
+  "library_id": 389,
+  "reviewed_source_bytes": 260954,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

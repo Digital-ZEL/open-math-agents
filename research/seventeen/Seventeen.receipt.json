@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Seventeen",
+        "sha256": "f830ee34220128f0bc2f7e91736ea2d954bcf9fc773d8c01703796f76c7f9454",
+        "replay": "replaying Seventeen"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "f46098429bb0a4162ee07359fe29238983e531ce6748adf45f23fdd987af3067",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.seventeen_all",
+    "statement": "NumberCube.seventeen_all (a : ℤ) : IsLeast (NumberCube.fixedSupport 17 a) (NumberCube.seventeenCost a)",
+    "statement_sha256": "824201233d869007ceca3db9fd9132284d19c58278726845bb3482909cd6c8b0",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 19.569,
+  "indexed": true,
+  "library_id": 438,
+  "reviewed_source_bytes": 9850,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Seventeen8",
+      "sha256": "baaa168a8ddeb7686411337c7af4aa7e01aea589ef36d459144cfd15e7093b38"
+    }
+  ],
+  "theorem": "NumberCube.Seventeen8.attained",
+  "statement_sha256": "ed28c87f6d0670b9e3d677ce3c29af274cc7d1cbcdf89356d4737774aa36c2de"
+}

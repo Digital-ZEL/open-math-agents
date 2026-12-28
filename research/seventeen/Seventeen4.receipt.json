@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Seventeen4",
+        "sha256": "e8da5b4155168981250aac072868ab89c62d955aabb5e5fffefaecf1ef43eff0",
+        "replay": "replaying Seventeen4"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "29e20e06002f4a72013e334ad9138e3c8b41d770eb4cedf93fb1cc301f9d6894",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Seventeen4.attained",
+    "statement": "NumberCube.Seventeen4.attained (a : ℤ) (lo : -382 ≤ NumberCube.endStart 17 a) (hi : NumberCube.endStart 17 a ≤ -366) :\n  (if NumberCube.endStart 17 a ≤ 0 then 433\n    else if NumberCube.endStart 17 a = 224 then 435 else max 434 (482 - NumberCube.allowance 17 a)) ∈\n    NumberCube.fixedSupport 17 a",
+    "statement_sha256": "703fe46d9f9ad8d2693e7a3ae93539579d2727045d3bc0fdc3b5aa05b9d875f7",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 247.057,
+  "indexed": true,
+  "library_id": 373,
+  "reviewed_source_bytes": 270311,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
