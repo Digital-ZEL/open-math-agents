@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Band34Part4",
+        "sha256": "4cdcfaeb44565b8c008d57c023fd8da04d4e0dbca5327e165a43f7010ab9b88e",
+        "replay": "replaying Band34Part4"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "8b4911a6c3da42f593a5127b4dfcb135be28c21b6ef33af0579f572b4784cd8c",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Band34Part4.sharp",
+    "statement": "NumberCube.Band34Part4.sharp (a : ℤ) (h : NumberCube.endStart 34 a ∈ NumberCube.Band34Part4.starts) :\n  IsLeast (NumberCube.fixedSupport 34 a) (NumberCube.correctedFloor 34 a)",
+    "statement_sha256": "8f961d7b7b7b40e591609ef00b4182551f7152c838322a5e3e88ca3d0fa91003",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "dc029926a47d4fbdb34835468b039667703c26f96e9843a65cfbbbd3712f9d29"
+  },
+  "seconds": 289.796,
+  "indexed": true,
+  "library_id": 1035,
+  "reviewed_source_bytes": 386780,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
