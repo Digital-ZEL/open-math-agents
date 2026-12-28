@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "LiveBranch",
+        "sha256": "3a9f53f34a0262ea9c294afb2a7df146b41eeeec4abc895af9474a07d1fb06e6",
+        "replay": "replaying LiveBranch"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "7c21bec2383f3145b676419dbb9ecee7f7b9e42f297640c46ecf3fa205132411",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "LiveBranch.step",
+    "statement": "LiveBranch.step {H : BaseCut.Matrix 13} (peak : RangeTree.Peak H 8 36 54) (r : Fin 13) (m : ℕ) (keys : List ℕ)\n  (moves : PivotRows.Table) (eq : PrefixTree.slice H ↑r = LiveBranch.unpack m)\n  (pass : LiveBranch.check r m keys moves = true) : ∃ v ∈ keys, PrefixTree.slice H (↑r + 1) = LiveBranch.unpack v",
+    "statement_sha256": "2cae91755a1763e22409dcda576fab94b2befabe12e2c8509d6c27d67eaf820d",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 24.387,
+  "indexed": true,
+  "library_id": 1094,
+  "reviewed_source_bytes": 2536,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

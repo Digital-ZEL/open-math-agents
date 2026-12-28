@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "LiveCut",
+      "sha256": "8029072df98efeac18da50433c4ebf18ff092513b1fd8d84a16329a26438a561"
+    }
+  ],
+  "theorem": "LiveCut.bound",
+  "statement_sha256": "ea635d5097b523fdc484bd7b880d486c074fbcf675db94044164202b945cb434"
+}

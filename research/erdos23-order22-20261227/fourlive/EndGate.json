@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Live22",
+      "sha256": "61f04cf8ccea2a4c2122f6f08b6a5235e4e73732313e0d95a07585c8b2aff486"
+    }
+  ],
+  "theorem": "Live22.remaining",
+  "statement_sha256": "6ad7ad6edb981770592f0929b4102ee4bb3e33c3fe1bda2ca336236893bed96c"
+}

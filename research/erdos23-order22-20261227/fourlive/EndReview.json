@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Live22",
+        "sha256": "61f04cf8ccea2a4c2122f6f08b6a5235e4e73732313e0d95a07585c8b2aff486",
+        "replay": "replaying Live22"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "c01f0de7882feee5a3b4c65e08bdb771b4295c087018bf22c9f4facd017767c0",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Live22.remaining",
+    "statement": "Live22.remaining (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (right : BranchCut.Graph 14 → Option Core14.Row)\n  (small : Outside.Ready Live22.covered 0 8 36 54 11 s Finish64.hit)\n  (large : Outside.Ready AllRows.large 0 7 36 56 11 t (TwoBooleans.packed14 right)) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "6ad7ad6edb981770592f0929b4102ee4bb3e33c3fe1bda2ca336236893bed96c",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 160.566,
+  "indexed": true,
+  "library_id": 1103,
+  "reviewed_source_bytes": 3875,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

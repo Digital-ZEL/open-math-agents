@@ -1,0 +1,13 @@
+import LiveBranch
+set_option maxHeartbeats 900000000
+set_option maxRecDepth 120000
+namespace LeafLive1x15
+def packed : List Nat := [155377848760030878829980585621320022507229094014024891976812659912941864667866017221236295361537018108601493106098444300949397208106432289939503083307221251264875302225594210554944313883188048283857712726817312324134860281229941765150133322635606649878850878070929420549957038979202303727137958023103138458178234706732902883060086910113163716641783854254496459828609039993549965995764094364188498147403]
+def rows := packed.map Compact64.unpack
+theorem checked : rows.all Aligned.valid = true := by decide +kernel
+def moves : PivotRows.Table := []
+theorem walked : LiveBranch.check 12 47853302990573353035 (rows.map Prod.fst) moves = true := by decide +kernel
+theorem sound (H : BaseCut.Matrix 13) (peak : RangeTree.Peak H 8 36 54)
+    (eq : PrefixTree.slice H 12 = LiveBranch.unpack 47853302990573353035) : LiveBranch.Valid H := by
+  exact LiveBranch.finish peak rows checked (LiveBranch.step peak 12 47853302990573353035 _ moves eq walked)
+end LeafLive1x15

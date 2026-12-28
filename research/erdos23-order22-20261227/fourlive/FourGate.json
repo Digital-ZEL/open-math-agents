@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "FourLive",
+      "sha256": "3d01b69c3dcc1be8acd0acb3a4a48f3ecb53857d9b56aacd3bcf65cf3368113d"
+    }
+  ],
+  "theorem": "FourLive.sound",
+  "statement_sha256": "23b6b5e19f218d874a6b4747a5b18f6d2721dab8b58336fa64cfcbee30c06fe6"
+}

@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "FourLive",
+        "sha256": "3d01b69c3dcc1be8acd0acb3a4a48f3ecb53857d9b56aacd3bcf65cf3368113d",
+        "replay": "replaying FourLive"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "e97591198062be71df4b2b544b14875f39940e0ee425267d17e545826e4c3ef4",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "FourLive.sound",
+    "statement": "FourLive.sound (H : BaseCut.Matrix 13) (peak : RangeTree.Peak H 8 36 54) (v : ℕ) (h : v ∈ FourLive.roots)\n  (he : PrefixTree.slice H 11 = LiveBranch.unpack v) : LiveBranch.Valid H",
+    "statement_sha256": "23b6b5e19f218d874a6b4747a5b18f6d2721dab8b58336fa64cfcbee30c06fe6",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 18.267,
+  "indexed": true,
+  "library_id": 1097,
+  "reviewed_source_bytes": 729,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
