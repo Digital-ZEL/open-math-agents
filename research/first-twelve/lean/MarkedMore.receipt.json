@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "MarkedMore",
+        "sha256": "ef67d7b8a870623634518a69b9d3723cdafaffd8689d4657c300cf6332aaab27",
+        "replay": "replaying MarkedMore"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "d9676a08143a34183a905112c90b04a1ba29016f7815b1ed1d9d6ea3d81d655a",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.MarkedLines.firstTwelve",
+    "statement": "NumberCube.MarkedLines.firstTwelve (j t q : ℕ) (hj : j ≤ 5) (ht : 1 ≤ t) (hu : t ≤ 12) :\n  NumberCube.MarkedLines.Labeled j q t",
+    "statement_sha256": "e103a9d27981e11caf35588f84bd58f106a1fa33a3a6350fc6e0921194dbda54",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "c5b4ff5d8565c99ce295342e0aaa622de1a1f681fb4e5d4ab1fc3285cb60dd06"
+  },
+  "seconds": 10.403,
+  "indexed": true,
+  "library_id": 1546,
+  "reviewed_source_bytes": 14816,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

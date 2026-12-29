@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "IntervalSamples",
+        "sha256": "81b60ec18641358b2b7fc96bcc317958def465697497e6f867d060e0a39e293e",
+        "replay": "replaying IntervalSamples"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "31993091467790c5f5f1da24fe5d4f8d3e17d306a7ce4ada62be25855a8ba296",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.IntervalSamples.sharp",
+    "statement": "NumberCube.IntervalSamples.sharp (n s a : ℕ) [NeZero n] [NeZero s] (D : NumberCube.Sparse.Data) (d : ℕ) (hn : 3 ≤ n)\n  (bound : s = NumberCube.correctedFloor n ↑a) (h : NumberCube.IntervalSamples.check n s a D d = true) :\n  IsLeast (NumberCube.fixedSupport n ↑a) (NumberCube.correctedFloor n ↑a)",
+    "statement_sha256": "60f36ec621b63458562b98b6fe5beb8e534221f3620bfceafc2bf3ddd6288bf1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "85c87719cba85f7dd98523f4f9662a162fb403e1d89ab7ddc30f9a57fb8d2f94"
+  },
+  "seconds": 9.484,
+  "indexed": true,
+  "library_id": 1159,
+  "reviewed_source_bytes": 3572,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
