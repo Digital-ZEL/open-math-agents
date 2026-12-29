@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "OddStrip",
+      "sha256": "3a4356c5f94f407fb47b6b57c2694a9723356d41c937556ec69e06374bff05d7"
+    }
+  ],
+  "theorem": "NumberCube.SignedCore.stripRange",
+  "statement_sha256": "d0d4ad7efb2612f6a330eeda8fd25e13105d08c2e337fb2b3ddcb6f9963a2924"
+}

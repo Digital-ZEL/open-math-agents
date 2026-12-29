@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "OddPatterns",
+        "sha256": "d5f3c36a70f484722b681725d77c2a2fc02c9f613960e4122e77f27e3b2460c9",
+        "replay": "replaying OddPatterns"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "92a9438373fa8960e4043b5fdde3a47072b2eb90ff91773c87bea41f8cca9d51",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.SignedCore.smallCases",
+    "statement": "NumberCube.SignedCore.smallCases (j m : ℕ) (hj : j ≤ 5) (hr : NumberCube.SignedCore.residual m) (q : ℕ) :\n  NumberCube.SignedCore.Labeled j q m",
+    "statement_sha256": "c3ee856ca2dacafc079275eb2deeff39861ba994996398a3a8f195b1893b8156",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "7d416dcbb26b2ea0b073eee050caf169df738b8377f740a00bcb6401a27bd521"
+  },
+  "seconds": 34.351,
+  "indexed": true,
+  "library_id": 1405,
+  "reviewed_source_bytes": 110941,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

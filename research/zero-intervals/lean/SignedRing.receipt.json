@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "SignedRing",
+        "sha256": "0b2de52e2bdc341752ffec1691531d24f99e6c7c6c872709045c384be0f0ac0d",
+        "replay": "replaying SignedRing"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "d39e10da2dd2b9a2d797585f9fb62810449816b5662664f66585a0b56321273e",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.SignedCore.signedRing",
+    "statement": "NumberCube.SignedCore.signedRing {n : ℕ} {I A : Type} [Fintype I] [Fintype A] (ha : Fintype.card A = n)\n  (hi : Fintype.card I = 3 * n ^ 2 / 2) (v : I → NumberCube.Geometry.Pt A) (next : I → I) (hn : ∀ (i : I), next i ≠ i)\n  (hg : NumberCube.Geometry.IsRing v next) (hz : ∃ d a c, ∀ (i : I), NumberCube.Geometry.pr d (v i) ≠ (a, c))\n  (w : I → ℤ) (a : ℤ) (hw : ∀ (k : ℤ), a ≤ k → k < a + 3 * ↑n ^ 2 → k ≠ 0 → ∃ i, w i = k ∨ w i + w (next i) = k) :\n  IsLeast (NumberCube.fixedSupport n a) (3 * n ^ 2 / 2)",
+    "statement_sha256": "37b82a7f4b42e937d50c678cf4831662b88a4105292500bf323c12a7b74919a0",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "55fc9a36a36629b64162d7dde41c7ff11fa5e68d580b1cd6f2050d27a3953a91"
+  },
+  "seconds": 7.907,
+  "indexed": true,
+  "library_id": 1400,
+  "reviewed_source_bytes": 5023,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

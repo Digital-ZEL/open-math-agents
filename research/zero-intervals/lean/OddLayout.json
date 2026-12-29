@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "OddLayout",
+      "sha256": "e1d217d34717dd6ae4346f25613d533c3741b110c6e0298ff93784c8b65dbcf7"
+    }
+  ],
+  "theorem": "NumberCube.Geometry.Middle.place",
+  "statement_sha256": "3456fa30e4ebc1c870186507ad366ee83ab78fd132d18e2c9263e8958e92b124"
+}
