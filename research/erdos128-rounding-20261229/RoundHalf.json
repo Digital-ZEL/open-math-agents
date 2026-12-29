@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "RoundHalf",
+      "sha256": "288aa0b363a4304466a703fe67e5f22d1d7042ad413e388fe9f7e225198db7b6"
+    }
+  ],
+  "theorem": "SparseHalf.rounding",
+  "statement_sha256": "355cd6a6630c19b55f4d0a000c3f617cd4c48c52388c74c1c8c7844024771964"
+}
