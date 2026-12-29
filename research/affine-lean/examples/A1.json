@@ -1,0 +1,31 @@
+{
+  "parameters": 1,
+  "left": [
+    {
+      "first": [
+        -3,
+        2
+      ],
+      "count": [
+        0,
+        3
+      ],
+      "step": -5,
+      "multiplicity": 3
+    }
+  ],
+  "right": [
+    {
+      "first": [
+        2,
+        -13
+      ],
+      "count": [
+        0,
+        3
+      ],
+      "step": 5,
+      "multiplicity": 3
+    }
+  ]
+}
