@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "High54",
+        "sha256": "8ccf0b1f529da53ad2d390f3b73b2f2a04b6536b83c66665072b6fa8f53808ed",
+        "replay": "replaying High54"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "1591fdeeeb66f4887066a6b413e3aea1a39b33bfbcdd2dc97aa90a603c8064ff",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Half.scaled_High54",
+    "statement": "NumberCube.Half.scaled_High54 (k q h : ℕ) (a b : ℤ) (hq : 25 ≤ q) (size : k * k = q * (2 * h + 1)) (lo : -54 ≤ b)\n  (hi : b ≤ -54) (start : NumberCube.endStart (k * 2) a = (2 * ↑h + 1) * (3 * ↑q + b) - ↑h) :\n  IsLeast (NumberCube.fixedSupport (k * 2) a) (6 * k ^ 2)",
+    "statement_sha256": "c3557616a13939516feb39d33e3d35d18253182ba0e90a847dd245f3716c3af7",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 32.755,
+  "indexed": true,
+  "library_id": 1711,
+  "reviewed_source_bytes": 102445,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

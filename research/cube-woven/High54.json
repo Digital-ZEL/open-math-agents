@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "High54",
+      "sha256": "8ccf0b1f529da53ad2d390f3b73b2f2a04b6536b83c66665072b6fa8f53808ed"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_High54",
+  "statement_sha256": "c3557616a13939516feb39d33e3d35d18253182ba0e90a847dd245f3716c3af7"
+}
