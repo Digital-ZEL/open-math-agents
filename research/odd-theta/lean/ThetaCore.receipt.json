@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "ThetaCore",
+        "sha256": "27e62ef33bd840c2350f455b684f2f888563b641950bd261441c5e2c0c12b372",
+        "replay": "replaying ThetaCore"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "806d2092f8107c9524dacd99e4c2c8e2e1a18e0c1e2643f8b65b353104b98632",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Theta.placed",
+    "statement": "NumberCube.Theta.placed (q t : Int) (hq : 0 ≤ q) (ht : 1 ≤ t) (h : t ≤ 3 * q + 25) : NumberCube.Theta.Placed q t",
+    "statement_sha256": "1d92a0b725232695a4214b09696c3dc11bc363489c47ee807a986df9fa2ea4de",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "a4e4bb6ff0fb2a99647f191f8c1cba17ce62058f68dd0ccdb22ecc5dba2dfb10"
+  },
+  "seconds": 5.233,
+  "indexed": true,
+  "library_id": 1693,
+  "reviewed_source_bytes": 2823,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

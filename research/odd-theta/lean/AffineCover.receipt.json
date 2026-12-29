@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "AffineCover",
+        "sha256": "0f34e07d09eb6e51c0aca999446bb4316f6a76e6ff1d72a3fd438ef8e64eb61e",
+        "replay": "replaying AffineCover"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "bf42c610153af929cb1d2a6009f6e0c78fca2f5c4a56785f0a7d036f01ce4736",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.AffineCover.sound",
+    "statement": "NumberCube.AffineCover.sound {S : NumberCube.AffineCover.System} {first last : NumberCube.AffineCover.Form}\n  {steps : List NumberCube.AffineCover.Tile} (ok : NumberCube.AffineCover.check S last first steps = true) {u v z : Int}\n  (lo : first.val u v ≤ z) (hi : z < last.val u v) : NumberCube.AffineCover.Hit S u v z",
+    "statement_sha256": "fcbd471ba622942ebf52cbfb35adf90b09f50eba63c0a0fdc41a55acc84ae538",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "a51dd62f1e8135734b5b065416c63282f9dcb325c167a56e433519fd5281ee78"
+  },
+  "seconds": 4.783,
+  "indexed": true,
+  "library_id": 1689,
+  "reviewed_source_bytes": 4750,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "ThetaFrames",
+        "sha256": "bb0614c909531e4d451f84551303378190e7bc9ea8304184717b3c3b812eae28",
+        "replay": "replaying ThetaFrames"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "a5f889287030845a9c32fa1333cc4cf377cac65224b1a7638ddafba7f7b29937",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Geometry.ThetaFrames.tiles",
+    "statement": "NumberCube.Geometry.ThetaFrames.tiles :\n  NumberCube.Geometry.ThetaFrames.Frame 12 5 66 ∧\n    NumberCube.Geometry.ThetaFrames.Frame 12 7 78 ∧\n      NumberCube.Geometry.ThetaFrames.Frame 16 5 104 ∧\n        NumberCube.Geometry.ThetaFrames.Frame 18 5 126 ∧\n          NumberCube.Geometry.ThetaFrames.Frame 20 5 150 ∧\n            NumberCube.Geometry.ThetaFrames.Frame 22 5 176 ∧\n              NumberCube.Geometry.ThetaFrames.Frame 26 5 234 ∧\n                NumberCube.Geometry.ThetaFrames.Frame 24 5 204 ∧\n                  NumberCube.Geometry.ThetaFrames.Frame 30 5 300 ∧\n                    NumberCube.Geometry.ThetaFrames.Frame 12 9 90 ∧\n                      NumberCube.Geometry.ThetaFrames.Frame 12 11 102 ∧\n                        NumberCube.Geometry.ThetaFrames.Frame 16 1 72 ∧ NumberCube.Geometry.ThetaFrames.Frame 16 7 120",
+    "statement_sha256": "b3691353711b1e849a33273af1f053a7c2bb204b7d8ce341a5abf1dd93cf4fd0",
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "1b023bd1a9b543c446b735d45e972eae55dd27ad7411e281a9e4c87eaa8f8afc"
+  },
+  "seconds": 35.253,
+  "indexed": true,
+  "library_id": 1694,
+  "reviewed_source_bytes": 181758,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

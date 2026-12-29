@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Decisive",
+        "sha256": "f30a917ce5bb00da925b3ae216451d6e3b66cf51964eb538b9af6704ce1bc6fe",
+        "replay": "replaying Decisive"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "166e4ef9a36df811873a791f2e7694aded8e5392972f1c8269887f15fcc12f39",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "AffineIdentity.decisive",
+    "statement": "AffineIdentity.decisive {α : Type} (R : List (AffineIdentity.Row α)) (D : List ℤ) (s : α) (pos : ∀ d ∈ D, 0 < d)\n  (incl : ∀ p ∈ R, p.step ∈ D) (sep : AffineIdentity.Separates R D s) :\n  (∀ (f : ℤ → ℤ), AffineIdentity.value R s f = 0) ↔ ∀ (x : α) (f : ℤ → ℤ), AffineIdentity.value R x f = 0",
+    "statement_sha256": "b87fcbb89f3f6ed6a87e1a068730397038f5c15a71cd034b39a39cd26574c0f8",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "4b37a2635e9441def5f1ec9f051ff87a1212c20586eed7ede3ad0e7042106bb0"
+  },
+  "seconds": 6.695,
+  "indexed": true,
+  "library_id": 1691,
+  "reviewed_source_bytes": 5833,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

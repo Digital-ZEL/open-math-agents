@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "RadixTest",
+      "sha256": "760f5467f7c7a4de85b58243ac2e0bde312021140d3e7ba73cf7efd2abff6aac"
+    }
+  ],
+  "theorem": "AffineIdentity.radix",
+  "statement_sha256": "57f3b5631e864ef7da01e52db94b3a6187156b22396ea09989e7df8631dc3eb6"
+}

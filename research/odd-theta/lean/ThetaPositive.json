@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ThetaPositive",
+      "sha256": "2658f351bc2c82710720227361b82ac7b387b6c608e67887768981aabec0202b"
+    }
+  ],
+  "theorem": "NumberCube.Theta.positiveCoverage",
+  "statement_sha256": "2cbb394e457f8b8ff53134e95649980a244a7e54d15397555687112084e27c35"
+}

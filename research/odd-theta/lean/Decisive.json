@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Decisive",
+      "sha256": "f30a917ce5bb00da925b3ae216451d6e3b66cf51964eb538b9af6704ce1bc6fe"
+    }
+  ],
+  "theorem": "AffineIdentity.decisive",
+  "statement_sha256": "b87fcbb89f3f6ed6a87e1a068730397038f5c15a71cd034b39a39cd26574c0f8"
+}

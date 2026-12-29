@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ProgressionEnergy",
+      "sha256": "ef7d75f40baa8ccfd78f107f5ca1dafe1f6f196d3dbc3881f85758729271542a"
+    }
+  ],
+  "theorem": "AffineIdentity.energy_test",
+  "statement_sha256": "dcd272ca7fd4ff246d290f54ee2809bbf092b883017b6b840065753be07c8801"
+}
