@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "DistinctShifts",
+      "sha256": "e972127f7b2d022b223dc21a3e57df1112f50f1b350246ffe896eb3e9b713875"
+    }
+  ],
+  "theorem": "DistinctShifts.window",
+  "statement_sha256": "f61fbf249577be5082bdc64fd69eaac2565e370ef609fb04bc15c3ac2c359d6f"
+}

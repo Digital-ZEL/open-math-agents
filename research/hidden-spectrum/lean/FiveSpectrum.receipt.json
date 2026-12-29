@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "FiveSpectrum",
+        "sha256": "9926be747095742c32d9cb3447ce16dfe92996df5bd1e1c1a6efdcfea208649c",
+        "replay": "replaying FiveSpectrum"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "2e7d65606d215b95a2c513e4e0c78325fdac6766f09501c1c5e64f6d9bfa3e3e",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.FiveSpectrum.complete",
+    "statement": "NumberCube.FiveSpectrum.complete (a : ℤ) (c : ℕ) (y : ℤ) (ha : 22 ≤ a) (hb : a ≤ 25) :\n  NumberCube.FiveCheck.Realized a c y ↔ NumberCube.FiveSpectrum.Allowed a c y",
+    "statement_sha256": "508c831320618db14e3592bd83d4c7e53b171e84bda2437e2d78c8149cf4c831",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "7ef2ed7d2e0b768ca3ea6045b1112f1d9a9c6be0bb5673e75dfe0c3b19f09501"
+  },
+  "seconds": 109.99,
+  "indexed": true,
+  "library_id": 1676,
+  "reviewed_source_bytes": 245919,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

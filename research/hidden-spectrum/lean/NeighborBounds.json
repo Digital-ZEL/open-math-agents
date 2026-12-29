@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "NeighborBounds",
+      "sha256": "b647d0f3d0be99747cfa9fc445195773fe0f886ef13ababab7cd4ca4234b8f0e"
+    }
+  ],
+  "theorem": "NumberCube.NeighborBounds.byOverlap",
+  "statement_sha256": "c30e5a053ae1ccc722390881e8d231d7b989a033e61c377a1b128f72f458ebea"
+}

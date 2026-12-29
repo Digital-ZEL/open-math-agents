@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "FiveSpectrum",
+      "sha256": "9926be747095742c32d9cb3447ce16dfe92996df5bd1e1c1a6efdcfea208649c"
+    }
+  ],
+  "theorem": "NumberCube.FiveSpectrum.complete",
+  "statement_sha256": "508c831320618db14e3592bd83d4c7e53b171e84bda2437e2d78c8149cf4c831"
+}

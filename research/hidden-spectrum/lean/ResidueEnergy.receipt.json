@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "ResidueEnergy",
+        "sha256": "708e4fef425c3078fb289dc73692c8c3ddfddc508e99f4db4986ef90b991133c",
+        "replay": "replaying ResidueEnergy"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "0e4b3c7900f291b6125e1347568d2b77346d5762f77748c51ed0e475c27b5267",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "DistinctShifts.modular",
+    "statement": "DistinctShifts.modular (A U : Finset ℤ) (a g h : ℤ) (f : ℤ → ℤ) (hg : 0 < g) (sub : U ⊆ A) (low : ∀ b ∈ A, a ≤ b)\n  (lo : ∀ b ∈ U, a ≤ f b) (inj : Set.InjOn f ↑U) (fresh : ∀ b ∈ U, f b ∉ A)\n  (same : ∀ b ∈ U, (f b - a) % g = (b - a) % g) :\n  have k := ↑A.card;\n  have r := ↑U.card;\n  k * (2 * a + k - 1) + g * ((2 * h + 1) * r - g * (h * (h + 1))) ≤ 2 * ∑ b ∈ A, b + ∑ b ∈ U, (f b - b)",
+    "statement_sha256": "237c3ecde170461eaefee5cc296e027633f306a91fa579f98e1072781aae078d",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "7dc26892681b1d2b5133707b14ed60eb7ae2ae7f9d91ffef9f4ec5b9478dedf3"
+  },
+  "seconds": 8.799,
+  "indexed": true,
+  "library_id": 1678,
+  "reviewed_source_bytes": 6885,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

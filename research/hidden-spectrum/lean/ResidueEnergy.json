@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ResidueEnergy",
+      "sha256": "708e4fef425c3078fb289dc73692c8c3ddfddc508e99f4db4986ef90b991133c"
+    }
+  ],
+  "theorem": "DistinctShifts.modular",
+  "statement_sha256": "237c3ecde170461eaefee5cc296e027633f306a91fa579f98e1072781aae078d"
+}
