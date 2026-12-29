@@ -26,6 +26,6 @@ export -f check_module
 check_module MergeKeys
 check_module MergeControls
 for group in SixteenLeaf SixteenRoot; do
- printf '%s\n' "$group"*.lean | xargs -P "${JOBS:-2}" -n1 bash -ec 'check_module "$1"' _
+ printf '%s\n' "$group"[0-9]*.lean | xargs -P "${JOBS:-2}" -n1 bash -ec 'check_module "$1"' _
 done
 for m in VolumeFour SixteenRoots FreshGroups SixteenCount SixteenCut Sixteen22; do check_module "$m"; done

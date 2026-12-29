@@ -25,6 +25,6 @@ export -f check_module
 check_module KeyGroups
 check_module GroupControls
 for group in TwelveLeaf TwelveRoot; do
- printf '%s\n' "$group"*.lean | xargs -P "${JOBS:-2}" -n1 bash -ec 'check_module "$1"' _
+ printf '%s\n' "$group"[0-9]*.lean | xargs -P "${JOBS:-2}" -n1 bash -ec 'check_module "$1"' _
 done
 for m in NextFour TwelveRoots KeyBundle KeyCount KeyCensus TwelveCut Twelve22; do check_module "$m"; done
