@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "TwoRows",
+      "sha256": "e85239d8339d8facf62373c6ee4be43899681c381e1eea4dbc358a8dcd0a9dc8"
+    }
+  ],
+  "theorem": "NumberCube.TwoRows.coverage",
+  "statement_sha256": "fcfbf24af7dd44dd0dc551c085831a272731b747211a48ab3874a825bb83f5a7"
+}
