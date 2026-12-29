@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Band45At1538",
+        "sha256": "eb2fce3c2152c635af9f8437ccefeaf3428589580832f5f16d5752dc77477271",
+        "replay": "replaying Band45At1538"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "1fa38dbf2d817974c7fe7de883837571279dd694a93659adb2aaf0db22dd4b3b",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Band45At1538.sharp",
+    "statement": "NumberCube.Band45At1538.sharp : IsLeast (NumberCube.fixedSupport 45 1538) (NumberCube.correctedFloor 45 1538)",
+    "statement_sha256": "c8b44f5808a9dc2f961690a8eba4f8a402c1e8057f07d17056b4230f439ad217",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "296ba457e831f60cdedcb67363ed060dd19458e22a90d3e48ff6c8ab7b41df46"
+  },
+  "seconds": 21.472,
+  "indexed": true,
+  "library_id": 1177,
+  "reviewed_source_bytes": 119992,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
