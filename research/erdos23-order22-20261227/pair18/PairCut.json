@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "PairCut",
+      "sha256": "c6f8cf3e98239d82f2c0ff7702a30e98cff061f439b8883a8e1aed636efac825"
+    }
+  ],
+  "theorem": "PairReduction.checked",
+  "statement_sha256": "0807b3fba4d732a4f8c03e3853ccda58eb6a82544ead218c26d37f30e1aef152"
+}
