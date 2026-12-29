@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "CypressUnion",
+        "sha256": "d0ea3650f8f55624d9e3d7db63c016b955aaed9a0ad428db472fda7c5bd74280",
+        "replay": "replaying CypressUnion"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "cc34ce83ef3d2cecf7c563488cf72e118418b06460d6b0ed4c21236333997c7e",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "CypressUnion.exclusions",
+    "statement": "CypressUnion.exclusions :\n  CypressMasks.masks.length = 144 ∧\n    CypressUnion.excluded.length = 4399 ∧\n      CypressUnion.excluded.Nodup ∧\n        ∀ P ∈ CypressUnion.excluded, ¬∃ H, RangeTree.Peak H 8 36 54 ∧ PrefixTree.slice H 11 = P",
+    "statement_sha256": "2b61f3d45f0b9d9db0a9d63d972e8ef1dc04c7e29407f2fe765ba916ddcfc6fe",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 326.831,
+  "indexed": true,
+  "library_id": 1569,
+  "reviewed_source_bytes": 10952,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

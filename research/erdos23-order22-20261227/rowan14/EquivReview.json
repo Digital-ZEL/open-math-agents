@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "PoolWalk",
+        "sha256": "a7075b32f3f071fd7698a5bdb763183912f29be5403978d20755c8fce2890079",
+        "replay": "replaying PoolWalk"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "efaa970bb3dada7813f7476a398997dbdd6ba4afba353864d7516d3821fef477",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "PoolWalk.equivalent",
+    "statement": "PoolWalk.equivalent {n : ℕ} (skip : List (PrefixTree.Edges n)) (z : Fin n) (a lo hi k : ℕ) (s : Adaptive.Hints n)\n  (alt : BranchCut.Graph n → Bool) :\n  PoolWalk.Ready skip z a lo hi k s alt ↔ ∃ pick, DuoWalk.Ready pick skip z a lo hi k s alt",
+    "statement_sha256": "e4f0c431e9e78208e0f1bc2632416f28956e7ed5cc2b853941d0c1462ccc4f2c",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 290.22,
+  "indexed": true,
+  "library_id": 1566,
+  "reviewed_source_bytes": 2293,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "CypressCoverage",
+      "sha256": "9214f9a71e26084be41b1da535eeb158cb5ef7d52ebd1f9c61aab8f57d65cc2b"
+    }
+  ],
+  "theorem": "CypressCoverage.coverage",
+  "statement_sha256": "530a4876eba976bdaaf8368eeccf42b05a794edbbf465813025391ecd91be9ad"
+}

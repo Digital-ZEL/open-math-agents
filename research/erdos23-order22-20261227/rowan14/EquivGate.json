@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "PoolWalk",
+      "sha256": "a7075b32f3f071fd7698a5bdb763183912f29be5403978d20755c8fce2890079"
+    }
+  ],
+  "theorem": "PoolWalk.equivalent",
+  "statement_sha256": "e4f0c431e9e78208e0f1bc2632416f28956e7ed5cc2b853941d0c1462ccc4f2c"
+}

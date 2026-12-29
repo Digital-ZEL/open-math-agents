@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "PoolLinks",
+      "sha256": "51c72bdec6a3199c6ac7fa8ac610ded0c801b556e92f913533cc0c592c1f45f5"
+    }
+  ],
+  "theorem": "PoolLinks.complete",
+  "statement_sha256": "29032309f778ca67d32e91e8fb9c9852df3f19a87d34a267f2e5df3f9d28d45a"
+}

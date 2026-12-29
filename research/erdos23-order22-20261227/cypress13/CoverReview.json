@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "CypressCoverage",
+        "sha256": "9214f9a71e26084be41b1da535eeb158cb5ef7d52ebd1f9c61aab8f57d65cc2b",
+        "replay": "replaying CypressCoverage"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "a20cc05f1b43b24012fa6a4bd17595ea75314db3a753e4340c84e7ffb233b26e",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "CypressCoverage.coverage",
+    "statement": "CypressCoverage.coverage :\n  CypressCoverage.covered.length = 4463 ∧\n    CypressCoverage.covered.Nodup ∧\n      ∀ P ∈ CypressCoverage.covered,\n        ∀ (H : BaseCut.Matrix 13), RangeTree.Peak H 8 36 54 → PrefixTree.slice H 11 = P → TwoTrees.Row13 H",
+    "statement_sha256": "530a4876eba976bdaaf8368eeccf42b05a794edbbf465813025391ecd91be9ad",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 626.044,
+  "indexed": true,
+  "library_id": 1577,
+  "reviewed_source_bytes": 1681,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

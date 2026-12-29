@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "RowanRows",
+        "sha256": "cbede831953e686ed1b9dbb569776c4cf43456b734e0cdb6e24a53d83b7b5265",
+        "replay": "replaying RowanRows"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "636b74129382688116f7987170c7d3f83599bb882fd52b64877414ee819b7adf",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "RowanRows.remaining",
+    "statement": "RowanRows.remaining (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (left : Finset (PrefixTree.Edges 13))\n  (right : Finset (PrefixTree.Edges 14))\n  (cover13 : PoolLeaves.Represents (PoolLeaves.frontier CypressCoverage.covered 0 8 36 54 11 s) left)\n  (cover14 : PoolLeaves.Represents (PoolLeaves.frontier RowanUnion.large 0 7 36 56 11 t) right)\n  (small : PoolTable.Solved 8 Finish64.hit left) (large : PoolTable.Local14 right) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "611a74b59b8792ef1970aaf9a65ee29fc1ddcfa4094c7510a79774b10f387e0c",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 518.519,
+  "indexed": true,
+  "library_id": 1582,
+  "reviewed_source_bytes": 810,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

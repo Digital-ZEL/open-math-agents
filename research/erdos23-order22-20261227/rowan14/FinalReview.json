@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Rowan22",
+        "sha256": "df279dc37831d0b98afaf5fc4b38b1ec574e2a46b68fc7864abff44a5f8ca789",
+        "replay": "replaying Rowan22"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "5306ea64030755aba2ac7bf1b3206efa8b0eafee468a46b533fc4efb320806d1",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Rowan22.remaining",
+    "statement": "Rowan22.remaining (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (right : BranchCut.Graph 14 → Option Core14.Row)\n  (small : PoolWalk.Ready CypressCoverage.covered 0 8 36 54 11 s Finish64.hit)\n  (large : PoolWalk.Ready RowanUnion.large 0 7 36 56 11 t (TwoBooleans.packed14 right)) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "c931aefee8946ef803dbf76a1cb5d647970e3e2b2fda23504624ab2f1280edde",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 548.321,
+  "indexed": true,
+  "library_id": 1580,
+  "reviewed_source_bytes": 2933,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

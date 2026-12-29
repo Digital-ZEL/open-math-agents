@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "PoolLinks",
+        "sha256": "51c72bdec6a3199c6ac7fa8ac610ded0c801b556e92f913533cc0c592c1f45f5",
+        "replay": "replaying PoolLinks"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "dafce6063dc12b568ee0e95b8a6af54645e7da6bffe2875b599af509dfdf1b42",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "PoolLinks.complete",
+    "statement": "PoolLinks.complete {n : ℕ} (skip : List (PrefixTree.Edges n)) (z : Fin n) (a lo hi k : ℕ) (s : Adaptive.Hints n)\n  (reps : Finset (PrefixTree.Edges n)) :\n  PoolLeaves.Represents (PoolLeaves.frontier skip z a lo hi k s) reps ↔\n    ∃ link, PoolLinks.check skip z a lo hi k s reps link = true",
+    "statement_sha256": "29032309f778ca67d32e91e8fb9c9852df3f19a87d34a267f2e5df3f9d28d45a",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 291.449,
+  "indexed": true,
+  "library_id": 1568,
+  "reviewed_source_bytes": 2473,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

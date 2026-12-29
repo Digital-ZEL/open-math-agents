@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "RowanRows",
+      "sha256": "cbede831953e686ed1b9dbb569776c4cf43456b734e0cdb6e24a53d83b7b5265"
+    }
+  ],
+  "theorem": "RowanRows.remaining",
+  "statement_sha256": "611a74b59b8792ef1970aaf9a65ee29fc1ddcfa4094c7510a79774b10f387e0c"
+}

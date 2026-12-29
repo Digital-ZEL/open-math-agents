@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "RowanCheck",
+      "sha256": "9b7a4d2159058d0acf78c2c6a05e4d2cb311d6c56e7b29e5ddae764b04895500"
+    }
+  ],
+  "theorem": "RowanCheck.checked",
+  "statement_sha256": "9205e97b34958cd72f8f3968d56ce26465a26932574589c8471e6e5b4a4caae8"
+}

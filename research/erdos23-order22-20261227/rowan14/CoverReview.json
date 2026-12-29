@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "RowanCoverage",
+        "sha256": "2c405fb3aae974bdf9b88106601e86444b044915c1f7f1932e0dcb70d30fc5a9",
+        "replay": "replaying RowanCoverage"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "540d317a180725681b3bd0019e5b4a9b51846a6526193d59d648015ece562aff",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "RowanCoverage.coverage",
+    "statement": "RowanCoverage.coverage :\n  CypressCoverage.covered.length = 4463 ∧\n    CypressCoverage.covered.Nodup ∧\n      RowanUnion.large.length = 1728 ∧\n        RowanUnion.large.Nodup ∧\n          (∀ P ∈ CypressCoverage.covered,\n              ∀ (H : BaseCut.Matrix 13), RangeTree.Peak H 8 36 54 → PrefixTree.slice H 11 = P → TwoTrees.Row13 H) ∧\n            ∀ P ∈ RowanUnion.large, ¬∃ H, RangeTree.Peak H 7 36 56 ∧ PrefixTree.slice H 11 = P",
+    "statement_sha256": "a3b128975ae663c316c29e376c28c1f4819c2ab7da1733acb00f61ba623140fa",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 558.885,
+  "indexed": true,
+  "library_id": 1581,
+  "reviewed_source_bytes": 821,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

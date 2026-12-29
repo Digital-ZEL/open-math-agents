@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "PoolTable",
+      "sha256": "e2c072220bfff9f2f8f49a529f2d09dc44c46d87e36756cb98a481e8e0a63be3"
+    }
+  ],
+  "theorem": "PoolTable.lookup",
+  "statement_sha256": "1792d3b7482f248e8b49e91d444702dfff1500996c6b8f4d673f196c1642efb0"
+}

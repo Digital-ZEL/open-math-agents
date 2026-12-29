@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "PoolTable",
+        "sha256": "e2c072220bfff9f2f8f49a529f2d09dc44c46d87e36756cb98a481e8e0a63be3",
+        "replay": "replaying PoolTable"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "5600e98dacb04e85d90ae1a672004d7560cd10ce22ae67ba5ee6d6d5b614686a",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "PoolTable.lookup",
+    "statement": "PoolTable.lookup (reps : Finset (PrefixTree.Edges 14)) :\n  PoolTable.Local14 reps ↔ ∃ right, PoolTable.Solved 7 (TwoBooleans.packed14 right) reps",
+    "statement_sha256": "1792d3b7482f248e8b49e91d444702dfff1500996c6b8f4d673f196c1642efb0",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 508.152,
+  "indexed": true,
+  "library_id": 1570,
+  "reviewed_source_bytes": 1949,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Rowan22",
+      "sha256": "df279dc37831d0b98afaf5fc4b38b1ec574e2a46b68fc7864abff44a5f8ca789"
+    }
+  ],
+  "theorem": "Rowan22.remaining",
+  "statement_sha256": "c931aefee8946ef803dbf76a1cb5d647970e3e2b2fda23504624ab2f1280edde"
+}

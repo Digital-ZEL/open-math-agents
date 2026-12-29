@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "PoolLeaves",
+      "sha256": "759563e2df74d94cd8a1e540a40f69fade6da42362a36603b5e047e479e09662"
+    }
+  ],
+  "theorem": "PoolLeaves.representatives",
+  "statement_sha256": "e1ffd04db8926961836030c51e199e047ecba3e94e70008f2f69ba70c1272267"
+}

@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "PoolLeaves",
+        "sha256": "759563e2df74d94cd8a1e540a40f69fade6da42362a36603b5e047e479e09662",
+        "replay": "replaying PoolLeaves"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "93ac90e03339cdedbba121325e4314d07acbd3cb26421405faeb2b168e3059fe",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "PoolLeaves.representatives",
+    "statement": "PoolLeaves.representatives {n : ℕ} (skip : List (PrefixTree.Edges n)) (z : Fin n) (a lo hi k : ℕ) (s : Adaptive.Hints n)\n  (alt : BranchCut.Graph n → Bool) (reps : Finset (PrefixTree.Edges n))\n  (inside : reps ⊆ PoolLeaves.frontier skip z a lo hi k s)\n  (cover : PoolLeaves.Represents (PoolLeaves.frontier skip z a lo hi k s) reps) :\n  PoolWalk.Ready skip z a lo hi k s alt ↔ ∀ F ∈ reps, ∃ u, ProofLeaves.accept alt a F u = true",
+    "statement_sha256": "e1ffd04db8926961836030c51e199e047ecba3e94e70008f2f69ba70c1272267",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 286.996,
+  "indexed": true,
+  "library_id": 1567,
+  "reviewed_source_bytes": 3841,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

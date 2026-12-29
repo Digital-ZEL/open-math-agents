@@ -1,0 +1,17 @@
+{
+  "added": 144,
+  "audit": {
+    "descent": 991,
+    "eligible": 15058,
+    "empty": 1135,
+    "improved": 2532,
+    "level12": 991,
+    "range": 10400,
+    "subsets": 4354048
+  },
+  "input_sha256": "665922479e1797d89e6f553f206895a364cdeef00f42fd29fe530d77cedf9f0e",
+  "order": 13,
+  "previous": 82823,
+  "remaining": 82679,
+  "sha256": "af260f73db4aa5e42415ce83b079efca6b2c85fe87fc52483e94724d9b981b61"
+}

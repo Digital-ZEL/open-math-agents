@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "ColumnPool",
+        "sha256": "0338f44001c00eab22053c4c6aaf2bddca4ac05d4e5d9cfb50416ed04c3989cf",
+        "replay": "replaying ColumnPool"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "d5e327b270df21553a8c67310d7aa3999f58b9a61ca90655e121c93c51da06f3",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "ColumnPool.exactTest",
+    "statement": "ColumnPool.exactTest {n : ℕ} (z : Fin n) (a lo k : ℕ) (E : PrefixTree.Edges n) :\n  ColumnPool.reject z a lo k E = true ↔ ∃ R, Duo.reject z a lo k E R = true",
+    "statement_sha256": "4fd065cacba3ac028ecdd8ac0b1f98778223faab85ae957ae64ff8b0d2fca16b",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 269.679,
+  "indexed": true,
+  "library_id": 1564,
+  "reviewed_source_bytes": 3231,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

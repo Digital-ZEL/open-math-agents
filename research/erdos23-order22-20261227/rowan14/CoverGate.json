@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "RowanCoverage",
+      "sha256": "2c405fb3aae974bdf9b88106601e86444b044915c1f7f1932e0dcb70d30fc5a9"
+    }
+  ],
+  "theorem": "RowanCoverage.coverage",
+  "statement_sha256": "a3b128975ae663c316c29e376c28c1f4819c2ab7da1733acb00f61ba623140fa"
+}

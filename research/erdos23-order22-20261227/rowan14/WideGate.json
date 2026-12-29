@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "RowanUnion",
+      "sha256": "1ead87cb16c1d4a8ebb3b7ca49f95546bca5126b2c88b21028cbb2a7a2e390a7"
+    }
+  ],
+  "theorem": "RowanUnion.exclusions",
+  "statement_sha256": "174b05c43034efaaad86499b617d4e6104f75ce24193b67c9eecf3593c020f75"
+}

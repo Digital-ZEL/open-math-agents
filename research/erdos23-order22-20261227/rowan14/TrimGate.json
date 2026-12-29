@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ColumnPool",
+      "sha256": "0338f44001c00eab22053c4c6aaf2bddca4ac05d4e5d9cfb50416ed04c3989cf"
+    }
+  ],
+  "theorem": "ColumnPool.exactTest",
+  "statement_sha256": "4fd065cacba3ac028ecdd8ac0b1f98778223faab85ae957ae64ff8b0d2fca16b"
+}

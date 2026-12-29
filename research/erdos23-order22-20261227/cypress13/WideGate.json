@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "CypressUnion",
+      "sha256": "d0ea3650f8f55624d9e3d7db63c016b955aaed9a0ad428db472fda7c5bd74280"
+    }
+  ],
+  "theorem": "CypressUnion.exclusions",
+  "statement_sha256": "2b61f3d45f0b9d9db0a9d63d972e8ef1dc04c7e29407f2fe765ba916ddcfc6fe"
+}
