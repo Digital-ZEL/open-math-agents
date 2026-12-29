@@ -1,0 +1,16 @@
+{
+  "13": {
+    "previous": 82583,
+    "new": 197,
+    "excluded": 4692,
+    "remaining": 82386,
+    "pending": 2
+  },
+  "14": {
+    "previous": 92889,
+    "new": 129,
+    "excluded": 1881,
+    "remaining": 92760,
+    "pending": 0
+  }
+}

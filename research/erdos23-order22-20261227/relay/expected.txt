@@ -1,0 +1,10 @@
+Relay14Check.checked (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (left : Finset (PrefixTree.Edges 13))
+  (right : Finset (PrefixTree.Edges 14)) (map13 : PrefixTree.Edges 13 → PoolLinks.Link 13)
+  (map14 : PrefixTree.Edges 14 → PoolLinks.Link 14) (u : PrefixTree.Edges 13 → ProofLeaves.Proposal 13)
+  (v : PrefixTree.Edges 14 → ProofLeaves.Proposal 14) (row : PrefixTree.Edges 14 → Option Core14.Row)
+  (links13 : PoolLinks.check Relay13Coverage.covered 0 8 36 54 11 s left map13 = true)
+  (links14 : PoolLinks.check Relay14Union.large 0 7 36 56 11 t right map14 = true)
+  (proof13 : (WalkLeaves.every left fun F => ProofLeaves.accept Finish64.hit 8 F (u F)) = true)
+  (proof14 :
+    (WalkLeaves.every right fun F => ProofLeaves.accept (TwoBooleans.packed14 fun x => row F) 7 F (v F)) = true) :
+  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1

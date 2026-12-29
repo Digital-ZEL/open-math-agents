@@ -1,0 +1,15 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Mass",
+      "sha256": "0b3a97b714db3e941b1b8c6dbbc79d3c70957c2dec7c39b95b56375a4e7270b1"
+    },
+    {
+      "name": "NarrowRows",
+      "sha256": "2f9e2167e7d388baffb2fadbbf354fb5ace73c6ef57f8352105d22ae4d124f1a"
+    }
+  ],
+  "theorem": "NarrowRows.exclude",
+  "statement_sha256": "3224fa486c4c47e131fbe8b54db40a596ecaacd0af69f1e3fd007ab4c2472fdf"
+}
