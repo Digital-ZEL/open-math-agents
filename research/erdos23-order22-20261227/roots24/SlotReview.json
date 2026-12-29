@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "ExactSlot",
+        "sha256": "7759df47e23fd36984bb3ec84a19ff52ceb90d2f52a3b89990ff5be9b3e96e3e",
+        "replay": "replaying ExactSlot"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "ba60d11cc0a9b0ef41f61eb93c81517293c99f358530bfcd539357e0786445a7",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "ExactSlot.entry",
+    "statement": "ExactSlot.entry {rows : ExactSlot.Rows} (ok : List.all rows Aligned.valid = true) (i : ℕ) {v : ℕ}\n  (eq : Option.map Prod.fst rows[i]? = some v) : ExactSlot.known v",
+    "statement_sha256": "f481d09872a74c73f1d87c9014ca3d7e1ee89d9a7e4f9ce969e6e801ef2bd4f4",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 37.597,
+  "indexed": true,
+  "library_id": 1144,
+  "reviewed_source_bytes": 1142,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

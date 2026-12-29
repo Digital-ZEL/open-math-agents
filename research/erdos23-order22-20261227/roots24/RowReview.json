@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "LastRow",
+        "sha256": "21110828dcb1472c61830064106d584540cd00a7b978274209689f7c0ddc05b0",
+        "replay": "replaying LastRow"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "252a45c1ec355d421b0a311682f125a896767c37414807f9014e4cd2810c0cbf",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "RowMask.step",
+    "statement": "RowMask.step {H : BaseCut.Matrix 13} (peak : RangeTree.Peak H 8 36 54) (m : ℕ) (keys : List ℕ) (moves : PivotRows.Table)\n  (old : PrefixTree.slice H 12 = LiveBranch.unpack m) (pass : RowMask.check m keys moves = true) :\n  ∃ v ∈ keys, PrefixTree.slice H 13 = LiveBranch.unpack v",
+    "statement_sha256": "ed21c34c3f13f35d1a8b339da407d52d9965186f5e9f32daa50d7d7a887d79eb",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 39.857,
+  "indexed": true,
+  "library_id": 1145,
+  "reviewed_source_bytes": 4999,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

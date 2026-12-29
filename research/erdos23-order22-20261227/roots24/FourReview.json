@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "AtlasRoots",
+        "sha256": "b31d3a9d720629721b730844b0f2c58092fb71317c36126cbebc9b778dd34134",
+        "replay": "replaying AtlasRoots"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "866bb021d47313024a2483c6ea13208385e643a5a1ef0fbcd8e892c1fe7346c0",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "AtlasRoots.sound",
+    "statement": "AtlasRoots.sound (H : BaseCut.Matrix 13) (peak : RangeTree.Peak H 8 36 54) (v : ℕ) (h : v ∈ AtlasRoots.roots)\n  (he : PrefixTree.slice H 11 = LiveBranch.unpack v) : LiveBranch.Valid H",
+    "statement_sha256": "bdcc12bf446b39726f7db8107f67a7cdc7691319627e6840a769892dc6989c2d",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 32.289,
+  "indexed": true,
+  "library_id": 1147,
+  "reviewed_source_bytes": 548,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

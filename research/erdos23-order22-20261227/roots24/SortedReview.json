@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "AtlasCount",
+        "sha256": "9e73ca2b9f79955bb1fdc057bb52aac3547326b592af3a068fe0dbf523149c5a",
+        "replay": "replaying AtlasCount"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "6eb5fb7842fb61f5de68f4558425f2cada3a12dbcda7426598c9f5549855ed6b",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "AtlasCount.verified",
+    "statement": "AtlasCount.verified :\n  AtlasCount.parents.length = 516 ∧\n    AtlasCount.parents.Nodup ∧\n      AtlasCount.terminals.length = 9056 ∧\n        AtlasCount.terminals.Nodup ∧\n          AtlasCount.groups.all KeyGroups.fits = true ∧\n            MergeKeys.projects AtlasCount.parents AtlasRoots.roots = true ∧\n              (AtlasRoots.roots.all fun r => AtlasCount.parents.any fun p => p % 2 ^ 55 == r) = true",
+    "statement_sha256": "980da8deaad87f059eb91352b9b88a65ca791f79e7f2ec1f1cb02ef18def609f",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 45.889,
+  "indexed": true,
+  "library_id": 1151,
+  "reviewed_source_bytes": 1537,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

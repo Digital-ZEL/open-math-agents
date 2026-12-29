@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ExactSlot",
+      "sha256": "7759df47e23fd36984bb3ec84a19ff52ceb90d2f52a3b89990ff5be9b3e96e3e"
+    }
+  ],
+  "theorem": "ExactSlot.entry",
+  "statement_sha256": "f481d09872a74c73f1d87c9014ca3d7e1ee89d9a7e4f9ce969e6e801ef2bd4f4"
+}

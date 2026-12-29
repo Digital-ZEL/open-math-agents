@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "AtlasRoots",
+      "sha256": "b31d3a9d720629721b730844b0f2c58092fb71317c36126cbebc9b778dd34134"
+    }
+  ],
+  "theorem": "AtlasRoots.sound",
+  "statement_sha256": "bdcc12bf446b39726f7db8107f67a7cdc7691319627e6840a769892dc6989c2d"
+}

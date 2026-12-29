@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "AtlasCount",
+      "sha256": "9e73ca2b9f79955bb1fdc057bb52aac3547326b592af3a068fe0dbf523149c5a"
+    }
+  ],
+  "theorem": "AtlasCount.verified",
+  "statement_sha256": "980da8deaad87f059eb91352b9b88a65ca791f79e7f2ec1f1cb02ef18def609f"
+}

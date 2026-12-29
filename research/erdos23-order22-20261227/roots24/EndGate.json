@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Atlas22",
+      "sha256": "e2b17afa440b6b70d7cc2df33f5b83ca40484c7ea341e034b52aed6c59f5aab1"
+    }
+  ],
+  "theorem": "Atlas22.remaining",
+  "statement_sha256": "fce3cc12a562e629f4d109287cd91d198cb6636ae031cb5674816adbccb30132"
+}

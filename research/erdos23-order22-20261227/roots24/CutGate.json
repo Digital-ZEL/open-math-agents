@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "AtlasCut",
+      "sha256": "27e166aa647aa0a12ba15bda9dbb4d83f8bb70fd37d14cea30a87cad46b0ea6a"
+    }
+  ],
+  "theorem": "AtlasCut.bound",
+  "statement_sha256": "d182ad2822091e26ca70078ad18f394a982313bad558edb44fc62dccc8543601"
+}
