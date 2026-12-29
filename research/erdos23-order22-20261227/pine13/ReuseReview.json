@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Refined",
+        "sha256": "cdfe689e9b43563c78cfc798e63aa348d057217f206f441e568ebd7c01ed433b",
+        "replay": "replaying Refined"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "8322c3ac506125e32fbf37053a865ccb1600054d86df8751497c359de98d8374",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Refined.reuse",
+    "statement": "Refined.reuse {n : ℕ} (skip : List (PrefixTree.Edges n)) (z : Fin n) (a lo hi k : ℕ) (s : Adaptive.Hints n)\n  (alt : BranchCut.Graph n → Bool) (prev : Outside.Ready skip z a lo hi k s alt) : Refined.Ready skip z a lo hi k s alt",
+    "statement_sha256": "4a92a37dbdc53ba5d1c7db29baf4dca61c9f868612935c7c34077eb3f36ffb33",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 223.466,
+  "indexed": true,
+  "library_id": 1387,
+  "reviewed_source_bytes": 3753,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

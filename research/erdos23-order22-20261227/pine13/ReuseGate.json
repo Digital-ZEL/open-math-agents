@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Refined",
+      "sha256": "cdfe689e9b43563c78cfc798e63aa348d057217f206f441e568ebd7c01ed433b"
+    }
+  ],
+  "theorem": "Refined.reuse",
+  "statement_sha256": "4a92a37dbdc53ba5d1c7db29baf4dca61c9f868612935c7c34077eb3f36ffb33"
+}

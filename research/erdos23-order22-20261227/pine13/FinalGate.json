@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Pine22",
+      "sha256": "631af1af01827c1a60e90fc6bf82ffdef7bef3c3990ce13156be2ce9800d1f33"
+    }
+  ],
+  "theorem": "Pine22.remaining",
+  "statement_sha256": "5597a4b916b41e98db34b1d5292f1e90b640d8364c7c183d0b92de02c860c34e"
+}

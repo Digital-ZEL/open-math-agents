@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Pine22",
+        "sha256": "631af1af01827c1a60e90fc6bf82ffdef7bef3c3990ce13156be2ce9800d1f33",
+        "replay": "replaying Pine22"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "487b4c69e4a475adf060c416d7f53351bbba834a83db9c98ae65eb4238efc757",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Pine22.remaining",
+    "statement": "Pine22.remaining (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (right : BranchCut.Graph 14 → Option Core14.Row)\n  (small : Outside.Ready PineCoverage.covered 0 8 36 54 11 s Finish64.hit)\n  (large : Outside.Ready CrownUnion.large 0 7 36 56 11 t (TwoBooleans.packed14 right)) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "5597a4b916b41e98db34b1d5292f1e90b640d8364c7c183d0b92de02c860c34e",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 357.78,
+  "indexed": true,
+  "library_id": 1399,
+  "reviewed_source_bytes": 2592,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

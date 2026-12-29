@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Refined22",
+      "sha256": "a96267ad4d99e802c58c3b54ea8c71f2d44d4757294481415f171beab8f537b3"
+    }
+  ],
+  "theorem": "Refined22.remaining",
+  "statement_sha256": "e1d925d20d23901c5ddf38c164df920efb45af3b1ae5a84633f850d6d3e01fe7"
+}

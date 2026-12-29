@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Refined22",
+        "sha256": "a96267ad4d99e802c58c3b54ea8c71f2d44d4757294481415f171beab8f537b3",
+        "replay": "replaying Refined22"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "b083135a2bf23f8c904eb40aca03b050b7f220ca854c4442041ca5c4d1720af9",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Refined22.remaining",
+    "statement": "Refined22.remaining (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (right : BranchCut.Graph 14 → Option Core14.Row)\n  (small : Refined.Ready PineCoverage.covered 0 8 36 54 11 s Finish64.hit)\n  (large : Refined.Ready CrownUnion.large 0 7 36 56 11 t (TwoBooleans.packed14 right)) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "e1d925d20d23901c5ddf38c164df920efb45af3b1ae5a84633f850d6d3e01fe7",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 344.638,
+  "indexed": true,
+  "library_id": 1398,
+  "reviewed_source_bytes": 2655,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

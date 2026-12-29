@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "PineCoverage",
+      "sha256": "98f347946099c1406603b14bac53c6a89020186046cdfc1459a580417ab2cc43"
+    }
+  ],
+  "theorem": "PineCoverage.coverage",
+  "statement_sha256": "9536c7a392123b9c58fab9de38b5ff92a90d1adca7539f5761466d0d99c4a2ba"
+}

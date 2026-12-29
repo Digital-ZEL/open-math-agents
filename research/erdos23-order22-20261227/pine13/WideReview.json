@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "PineUnion",
+        "sha256": "5e4169ac6e5542ae919880c7f3883711f8fa955e81657028e280d5bb1b3ab45b",
+        "replay": "replaying PineUnion"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "6fa9a33a41460d01a88dce7d56a77c1970cedea6467a2f8e047ca878e168a9ae",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "PineUnion.exclusions",
+    "statement": "PineUnion.exclusions :\n  PineMasks.masks.length = 128 ∧\n    PineUnion.excluded.length = 3887 ∧\n      PineUnion.excluded.Nodup ∧ ∀ P ∈ PineUnion.excluded, ¬∃ H, RangeTree.Peak H 8 36 54 ∧ PrefixTree.slice H 11 = P",
+    "statement_sha256": "615805cc4b46cde72fa64c235a0d1a3e819c5145f03b80ca37144dbf1c1ceffa",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 237.08,
+  "indexed": true,
+  "library_id": 1391,
+  "reviewed_source_bytes": 9913,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

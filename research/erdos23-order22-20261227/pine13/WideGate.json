@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "PineUnion",
+      "sha256": "5e4169ac6e5542ae919880c7f3883711f8fa955e81657028e280d5bb1b3ab45b"
+    }
+  ],
+  "theorem": "PineUnion.exclusions",
+  "statement_sha256": "615805cc4b46cde72fa64c235a0d1a3e819c5145f03b80ca37144dbf1c1ceffa"
+}
