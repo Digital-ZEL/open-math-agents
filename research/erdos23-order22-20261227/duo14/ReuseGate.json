@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "DuoWalk",
+      "sha256": "4310a63b1266d7a181631491767f07db84f7319d66050640f0dee956acb7ee29"
+    }
+  ],
+  "theorem": "DuoWalk.reuse",
+  "statement_sha256": "5579fb7dc2513ba57309bc5297769f7fef98f2300c3b508cc39532f8b21907ef"
+}

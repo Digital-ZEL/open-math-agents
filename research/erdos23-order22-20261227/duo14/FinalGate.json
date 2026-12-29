@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Duo22",
+      "sha256": "427ad010da2c977fdaa23788815cb81c97dfc3b81889a94d76b77306c6768020"
+    }
+  ],
+  "theorem": "Duo22.remaining",
+  "statement_sha256": "51902cb46b81738b7d9c2b6441577aaf48da44c648ea016bb0abeb7cb030fef5"
+}

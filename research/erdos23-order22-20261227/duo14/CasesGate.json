@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "DuoSeven",
+      "sha256": "09b6abc365278a83001b2a740d766230202536a7672a1864f6c03ed04e57ccc6"
+    }
+  ],
+  "theorem": "DuoSeven.exclusions",
+  "statement_sha256": "da0d8cc0c584121e0c163d6d086d5be4d0be3daf1a7694ea6ab194ed0847a879"
+}

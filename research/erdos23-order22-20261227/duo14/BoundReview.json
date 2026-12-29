@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Duo",
+        "sha256": "27d6a609460841586e278d1b310f905914ac2cd021e9c0ed0f3564a0b1e2ca8f",
+        "replay": "replaying Duo"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "af8afe285dc7c63a2f0e49f78f76a2d48501ae23ed0ba2ffdda5aaeb5cf63bf6",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Duo.capacity",
+    "statement": "Duo.capacity {n a lo hi : ℕ} {H : BaseCut.Matrix n} (peak : RangeTree.Peak H a lo hi) (k d : ℕ)\n  (cap : ∀ (x : Fin n), BaseCut.deg H x ≤ d) (R : Finset (Fin n)) (early : R ⊆ Finset.univ \\ PrefixTree.late n k) :\n  have E := PrefixTree.slice H k;\n  have t := (PrefixTree.late n k).card;\n  have u := Duo.budget E k d R;\n  lo ≤ PrefixTree.volume E + u + t * d ∧ 2 * lo ≤ 2 * PrefixTree.volume E + 4 * u + t ^ 2",
+    "statement_sha256": "d8ea484605d52102f4041dc8541b5368f124dae1afeab76e513d3e085204580c",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 206.247,
+  "indexed": true,
+  "library_id": 1520,
+  "reviewed_source_bytes": 5584,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
