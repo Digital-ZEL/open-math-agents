@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "theorem": "RankedCases.verified",
+  "modules": [
+    {
+      "name": "Ranked",
+      "sha256": "b09c691af9ba09c54ca3913472e16f0f331f4e799f40fe301248c721d425a8b9"
+    }
+  ],
+  "statement_sha256": "1f9d0589c923ed5e4a8a90437cbdb2cfc598a3cf52368e61c64e0e75950a9a43"
+}
