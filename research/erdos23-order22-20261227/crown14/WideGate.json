@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "CrownUnion",
+      "sha256": "d49156d65375a9637fa6c460cebc7e7d1117b137997bda5a1e34e264d07cb38f"
+    }
+  ],
+  "theorem": "CrownUnion.exclusions",
+  "statement_sha256": "463ab5b307de48da5f1c8046fa06f879e3a93d3524a38bab5708330b89833408"
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "CrownCoverage",
+      "sha256": "c8b7547599f4b5b14f96770a71766379478860da46485b0fc66619ac4d0dffa7"
+    }
+  ],
+  "theorem": "CrownCoverage.coverage",
+  "statement_sha256": "43d8665299898b78cfa179485db464111962a1cabb993a9db3570ffb56b5254a"
+}

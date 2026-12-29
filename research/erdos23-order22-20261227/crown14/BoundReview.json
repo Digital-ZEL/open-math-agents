@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Crown",
+        "sha256": "eec17b7ac622872f544c090ecbd3b4ac97590652927408640694e3602ac96fea",
+        "replay": "replaying Crown"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "8043f76a238796724fd82ef1ad387de77103a7b7822c76d44ee5b4d2affd7e53",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Crown.capacity",
+    "statement": "Crown.capacity {n a lo hi : ℕ} {H : BaseCut.Matrix n} (peak : RangeTree.Peak H a lo hi) (k d : ℕ)\n  (cap : ∀ (x : Fin n), BaseCut.deg H x ≤ d) (hits : Crown.meet (PrefixTree.slice H k) k d = true) :\n  have E := PrefixTree.slice H k;\n  have t := (PrefixTree.late n k).card;\n  lo ≤ PrefixTree.volume E + 2 * (t * OpenSetBound.alpha E k d) ∨\n    2 * lo + 4 ≤ 2 * PrefixTree.volume E + 4 * (t * OpenSetBound.alpha E k d) + t ^ 2",
+    "statement_sha256": "b32d0888c15c958cb782dfbc8fabf03341a7e9addfcda31216cc6dd76294999a",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 68.73,
+  "indexed": true,
+  "library_id": 1374,
+  "reviewed_source_bytes": 5565,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

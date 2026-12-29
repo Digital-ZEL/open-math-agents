@@ -1,0 +1,12 @@
+{
+  "added": 24,
+  "audit": {
+    "maxima": 43,
+    "subsets": 49152
+  },
+  "input_sha256": "63ed2942ff27bbfd317e96cd3029d0aa50943b18eaff3a3c02d4089fe05d7f43",
+  "order": 14,
+  "previous": 93067,
+  "remaining": 93043,
+  "sha256": "6e6e0663d607d65f169a278aa5848168154ebd8fa696823f300a42dd26d5cb78"
+}

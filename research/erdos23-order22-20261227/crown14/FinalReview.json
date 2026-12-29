@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Crown22",
+        "sha256": "91b10a0a31569e54af60731c5e4e7e300b5b3be72838c309435d93d2bcb64136",
+        "replay": "replaying Crown22"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "fc59e5fa89c35df139a441f4690d806864b4e8622f79a40a087157fbf7656f3f",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Crown22.remaining",
+    "statement": "Crown22.remaining (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (right : BranchCut.Graph 14 → Option Core14.Row)\n  (small : Outside.Ready MapleCoverage.covered 0 8 36 54 11 s Finish64.hit)\n  (large : Outside.Ready CrownUnion.large 0 7 36 56 11 t (TwoBooleans.packed14 right)) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "21e6b8fa60b54bb0bbe877b2b1d4896540619d72899cd8409ea13ea5f6fd256d",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 432.361,
+  "indexed": true,
+  "library_id": 1392,
+  "reviewed_source_bytes": 2596,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

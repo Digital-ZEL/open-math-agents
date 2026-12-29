@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Crown",
+      "sha256": "eec17b7ac622872f544c090ecbd3b4ac97590652927408640694e3602ac96fea"
+    }
+  ],
+  "theorem": "Crown.capacity",
+  "statement_sha256": "b32d0888c15c958cb782dfbc8fabf03341a7e9addfcda31216cc6dd76294999a"
+}

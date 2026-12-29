@@ -1,0 +1,106 @@
+{
+  "workflow": "triangle-cut",
+  "inputs": {
+    "vertices": 14,
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        9,
+        12
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ]
+  },
+  "result": {
+    "scope": "one supplied simple triangle-free graph",
+    "pivot": 0,
+    "maximum_degree": 5,
+    "assignments_visited": 96,
+    "minimum_monochromatic": 0,
+    "ordered_loss": 0,
+    "maximum_cut": 18,
+    "colors": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "monochromatic_edges": []
+  }
+}

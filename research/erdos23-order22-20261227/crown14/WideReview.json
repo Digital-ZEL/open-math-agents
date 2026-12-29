@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "CrownUnion",
+        "sha256": "d49156d65375a9637fa6c460cebc7e7d1117b137997bda5a1e34e264d07cb38f",
+        "replay": "replaying CrownUnion"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "4e42c41b2e361d09a30e2265b5c7f8a0c22535d7dcd302b9aa8b11418b750f71",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "CrownUnion.exclusions",
+    "statement": "CrownUnion.exclusions :\n  CrownMasks.masks.length = 24 ∧\n    CrownUnion.large.length = 1598 ∧\n      CrownUnion.large.Nodup ∧ ∀ P ∈ CrownUnion.large, ¬∃ H, RangeTree.Peak H 7 36 56 ∧ PrefixTree.slice H 11 = P",
+    "statement_sha256": "463ab5b307de48da5f1c8046fa06f879e3a93d3524a38bab5708330b89833408",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 214.34,
+  "indexed": true,
+  "library_id": 1380,
+  "reviewed_source_bytes": 3174,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

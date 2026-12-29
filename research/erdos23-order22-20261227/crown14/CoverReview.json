@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "CrownCoverage",
+        "sha256": "c8b7547599f4b5b14f96770a71766379478860da46485b0fc66619ac4d0dffa7",
+        "replay": "replaying CrownCoverage"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "8fddb055e961adc6ddfacbbc933d75a34f775be8bee4cf19f587a4889b0603e7",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "CrownCoverage.coverage",
+    "statement": "CrownCoverage.coverage :\n  MapleCoverage.covered.length = 3823 ∧\n    MapleCoverage.covered.Nodup ∧\n      CrownUnion.large.length = 1598 ∧\n        CrownUnion.large.Nodup ∧\n          (∀ P ∈ MapleCoverage.covered,\n              ∀ (H : BaseCut.Matrix 13), RangeTree.Peak H 8 36 54 → PrefixTree.slice H 11 = P → TwoTrees.Row13 H) ∧\n            ∀ P ∈ CrownUnion.large, ¬∃ H, RangeTree.Peak H 7 36 56 ∧ PrefixTree.slice H 11 = P",
+    "statement_sha256": "43d8665299898b78cfa179485db464111962a1cabb993a9db3570ffb56b5254a",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 420.362,
+  "indexed": true,
+  "library_id": 1390,
+  "reviewed_source_bytes": 807,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

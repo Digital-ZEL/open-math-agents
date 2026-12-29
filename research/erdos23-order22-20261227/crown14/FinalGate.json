@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Crown22",
+      "sha256": "91b10a0a31569e54af60731c5e4e7e300b5b3be72838c309435d93d2bcb64136"
+    }
+  ],
+  "theorem": "Crown22.remaining",
+  "statement_sha256": "21e6b8fa60b54bb0bbe877b2b1d4896540619d72899cd8409ea13ea5f6fd256d"
+}
