@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "OddBandLower",
+        "sha256": "c74c689c25f5f5a9d957588929ba989535fc8f2675a83b485dc491fded3388f8",
+        "replay": "replaying OddBandLower"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "66eeecbc341597c2a6be7c5a4b3370e75c0666dd3611c5dc223e37b746e811a7",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.oddBandLower",
+    "statement": "NumberCube.oddBandLower {n s j : ℕ} {a : ℤ} (space : 47 + 36 * j ≤ 3 * n ^ 2)\n  (lo : 3 * ↑n ^ 2 + 85 + 108 * ↑j ≤ 4 * NumberCube.endStart n a) (hs : s ∈ NumberCube.fixedSupport n a) :\n  (3 * n ^ 2 + 5) / 2 + 2 * j ≤ s ∧\n    (3 * ↑n ^ 2 + 137 + 108 * ↑j < 4 * NumberCube.endStart n a → (3 * n ^ 2 + 5) / 2 + 2 * j < s)",
+    "statement_sha256": "d226bb47d988fb820bf4669707653180f210379d12b0935b9adfed9347c8f9dc",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "c2733b42cdf33058fe86275702c07d9bfa6c23272fa192cfc4e59792b4cdaf2e"
+  },
+  "seconds": 7.248,
+  "indexed": true,
+  "library_id": 1440,
+  "reviewed_source_bytes": 1427,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
