@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "HazelCoverage",
+        "sha256": "171ab4f47107ed23b02d03f3904fe8bac0f367b75445d12443b16950c15e33f8",
+        "replay": "replaying HazelCoverage"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "89b17cb6be500bc01a4f3d1ebfb998417123e4d7a2d5fdef370a099766cb8cfb",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "HazelCoverage.coverage",
+    "statement": "HazelCoverage.coverage :\n  HazelCoverage.covered.length = 4319 ∧\n    HazelCoverage.covered.Nodup ∧\n      ∀ P ∈ HazelCoverage.covered,\n        ∀ (H : BaseCut.Matrix 13), RangeTree.Peak H 8 36 54 → PrefixTree.slice H 11 = P → TwoTrees.Row13 H",
+    "statement_sha256": "7ab267835bbf22fc564770b6e43fa8b40a27469d8c409de7cc7b627ae7e12835",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 612.088,
+  "indexed": true,
+  "library_id": 1536,
+  "reviewed_source_bytes": 1661,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

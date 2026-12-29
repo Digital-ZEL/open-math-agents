@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "HazelCoverage",
+      "sha256": "171ab4f47107ed23b02d03f3904fe8bac0f367b75445d12443b16950c15e33f8"
+    }
+  ],
+  "theorem": "HazelCoverage.coverage",
+  "statement_sha256": "7ab267835bbf22fc564770b6e43fa8b40a27469d8c409de7cc7b627ae7e12835"
+}

@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Hazel22",
+        "sha256": "86d7a8ec31d53967a189f47ed754181326a351c5fee0b6af43e9ba946d527a2e",
+        "replay": "replaying Hazel22"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "76a2fb453db1f4dae295d2c10f125cb5c65099dd584b61cb23d1feaf98eb4d0f",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Hazel22.remaining",
+    "statement": "Hazel22.remaining (leftPick : DuoWalk.Selector 13) (rightPick : DuoWalk.Selector 14) (s : Adaptive.Hints 13)\n  (t : Adaptive.Hints 14) (right : BranchCut.Graph 14 → Option Core14.Row)\n  (small : DuoWalk.Ready leftPick HazelCoverage.covered 0 8 36 54 11 s Finish64.hit)\n  (large : DuoWalk.Ready rightPick YewUnion.large 0 7 36 56 11 t (TwoBooleans.packed14 right)) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "bd57700f0f32cf00e9f7a7b00f243139007296f0144bc35e1488f5f02d2662a7",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 573.112,
+  "indexed": true,
+  "library_id": 1537,
+  "reviewed_source_bytes": 2853,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

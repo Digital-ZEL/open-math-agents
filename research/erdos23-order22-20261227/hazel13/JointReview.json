@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "HazelSplit",
+        "sha256": "3eb21543ae24d3b9aaf863dcd220ad98f22bed97f857434813100e19c4907d83",
+        "replay": "replaying HazelSplit"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "a79460208e641985c987a0bed15ae1d7904a8ea0ebc50dbc57c1e08b287cb133",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "HazelSplit.partition",
+    "statement": "HazelSplit.partition :\n  HazelJoint.combined.length = 46 ∧\n    HazelJoint.combined.Nodup ∧\n      List.filter HazelSplit.oldTest HazelJoint.combined = List.map DuoSeven.unpack HazelJoint.overlap ∧\n        List.filter (fun E => !HazelSplit.oldTest E) HazelJoint.combined = List.map DuoSeven.unpack DuoSeven.masks ∧\n          HazelJoint.overlap.length = 39 ∧\n            DuoSeven.masks.length = 7 ∧\n              ∀ E ∈ HazelJoint.combined,\n                HazelSplit.newTest E = true ∧ ¬∃ H, RangeTree.Peak H 7 36 56 ∧ PrefixTree.slice H 12 = E",
+    "statement_sha256": "6078966b7434d54539b0d61077665bcb0a961f5cd097acb2902753fed22e1ae3",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 240.499,
+  "indexed": true,
+  "library_id": 1542,
+  "reviewed_source_bytes": 2168,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "HazelSplit",
+      "sha256": "3eb21543ae24d3b9aaf863dcd220ad98f22bed97f857434813100e19c4907d83"
+    }
+  ],
+  "theorem": "HazelSplit.partition",
+  "statement_sha256": "6078966b7434d54539b0d61077665bcb0a961f5cd097acb2902753fed22e1ae3"
+}

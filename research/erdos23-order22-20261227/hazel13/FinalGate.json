@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Hazel22",
+      "sha256": "86d7a8ec31d53967a189f47ed754181326a351c5fee0b6af43e9ba946d527a2e"
+    }
+  ],
+  "theorem": "Hazel22.remaining",
+  "statement_sha256": "bd57700f0f32cf00e9f7a7b00f243139007296f0144bc35e1488f5f02d2662a7"
+}

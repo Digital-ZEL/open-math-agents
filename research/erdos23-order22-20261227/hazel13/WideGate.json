@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "HazelUnion",
+      "sha256": "79c907f8783553f4900be87cb5fbc98381e0ab0c9f21e188428ce70f4df9595f"
+    }
+  ],
+  "theorem": "HazelUnion.exclusions",
+  "statement_sha256": "ae0f5f00d8c19ba1e95b7626bc1e4686ada8315e2781dc925e8a3e63297a89c1"
+}
