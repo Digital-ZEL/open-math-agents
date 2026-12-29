@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "CedarRoots",
+      "sha256": "5389727277854e568d5499081eeeddb99dcefd1b49593f8ee7425da279dbd3d1"
+    }
+  ],
+  "theorem": "CedarRoots.sound",
+  "statement_sha256": "d0401bc7dbbbd496d95ea6a48018385d7abeb7436a4e09c4718e2a76d40e7187"
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "CedarCut",
+      "sha256": "befa7b2b0030fac8fbc0f88eb65cfebffa6271a6082ac411235400518aa9e942"
+    }
+  ],
+  "theorem": "CedarCut.bound",
+  "statement_sha256": "4ae80569b1672f2783923bac76451c31ded91330dbaa4651cca48eab5455ec72"
+}

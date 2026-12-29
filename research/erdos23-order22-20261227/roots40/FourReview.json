@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "CedarRoots",
+        "sha256": "5389727277854e568d5499081eeeddb99dcefd1b49593f8ee7425da279dbd3d1",
+        "replay": "replaying CedarRoots"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "1101cff3972c9536635b53aaee546e5c17b8c246e93c84c904e93f56d2061dee",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "CedarRoots.sound",
+    "statement": "CedarRoots.sound (H : BaseCut.Matrix 13) (peak : RangeTree.Peak H 8 36 54) (v : ℕ) (h : v ∈ CedarRoots.roots)\n  (he : PrefixTree.slice H 11 = LiveBranch.unpack v) : LiveBranch.Valid H",
+    "statement_sha256": "d0401bc7dbbbd496d95ea6a48018385d7abeb7436a4e09c4718e2a76d40e7187",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 63.405,
+  "indexed": true,
+  "library_id": 1155,
+  "reviewed_source_bytes": 542,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

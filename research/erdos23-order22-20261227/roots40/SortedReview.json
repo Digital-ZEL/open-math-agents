@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "CedarCount",
+        "sha256": "6d4f405499e0a60532e825c9a0cd57f2532cc29f8f6558069a7df377a89c7106",
+        "replay": "replaying CedarCount"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "364d278cc766eda5d4c522ab064aaa631f8f25863da7ddad94cb6d7d85020ed9",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "CedarCount.verified",
+    "statement": "CedarCount.verified :\n  CedarCount.parents.length = 1092 ∧\n    CedarCount.parents.Nodup ∧\n      CedarCount.terminals.length = 22999 ∧\n        CedarCount.terminals.Nodup ∧\n          CedarCount.groups.all KeyGroups.fits = true ∧\n            MergeKeys.projects CedarCount.parents CedarRoots.roots = true ∧\n              (CedarRoots.roots.all fun r => CedarCount.parents.any fun p => p % 2 ^ 55 == r) = true",
+    "statement_sha256": "67fd7bf3b46adba5f7226ac0199648435f42fedf02a30a029a215eb4848ed083",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 73.461,
+  "indexed": true,
+  "library_id": 1158,
+  "reviewed_source_bytes": 1527,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

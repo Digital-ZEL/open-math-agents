@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Cedar22",
+      "sha256": "91cbba1a46dc2143ccd19eece611b18f468b7910af86bca2bbef03559637e404"
+    }
+  ],
+  "theorem": "Cedar22.remaining",
+  "statement_sha256": "320e261d1e24cc4c7d22de835de367f7c9ac612e587e3c496d0659bd9484089f"
+}

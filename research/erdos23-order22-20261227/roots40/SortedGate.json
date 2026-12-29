@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "CedarCount",
+      "sha256": "6d4f405499e0a60532e825c9a0cd57f2532cc29f8f6558069a7df377a89c7106"
+    }
+  ],
+  "theorem": "CedarCount.verified",
+  "statement_sha256": "67fd7bf3b46adba5f7226ac0199648435f42fedf02a30a029a215eb4848ed083"
+}

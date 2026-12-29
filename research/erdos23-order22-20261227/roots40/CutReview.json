@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "CedarCut",
+        "sha256": "befa7b2b0030fac8fbc0f88eb65cfebffa6271a6082ac411235400518aa9e942",
+        "replay": "replaying CedarCut"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "7a01a1ae7da9ea35e574706a00a48b20bf118df6110a4159048c3198ec381506",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "CedarCut.bound",
+    "statement": "CedarCut.bound {V α : Type} [LinearOrder V] (G : SimpleGraph V) (T : Finset V) (N : Finset α) (A : α → Finset V)\n  (n : N.card = 8) (fr : ∀ i ∈ N, A i ⊆ T ∧ GraphCost.Free G (A i)) (e : Core13.I ≃ ↑↑T) (H : BaseCut.Matrix 13)\n  (eq : ∀ (x y : Core13.I), G.Adj ↑(e x) ↑(e y) ↔ H x y) (peak : RangeTree.Peak H 8 36 54) (v : ℕ)\n  (h : v ∈ CedarRoots.roots) (he : PrefixTree.slice H 11 = LiveBranch.unpack v) :\n  ∃ S ⊆ T, GraphCost.loss G T S + ∑ i ∈ N, GraphCost.fee (A i) S ≤ 17",
+    "statement_sha256": "4ae80569b1672f2783923bac76451c31ded91330dbaa4651cca48eab5455ec72",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 197.657,
+  "indexed": true,
+  "library_id": 1176,
+  "reviewed_source_bytes": 775,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
