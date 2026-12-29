@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Window47",
+        "sha256": "8b69ae8c29ed275f324231e2cc253fcd88d6472a656c8e25c7c6af97d1fdd948",
+        "replay": "replaying Window47"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "3dfcade0550cb183a8521fa3034f64f62c92638448020f300160444bf1792a26",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.window47",
+    "statement": "NumberCube.window47 (a : ℤ) (lo : 1663 ≤ NumberCube.endStart 47 a) (hi : NumberCube.endStart 47 a ≤ 1678) :\n  IsLeast (NumberCube.fixedSupport 47 a)\n    (if NumberCube.endStart 47 a = 1663 then 3314 else if NumberCube.endStart 47 a = 1678 then 3316 else 3315)",
+    "statement_sha256": "c54b4641cb94919d2356dd4a633a91725ab70cc2622a307dbbcf6d325b009db1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "91146765c275ac345203fe20947fb8716f5b3ce449bc5544c9c51f8810ec35d1"
+  },
+  "seconds": 12.044,
+  "indexed": true,
+  "library_id": 1233,
+  "reviewed_source_bytes": 2589,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
