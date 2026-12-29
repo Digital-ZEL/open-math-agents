@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "ProgressionEnergy",
+        "sha256": "ef7d75f40baa8ccfd78f107f5ca1dafe1f6f196d3dbc3881f85758729271542a",
+        "replay": "replaying ProgressionEnergy"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "0bd7896d9ec7c3a32c9e008eecdcae0b4a976101b93eb4e7cf2dfca0789d8112",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "AffineIdentity.energy_test",
+    "statement": "AffineIdentity.energy_test {α : Type} (R : List (AffineIdentity.Row α)) (D : List ℤ) (B : AffineIdentity.Box)\n  (v : α → List ℤ) (s : α) (special : v s = AffineIdentity.weights B) (pos : ∀ d ∈ D, 0 < d)\n  (incl : ∀ p ∈ R, p.step ∈ D)\n  (bounds :\n    ∀ p ∈ R,\n      ∀ (i : ℤ),\n        0 ≤ i →\n          i ≤ D.sum - p.step →\n            (AffineIdentity.InBox B v fun x => p.start x + i) ∧\n              AffineIdentity.InBox B v fun x => AffineIdentity.stop p x + i) :\n  AffineIdentity.pairs R s = 0 ↔ ∀ (x : α) (f : ℤ → ℤ), AffineIdentity.value R x f = 0",
+    "statement_sha256": "dcd272ca7fd4ff246d290f54ee2809bbf092b883017b6b840065753be07c8801",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "eee493e265c73432baa88f22638aa09ce51af600ab17749da0b520a4d675ab68"
+  },
+  "seconds": 7.215,
+  "indexed": true,
+  "library_id": 1695,
+  "reviewed_source_bytes": 3873,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

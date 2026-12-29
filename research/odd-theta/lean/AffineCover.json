@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "AffineCover",
+      "sha256": "0f34e07d09eb6e51c0aca999446bb4316f6a76e6ff1d72a3fd438ef8e64eb61e"
+    }
+  ],
+  "theorem": "NumberCube.AffineCover.sound",
+  "statement_sha256": "fcbd471ba622942ebf52cbfb35adf90b09f50eba63c0a0fdc41a55acc84ae538"
+}

@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "ThetaPositive",
+        "sha256": "2658f351bc2c82710720227361b82ac7b387b6c608e67887768981aabec0202b",
+        "replay": "replaying ThetaPositive"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "fe6c75460ea44b558cd5c580d28ecca65c858c895ce7a511bb5e64296202436d",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Theta.positiveCoverage",
+    "statement": "NumberCube.Theta.positiveCoverage (q t : Int) (hq : 0 ≤ q) (ht : 1 ≤ t) (h : t ≤ 3 * q + 25) :\n  NumberCube.Theta.PositiveRealization q t",
+    "statement_sha256": "2cbb394e457f8b8ff53134e95649980a244a7e54d15397555687112084e27c35",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "a0e634deba78082c923573e80616b69e3fbe2594f00c53a506361e3e6cebbdca"
+  },
+  "seconds": 11.293,
+  "indexed": true,
+  "library_id": 1697,
+  "reviewed_source_bytes": 39238,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

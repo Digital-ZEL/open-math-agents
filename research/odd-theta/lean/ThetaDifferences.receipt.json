@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "ThetaDifferences",
+        "sha256": "64e304ac6c46dcb8a96d4d6b1dca1f1c5fb4dfebbc89b360cb39b99df979f8fc",
+        "replay": "replaying ThetaDifferences"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "fb442be8099143d796f7e3c137b84d6616e5d3775132a404dbb7fdac0dd969a5",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.ThetaDiff.residual",
+    "statement": "NumberCube.ThetaDiff.residual (r k : ℕ) (hr : 3 ≤ r) (hl : 6 ≤ k) (hu : k ≤ 12) :\n  ∃ S,\n    S.card = 6 * r - 6 - k ∧\n      S ⊆ NumberCube.ThetaDiff.eligible r ∧\n        Finset.image (NumberCube.ThetaDiff.second r) S ⊆ NumberCube.ThetaDiff.eligible r ∧\n          Finset.image (NumberCube.ThetaDiff.third r) S ⊆ NumberCube.ThetaDiff.eligible r ∧\n            (∀ d ∈ S,\n                d + NumberCube.ThetaDiff.third r d = NumberCube.ThetaDiff.second r d ∨\n                  d + NumberCube.ThetaDiff.third r d = NumberCube.ThetaDiff.second r d + 6 * r) ∧\n              Set.InjOn (NumberCube.ThetaDiff.second r) ↑S ∧\n                Set.InjOn (NumberCube.ThetaDiff.third r) ↑S ∧\n                  (NumberCube.ThetaDiff.eligible r \\ S).card = k ∧\n                    (NumberCube.ThetaDiff.eligible r \\ Finset.image (NumberCube.ThetaDiff.second r) S).card = k ∧\n                      (NumberCube.ThetaDiff.eligible r \\ Finset.image (NumberCube.ThetaDiff.third r) S).card = k",
+    "statement_sha256": "2466ea232b60c826de644a81e739aad64064506e8e5dd1f758314d8711511162",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "164b5f603f9ea21b6e7beb778ad9a6db93c10d39668406bb70a9e80c9c486188"
+  },
+  "seconds": 9.952,
+  "indexed": true,
+  "library_id": 1698,
+  "reviewed_source_bytes": 3414,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

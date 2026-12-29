@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ThetaLabels",
+      "sha256": "f969f91ae60e0cbbddccadabc9ca3e2210e6907e29ffa880337ca6db17e2b338"
+    }
+  ],
+  "theorem": "NumberCube.Theta.coverage",
+  "statement_sha256": "7675503a5b873f0f0ac6c9ac6e0b1c011eb6b674964b96bb26d66e23720a3179"
+}

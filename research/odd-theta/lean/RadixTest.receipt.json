@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "RadixTest",
+        "sha256": "760f5467f7c7a4de85b58243ac2e0bde312021140d3e7ba73cf7efd2abff6aac",
+        "replay": "replaying RadixTest"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "d6b32e57d5aec9571e292add112869aa2bd1c1be75116ae44198b9a5fdfb4435",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "AffineIdentity.radix",
+    "statement": "AffineIdentity.radix {α : Type} (R : List (AffineIdentity.Row α)) (D : List ℤ) (B : AffineIdentity.Box) (v : α → List ℤ)\n  (s : α) (special : v s = AffineIdentity.weights B) (pos : ∀ d ∈ D, 0 < d) (incl : ∀ p ∈ R, p.step ∈ D)\n  (bounds :\n    ∀ p ∈ R,\n      ∀ (i : ℤ),\n        0 ≤ i →\n          i ≤ D.sum - p.step →\n            (AffineIdentity.InBox B v fun x => p.start x + i) ∧\n              AffineIdentity.InBox B v fun x => AffineIdentity.stop p x + i) :\n  (∀ (f : ℤ → ℤ), AffineIdentity.value R s f = 0) ↔ ∀ (x : α) (f : ℤ → ℤ), AffineIdentity.value R x f = 0",
+    "statement_sha256": "57f3b5631e864ef7da01e52db94b3a6187156b22396ea09989e7df8631dc3eb6",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "2c5f0a80bccb0e4cee491fb29fa0914158059f16f73f94b34aca89c9b780c701"
+  },
+  "seconds": 6.517,
+  "indexed": true,
+  "library_id": 1692,
+  "reviewed_source_bytes": 2793,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

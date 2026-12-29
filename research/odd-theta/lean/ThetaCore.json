@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ThetaCore",
+      "sha256": "27e62ef33bd840c2350f455b684f2f888563b641950bd261441c5e2c0c12b372"
+    }
+  ],
+  "theorem": "NumberCube.Theta.placed",
+  "statement_sha256": "1d92a0b725232695a4214b09696c3dc11bc363489c47ee807a986df9fa2ea4de"
+}

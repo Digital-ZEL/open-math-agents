@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "ThetaLabels",
+        "sha256": "f969f91ae60e0cbbddccadabc9ca3e2210e6907e29ffa880337ca6db17e2b338",
+        "replay": "replaying ThetaLabels"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "2d14be3e6e1c42dca374b8bf953c4ab9ba3a87e5902eb008a9a8916cec406162",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Theta.coverage",
+    "statement": "NumberCube.Theta.coverage (q t : Int) (hq : 0 ≤ q) (ht : 1 ≤ t) (h : t ≤ 3 * q + 25) : NumberCube.Theta.Realizes q t",
+    "statement_sha256": "7675503a5b873f0f0ac6c9ac6e0b1c011eb6b674964b96bb26d66e23720a3179",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "bc190de4ac3a235da6af0a24bd2480f375186cb00fb1601a059c260076c43d8c"
+  },
+  "seconds": 9.143,
+  "indexed": true,
+  "library_id": 1690,
+  "reviewed_source_bytes": 60497,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

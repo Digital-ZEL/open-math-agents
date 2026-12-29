@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ThetaFrames",
+      "sha256": "bb0614c909531e4d451f84551303378190e7bc9ea8304184717b3c3b812eae28"
+    }
+  ],
+  "theorem": "NumberCube.Geometry.ThetaFrames.tiles",
+  "statement_sha256": "b3691353711b1e849a33273af1f053a7c2bb204b7d8ce341a5abf1dd93cf4fd0"
+}
