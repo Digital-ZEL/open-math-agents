@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Offset15",
+      "sha256": "e69d48178cab1770e19af68de3f527e6384e5cc6e9c535693e7c089577b2456a"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_offset15",
+  "statement_sha256": "1b95c1ad07c53a4fd03b5283af0b120850ce90b5db2029e64c281314c6423dc7"
+}
