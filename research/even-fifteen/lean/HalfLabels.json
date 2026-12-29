@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "HalfLabels",
+      "sha256": "42c181133939b936b2998bffaff2ab413e1cdcbad40dd027bd6da6c57b164728"
+    }
+  ],
+  "theorem": "NumberCube.Half.labelings",
+  "statement_sha256": "d2bf3b4f98dd2ad9a035c380606e0b60d759adac293a8cec2c18f2a00664416c"
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "HalfFifteen",
+      "sha256": "dea3ce1a0c6c55f07c104caff9409db9c73592b8ba3fa67c7ffc22074e8a2719"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_minimum15",
+  "statement_sha256": "8a7e518326c353c87c05a07ca23ee6a8b4bdc60975f2f37a2e9d0603236c0147"
+}
