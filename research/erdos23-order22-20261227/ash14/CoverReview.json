@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "AshCoverage",
+        "sha256": "905e23cde12fa419a1118804227459d5e288d7d2838c25cccde61f058526b420",
+        "replay": "replaying AshCoverage"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "4b763a33de008eae756321358c4d6d568efedab8fc9221e2a1ae5d440f75ad5c",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "AshCoverage.coverage",
+    "statement": "AshCoverage.coverage :\n  AlderCoverage.covered.length = 3999 ∧\n    AlderCoverage.covered.Nodup ∧\n      AshUnion.large.length = 1616 ∧\n        AshUnion.large.Nodup ∧\n          (∀ P ∈ AlderCoverage.covered,\n              ∀ (H : BaseCut.Matrix 13), RangeTree.Peak H 8 36 54 → PrefixTree.slice H 11 = P → TwoTrees.Row13 H) ∧\n            ∀ P ∈ AshUnion.large, ¬∃ H, RangeTree.Peak H 7 36 56 ∧ PrefixTree.slice H 11 = P",
+    "statement_sha256": "43328d4753836e66ed92522d2060cacf009c214b2bd99ab78218f1835d135a18",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 333.072,
+  "indexed": true,
+  "library_id": 1435,
+  "reviewed_source_bytes": 793,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

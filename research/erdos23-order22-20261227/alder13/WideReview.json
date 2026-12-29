@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "AlderUnion",
+        "sha256": "975b05a836491b5bdd116b9ee2d4443420d75be8c75079acc7d5a40ad1ef257c",
+        "replay": "replaying AlderUnion"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "f9e4efb1da78c36d05d2b361d74f6a5babc8fac6a8c9445dfa48d40b1e815d97",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "AlderUnion.exclusions",
+    "statement": "AlderUnion.exclusions :\n  AlderMasks.masks.length = 48 ∧\n    AlderUnion.excluded.length = 3935 ∧\n      AlderUnion.excluded.Nodup ∧ ∀ P ∈ AlderUnion.excluded, ¬∃ H, RangeTree.Peak H 8 36 54 ∧ PrefixTree.slice H 11 = P",
+    "statement_sha256": "4eb11e15c53c1df1ce7e4300e61ac72e75512db26a6a764a9b88712c4c0ba928",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 195.767,
+  "indexed": true,
+  "library_id": 1416,
+  "reviewed_source_bytes": 4602,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

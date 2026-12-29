@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Alder22",
+      "sha256": "563614edf03b7af8e3f6da66d3f7bee8d5a5cf1dcc68a1050cbbd59365eaf5b6"
+    }
+  ],
+  "theorem": "Alder22.remaining",
+  "statement_sha256": "8dda91790d56f83c45561aea6eeca5d3295437ffcc1d92475cd8f483f09feee8"
+}

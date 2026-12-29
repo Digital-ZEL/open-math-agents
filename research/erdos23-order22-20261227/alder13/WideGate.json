@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "AlderUnion",
+      "sha256": "975b05a836491b5bdd116b9ee2d4443420d75be8c75079acc7d5a40ad1ef257c"
+    }
+  ],
+  "theorem": "AlderUnion.exclusions",
+  "statement_sha256": "4eb11e15c53c1df1ce7e4300e61ac72e75512db26a6a764a9b88712c4c0ba928"
+}

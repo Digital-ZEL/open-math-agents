@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Alder22",
+        "sha256": "563614edf03b7af8e3f6da66d3f7bee8d5a5cf1dcc68a1050cbbd59365eaf5b6",
+        "replay": "replaying Alder22"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "69a40ee6436be2f5af67f88b13f7635a7bd33ec3737d9cb73dc311f6128010ff",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Alder22.remaining",
+    "statement": "Alder22.remaining (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (right : BranchCut.Graph 14 → Option Core14.Row)\n  (small : Refined.Ready AlderCoverage.covered 0 8 36 54 11 s Finish64.hit)\n  (large : Refined.Ready TwinUnion.large 0 7 36 56 11 t (TwoBooleans.packed14 right)) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "8dda91790d56f83c45561aea6eeca5d3295437ffcc1d92475cd8f483f09feee8",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 296.007,
+  "indexed": true,
+  "library_id": 1433,
+  "reviewed_source_bytes": 2648,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

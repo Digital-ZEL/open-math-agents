@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Ash22",
+      "sha256": "e5371fe8359572df7c3285c5e3e9b8be1edc69930835b66086a3e9a1cb603bc9"
+    }
+  ],
+  "theorem": "Ash22.remaining",
+  "statement_sha256": "8bb2a0fa267391c5e74f93d8b01e1c24f3dc118dd70b612fd712cb4b870993f2"
+}

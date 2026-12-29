@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "AlderCoverage",
+      "sha256": "78ce7d0c607ad187b67d31343d89356a51604cd51d92d38bdecb0dd3f6a08496"
+    }
+  ],
+  "theorem": "AlderCoverage.coverage",
+  "statement_sha256": "d8a58d20662e9ab78364bb6fc1f3a83c1e632da518f6f69b6d08fcd5fc283030"
+}

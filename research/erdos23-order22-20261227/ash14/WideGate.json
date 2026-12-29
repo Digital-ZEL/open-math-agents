@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "AshUnion",
+      "sha256": "ca57cae3e811e97f13ecaf47902082ecc724c9a9a706ee6a04d01946bf3ca010"
+    }
+  ],
+  "theorem": "AshUnion.exclusions",
+  "statement_sha256": "8555ce2d3eba347296d506c8526b9d2e37ac29c8739c95381cc8eee2ca4e3b61"
+}

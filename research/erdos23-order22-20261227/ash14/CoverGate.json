@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "AshCoverage",
+      "sha256": "905e23cde12fa419a1118804227459d5e288d7d2838c25cccde61f058526b420"
+    }
+  ],
+  "theorem": "AshCoverage.coverage",
+  "statement_sha256": "43328d4753836e66ed92522d2060cacf009c214b2bd99ab78218f1835d135a18"
+}

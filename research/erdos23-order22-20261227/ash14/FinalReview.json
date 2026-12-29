@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Ash22",
+        "sha256": "e5371fe8359572df7c3285c5e3e9b8be1edc69930835b66086a3e9a1cb603bc9",
+        "replay": "replaying Ash22"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "fb91027c989cacf2b9a0dbfbc3489ac6c8dc8ce40ce259c24fe9f9a6d79a5a24",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Ash22.remaining",
+    "statement": "Ash22.remaining (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (right : BranchCut.Graph 14 → Option Core14.Row)\n  (small : Refined.Ready AlderCoverage.covered 0 8 36 54 11 s Finish64.hit)\n  (large : Refined.Ready AshUnion.large 0 7 36 56 11 t (TwoBooleans.packed14 right)) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "8bb2a0fa267391c5e74f93d8b01e1c24f3dc118dd70b612fd712cb4b870993f2",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 303.053,
+  "indexed": true,
+  "library_id": 1434,
+  "reviewed_source_bytes": 2639,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
