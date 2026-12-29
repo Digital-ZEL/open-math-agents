@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "LaurelCoverage",
+      "sha256": "8c8908503c82fa637bb0382d7d5ecb76db4e2ab8f4ad5a8d8ddbf5172fa93962"
+    }
+  ],
+  "theorem": "LaurelCoverage.coverage",
+  "statement_sha256": "7c7d05d6036c2331e240c8e66f2e306f23e5bac2c98f77ec8a189d0db26485e1"
+}

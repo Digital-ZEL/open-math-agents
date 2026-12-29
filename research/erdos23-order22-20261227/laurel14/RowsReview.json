@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "LaurelRows",
+        "sha256": "87ab2e432e81d99934fd28318f8360d7b743891dfdb3035a1bf693d92b18a53e",
+        "replay": "replaying LaurelRows"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "5a7602583cb400f36bdf13dd1a46d9fd5da43e826cadbf5948124edc39d25d53",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "LaurelRows.remaining",
+    "statement": "LaurelRows.remaining (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (left : Finset (PrefixTree.Edges 13))\n  (right : Finset (PrefixTree.Edges 14))\n  (cover13 : PoolLeaves.Represents (PoolLeaves.frontier JuniperCoverage.covered 0 8 36 54 11 s) left)\n  (cover14 : PoolLeaves.Represents (PoolLeaves.frontier LaurelUnion.large 0 7 36 56 11 t) right)\n  (small : PoolTable.Solved 8 Finish64.hit left) (large : PoolTable.Local14 right) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "fff7f4edcd4964733e438dc546b010064009e80bfd04d6e736bddc4d0714920c",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 520.158,
+  "indexed": true,
+  "library_id": 1590,
+  "reviewed_source_bytes": 815,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

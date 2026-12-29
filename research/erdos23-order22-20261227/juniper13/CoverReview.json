@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "JuniperCoverage",
+        "sha256": "d1f21088bf7834773b2bc102f5c4734de7968ee691deb1c6f2b8c6fbf2dd2092",
+        "replay": "replaying JuniperCoverage"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "cc7145b9ea0a52804090f9fd45ca6d926ecfa51ae1134c46c1363866902617ff",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "JuniperCoverage.coverage",
+    "statement": "JuniperCoverage.coverage :\n  JuniperCoverage.covered.length = 4559 ∧\n    JuniperCoverage.covered.Nodup ∧\n      ∀ P ∈ JuniperCoverage.covered,\n        ∀ (H : BaseCut.Matrix 13), RangeTree.Peak H 8 36 54 → PrefixTree.slice H 11 = P → TwoTrees.Row13 H",
+    "statement_sha256": "4bb3552537f69592e95f1ae43278922cd6808f3360ba3d2d440bbb284c1e47ef",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 576.459,
+  "indexed": true,
+  "library_id": 1589,
+  "reviewed_source_bytes": 1681,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

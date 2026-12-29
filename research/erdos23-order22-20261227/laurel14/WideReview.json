@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "LaurelUnion",
+        "sha256": "48a1be83177db076fc9a2a770dd35b7f2a3f7bed620cc15c2f254a5e5c6f4d7d",
+        "replay": "replaying LaurelUnion"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "3a48fdd57c22a314c6e1b32ee87b4d57ef01d860bad766a01f00923f5c170f4f",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "LaurelUnion.exclusions",
+    "statement": "LaurelUnion.exclusions :\n  LaurelMasks.masks.length = 24 ∧\n    LaurelUnion.large.length = 1752 ∧\n      LaurelUnion.large.Nodup ∧ ∀ P ∈ LaurelUnion.large, ¬∃ H, RangeTree.Peak H 7 36 56 ∧ PrefixTree.slice H 11 = P",
+    "statement_sha256": "710f6676ee777562b2076094faeaf7492596f4be3b6576c235f1a526e7b0280e",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 231.59,
+  "indexed": true,
+  "library_id": 1584,
+  "reviewed_source_bytes": 3215,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

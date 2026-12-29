@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "LaurelUnion",
+      "sha256": "48a1be83177db076fc9a2a770dd35b7f2a3f7bed620cc15c2f254a5e5c6f4d7d"
+    }
+  ],
+  "theorem": "LaurelUnion.exclusions",
+  "statement_sha256": "710f6676ee777562b2076094faeaf7492596f4be3b6576c235f1a526e7b0280e"
+}

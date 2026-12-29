@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "LaurelCheck",
+      "sha256": "57e31141049542396df7db61e720dc603bb6d311a77875299431970e6b27b5c6"
+    }
+  ],
+  "theorem": "LaurelCheck.checked",
+  "statement_sha256": "ec3afae0ecc5cf19ca83cb24a8df430fa04a0141286e7b06f19231bec0a2fed6"
+}

@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "LaurelCoverage",
+        "sha256": "8c8908503c82fa637bb0382d7d5ecb76db4e2ab8f4ad5a8d8ddbf5172fa93962",
+        "replay": "replaying LaurelCoverage"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "eb332397b4572fb21ace8760fc2e3a86bb6fc065f3c24dc4423a926d72e75275",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "LaurelCoverage.coverage",
+    "statement": "LaurelCoverage.coverage :\n  JuniperCoverage.covered.length = 4559 ∧\n    JuniperCoverage.covered.Nodup ∧\n      LaurelUnion.large.length = 1752 ∧\n        LaurelUnion.large.Nodup ∧\n          (∀ P ∈ JuniperCoverage.covered,\n              ∀ (H : BaseCut.Matrix 13), RangeTree.Peak H 8 36 54 → PrefixTree.slice H 11 = P → TwoTrees.Row13 H) ∧\n            ∀ P ∈ LaurelUnion.large, ¬∃ H, RangeTree.Peak H 7 36 56 ∧ PrefixTree.slice H 11 = P",
+    "statement_sha256": "7c7d05d6036c2331e240c8e66f2e306f23e5bac2c98f77ec8a189d0db26485e1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 561.33,
+  "indexed": true,
+  "library_id": 1593,
+  "reviewed_source_bytes": 828,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

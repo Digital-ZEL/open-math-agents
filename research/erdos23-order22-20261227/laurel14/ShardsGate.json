@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "PoolShards",
+      "sha256": "0d35b60b8c3cdc073658967c52d66855b049e3c36c1c87f0f3ce12522758e6ce"
+    }
+  ],
+  "theorem": "PoolShards.assemble",
+  "statement_sha256": "8924d4897ee0cec0f3146fdd8726a3b6a1afe2b4c19ae916f105101514c2fa84"
+}

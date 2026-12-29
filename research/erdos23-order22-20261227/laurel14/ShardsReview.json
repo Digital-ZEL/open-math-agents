@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "PoolShards",
+        "sha256": "0d35b60b8c3cdc073658967c52d66855b049e3c36c1c87f0f3ce12522758e6ce",
+        "replay": "replaying PoolShards"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "6b124d48da199a9664e5aacbac3d3868657525f039b482d9ac664f205bb179ea",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "PoolShards.assemble",
+    "statement": "PoolShards.assemble {n m : ℕ} (skip : List (PrefixTree.Edges n)) (z : Fin n) (a lo hi k : ℕ) (s : Adaptive.Hints n)\n  (levels : ℕ → Finset (PrefixTree.Edges n)) (roots reps : Fin m → Finset (PrefixTree.Edges n))\n  (link : Fin m → PrefixTree.Edges n → PoolLinks.Link n)\n  (steps : PoolShards.chain a (OpenSetBound.screen z lo hi a s) k levels = true)\n  (placed : PoolShards.assigned skip (levels k) roots = true)\n  (walks : ∀ (i : Fin m), PoolShards.part z a lo hi k s (roots i) (reps i) (link i) = true) :\n  PoolLeaves.Represents (PoolLeaves.frontier skip z a lo hi k s) (Finset.univ.biUnion reps)",
+    "statement_sha256": "8924d4897ee0cec0f3146fdd8726a3b6a1afe2b4c19ae916f105101514c2fa84",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 335.619,
+  "indexed": true,
+  "library_id": 1579,
+  "reviewed_source_bytes": 2497,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

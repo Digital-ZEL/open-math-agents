@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Juniper22",
+        "sha256": "dc624ee4eb52ef58be273750bb2c4c8a3fbb6d9d1526830e8b242826f9b8a176",
+        "replay": "replaying Juniper22"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "3f8384261114c8fb41537361cf9814ce1bafea2254e207f11db56186e4fd67da",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Juniper22.remaining",
+    "statement": "Juniper22.remaining (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (right : BranchCut.Graph 14 → Option Core14.Row)\n  (small : PoolWalk.Ready JuniperCoverage.covered 0 8 36 54 11 s Finish64.hit)\n  (large : PoolWalk.Ready RowanUnion.large 0 7 36 56 11 t (TwoBooleans.packed14 right)) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "07a02cbd6cfaf9ade6bf7ab0716a6bc8c1824d5593bb6c4caaada95e7cf5d232",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 560.991,
+  "indexed": true,
+  "library_id": 1591,
+  "reviewed_source_bytes": 2937,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

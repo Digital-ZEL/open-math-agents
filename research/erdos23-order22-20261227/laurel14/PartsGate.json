@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "LaurelParts",
+      "sha256": "cd8231bca703ec0dc6abb27ddde1576fb40650a2023b1e428ef6996b1b3e5529"
+    }
+  ],
+  "theorem": "LaurelParts.remaining",
+  "statement_sha256": "efcab6b265b95244ffaaea2336b5688485059acf25f887932029b3b59042869f"
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "JuniperUnion",
+      "sha256": "26594859103cbf2c1c9357ea60ca3a66b8b13262f694e45f690af5ab6fea53be"
+    }
+  ],
+  "theorem": "JuniperUnion.exclusions",
+  "statement_sha256": "15964e3e02863671ec247a2035ae58c220e586aab018313daf741f10b1a591d1"
+}

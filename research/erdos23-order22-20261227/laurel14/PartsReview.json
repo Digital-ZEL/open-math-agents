@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "LaurelParts",
+        "sha256": "cd8231bca703ec0dc6abb27ddde1576fb40650a2023b1e428ef6996b1b3e5529",
+        "replay": "replaying LaurelParts"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "2679bbd3a20ae827dffc5271d8dfbb0e5b647cc15319c9240381a64260ea6c93",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "LaurelParts.remaining",
+    "statement": "LaurelParts.remaining {u v : ℕ} (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (L : ℕ → Finset (PrefixTree.Edges 13))\n  (R : ℕ → Finset (PrefixTree.Edges 14)) (roots13 reps13 : Fin u → Finset (PrefixTree.Edges 13))\n  (roots14 reps14 : Fin v → Finset (PrefixTree.Edges 14)) (map13 : Fin u → PrefixTree.Edges 13 → PoolLinks.Link 13)\n  (map14 : Fin v → PrefixTree.Edges 14 → PoolLinks.Link 14)\n  (steps13 : PoolShards.chain 8 (OpenSetBound.screen 0 36 54 8 s) 11 L = true)\n  (steps14 : PoolShards.chain 7 (OpenSetBound.screen 0 36 56 7 t) 11 R = true)\n  (placed13 : PoolShards.assigned JuniperCoverage.covered (L 11) roots13 = true)\n  (placed14 : PoolShards.assigned LaurelUnion.large (R 11) roots14 = true)\n  (walk13 : ∀ (i : Fin u), PoolShards.part 0 8 36 54 11 s (roots13 i) (reps13 i) (map13 i) = true)\n  (walk14 : ∀ (i : Fin v), PoolShards.part 0 7 36 56 11 t (roots14 i) (reps14 i) (map14 i) = true)\n  (small : ∀ (i : Fin u), PoolTable.Solved 8 Finish64.hit (reps13 i))\n  (large : ∀ (i : Fin v), PoolTable.Local14 (reps14 i)) : OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "efcab6b265b95244ffaaea2336b5688485059acf25f887932029b3b59042869f",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 427.039,
+  "indexed": true,
+  "library_id": 1596,
+  "reviewed_source_bytes": 1532,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

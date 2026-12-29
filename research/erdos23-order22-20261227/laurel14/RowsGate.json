@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "LaurelRows",
+      "sha256": "87ab2e432e81d99934fd28318f8360d7b743891dfdb3035a1bf693d92b18a53e"
+    }
+  ],
+  "theorem": "LaurelRows.remaining",
+  "statement_sha256": "fff7f4edcd4964733e438dc546b010064009e80bfd04d6e736bddc4d0714920c"
+}

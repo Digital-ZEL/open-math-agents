@@ -1,0 +1,13 @@
+{
+  "scope": "external inventory only",
+  "roots": 82583,
+  "groups": 128,
+  "children": 1103086,
+  "lightest": 8617,
+  "heaviest": 8618,
+  "sha256": {
+    "roots": "e41fe847cdbd1729e943418b4fcfd91076ca995313c688345634d01829ca538f",
+    "children": "09fc1cad3ee50aa90eac04b34b03584ff700018390e91e59c953ce6fbff132c3",
+    "table": "710a637fa3d617a81242c1c4563ef742e6e23f2c2e6d0358634329e05c45a782"
+  }
+}

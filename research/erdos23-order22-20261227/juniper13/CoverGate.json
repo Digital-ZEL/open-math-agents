@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "JuniperCoverage",
+      "sha256": "d1f21088bf7834773b2bc102f5c4734de7968ee691deb1c6f2b8c6fbf2dd2092"
+    }
+  ],
+  "theorem": "JuniperCoverage.coverage",
+  "statement_sha256": "4bb3552537f69592e95f1ae43278922cd6808f3360ba3d2d440bbb284c1e47ef"
+}

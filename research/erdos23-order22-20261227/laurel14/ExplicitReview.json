@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "LaurelCheck",
+        "sha256": "57e31141049542396df7db61e720dc603bb6d311a77875299431970e6b27b5c6",
+        "replay": "replaying LaurelCheck"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "ffc8f3d7ad75b14c23eb8a288362c80994e7d8a1fe443ffe89fb0c4300ac975d",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "LaurelCheck.checked",
+    "statement": "LaurelCheck.checked (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (left : Finset (PrefixTree.Edges 13))\n  (right : Finset (PrefixTree.Edges 14)) (map13 : PrefixTree.Edges 13 → PoolLinks.Link 13)\n  (map14 : PrefixTree.Edges 14 → PoolLinks.Link 14) (u : PrefixTree.Edges 13 → ProofLeaves.Proposal 13)\n  (v : PrefixTree.Edges 14 → ProofLeaves.Proposal 14) (row : PrefixTree.Edges 14 → Option Core14.Row)\n  (links13 : PoolLinks.check JuniperCoverage.covered 0 8 36 54 11 s left map13 = true)\n  (links14 : PoolLinks.check LaurelUnion.large 0 7 36 56 11 t right map14 = true)\n  (proof13 : (WalkLeaves.every left fun F => ProofLeaves.accept Finish64.hit 8 F (u F)) = true)\n  (proof14 :\n    (WalkLeaves.every right fun F => ProofLeaves.accept (TwoBooleans.packed14 fun x => row F) 7 F (v F)) = true) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "ec3afae0ecc5cf19ca83cb24a8df430fa04a0141286e7b06f19231bec0a2fed6",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 528.804,
+  "indexed": true,
+  "library_id": 1594,
+  "reviewed_source_bytes": 1317,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

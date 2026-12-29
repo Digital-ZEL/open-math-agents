@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "JuniperUnion",
+        "sha256": "26594859103cbf2c1c9357ea60ca3a66b8b13262f694e45f690af5ab6fea53be",
+        "replay": "replaying JuniperUnion"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "7fd35f584d71501790bba0a5dd9bc7172e23b77a79a26a4dd00ebd74856798ce",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "JuniperUnion.exclusions",
+    "statement": "JuniperUnion.exclusions :\n  JuniperMasks.masks.length = 96 ∧\n    JuniperUnion.excluded.length = 4495 ∧\n      JuniperUnion.excluded.Nodup ∧\n        ∀ P ∈ JuniperUnion.excluded, ¬∃ H, RangeTree.Peak H 8 36 54 ∧ PrefixTree.slice H 11 = P",
+    "statement_sha256": "15964e3e02863671ec247a2035ae58c220e586aab018313daf741f10b1a591d1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 247.316,
+  "indexed": true,
+  "library_id": 1585,
+  "reviewed_source_bytes": 7799,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
