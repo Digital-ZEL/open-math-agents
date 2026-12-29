@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "More13",
+        "sha256": "d4cc4c71b41cbfeb98bff755f90a55de13f05af4b53423e79d3c15b28ea02408",
+        "replay": "replaying More13"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "21927c61c55896aba65baa4028b1b00a48098550f40ddf688a61b7f73e70e4a9",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "More13.exclusions",
+    "statement": "More13.exclusions :\n  SmallMasks.masks.length = 512 ∧\n    More13.excluded.length = 3247 ∧\n      More13.excluded.Nodup ∧ ∀ P ∈ More13.excluded, ¬∃ H, RangeTree.Peak H 8 36 54 ∧ PrefixTree.slice H 11 = P",
+    "statement_sha256": "47df34d61bf87f8e80570149438465735b9469b6cfe73c3fe6b9e7bdfaf3c154",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 528.795,
+  "indexed": true,
+  "library_id": 1241,
+  "reviewed_source_bytes": 1137,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

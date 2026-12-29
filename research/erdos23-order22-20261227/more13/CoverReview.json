@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "CompletePrefixes",
+        "sha256": "09ac63e225b2dcc55fafd77811130de1e63a495023f2cb0a145650e50324eb95",
+        "replay": "replaying CompletePrefixes"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "d65f99c3628d1b9c4a8e1b0a5924ba71b5c4f3733e2c94d9b4385ba54f3dbda3",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "CompletePrefixes.coverage",
+    "statement": "CompletePrefixes.coverage :\n  CompletePrefixes.covered.length = 3311 ∧\n    CompletePrefixes.covered.Nodup ∧\n      ∀ P ∈ CompletePrefixes.covered,\n        ∀ (H : BaseCut.Matrix 13), RangeTree.Peak H 8 36 54 → PrefixTree.slice H 11 = P → TwoTrees.Row13 H",
+    "statement_sha256": "6feee593bfefcd78c5b0177ccff8beb7dbebb337ccb9ad151f10902bec624292",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 430.461,
+  "indexed": true,
+  "library_id": 1239,
+  "reviewed_source_bytes": 1635,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

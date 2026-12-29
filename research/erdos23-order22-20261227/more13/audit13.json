@@ -1,0 +1,13 @@
+{
+  "selected": 512,
+  "excluded": 3247,
+  "remaining": 83895,
+  "audit": {
+    "subsets": 6316032,
+    "eligible": 10409,
+    "empty": 1798,
+    "descent": 1286,
+    "permutation": 2495,
+    "range": 4830
+  }
+}

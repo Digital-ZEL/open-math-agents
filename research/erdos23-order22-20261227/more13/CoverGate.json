@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "CompletePrefixes",
+      "sha256": "09ac63e225b2dcc55fafd77811130de1e63a495023f2cb0a145650e50324eb95"
+    }
+  ],
+  "theorem": "CompletePrefixes.coverage",
+  "statement_sha256": "6feee593bfefcd78c5b0177ccff8beb7dbebb337ccb9ad151f10902bec624292"
+}

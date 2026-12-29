@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Both22",
+      "sha256": "2843598af874c668558fe5be39c461e672cc21cf4749af7b1addb11c13c4f430"
+    }
+  ],
+  "theorem": "Both22.remaining",
+  "statement_sha256": "dee6e608dbdec55ad89c0ebb78be1c8aba75ca47c66b9bed63ead8c3d2d9f205"
+}
