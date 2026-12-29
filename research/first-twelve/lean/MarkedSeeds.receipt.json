@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "MarkedSeeds",
+        "sha256": "05828ac33e66bd31d413a0654c77dbb2fa3c3bb4318f2e42ed5abebb1a7d38fc",
+        "replay": "replaying MarkedSeeds"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "0ace7e45125885e89e656f2775add7461c9442851747e0cee1391317f27a62f0",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.MarkedLines.firstEight",
+    "statement": "NumberCube.MarkedLines.firstEight (j t q : ℕ) (hj : j ≤ 5) (ht : 1 ≤ t) (hu : t ≤ 8) :\n  NumberCube.MarkedLines.Labeled j q t",
+    "statement_sha256": "e8c5203fbfbb22500b70f7273f64a1d2b126c836afbf3c83f432175e3589ae04",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "c99d1761df5786096b79feaf0439ec674897635288e476e7c809534c0111c9c9"
+  },
+  "seconds": 14.057,
+  "indexed": true,
+  "library_id": 1541,
+  "reviewed_source_bytes": 28052,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

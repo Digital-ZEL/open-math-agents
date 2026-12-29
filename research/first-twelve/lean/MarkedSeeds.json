@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "MarkedSeeds",
+      "sha256": "05828ac33e66bd31d413a0654c77dbb2fa3c3bb4318f2e42ed5abebb1a7d38fc"
+    }
+  ],
+  "theorem": "NumberCube.MarkedLines.firstEight",
+  "statement_sha256": "e8c5203fbfbb22500b70f7273f64a1d2b126c836afbf3c83f432175e3589ae04"
+}

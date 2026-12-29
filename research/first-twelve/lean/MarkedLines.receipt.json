@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "MarkedLines",
+        "sha256": "d375ed642291fe1afbbd43105df425b23ec239eb7f6022ca67b48fca8feb293e",
+        "replay": "replaying MarkedLines"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "11f4ae3ababc275d34017b2717b0936b77d42d24dcde750804123c40c6011711",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.MarkedLines.seedComplete",
+    "statement": "NumberCube.MarkedLines.seedComplete (alt : Bool) (j m U V ptr : ℕ) (p : NumberCube.OddLabels.Pattern) (B : m < p.a + 2)\n  (g : NumberCube.MarkedLines.Good p (m + 74 + 24 * j))\n  (cert : NumberCube.Sparse.allBelow 8 (74 + 24 * j) (NumberCube.MarkedLines.trial alt j m U V ptr p) = true) (q : ℕ) :\n  NumberCube.MarkedLines.Labeled j q m",
+    "statement_sha256": "b91cf5f5e5fa2260a468205e9947b9512f183e2ef8fed1ff0afbc80d9e74a794",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "54d08f98ca5aaddd1da8b0edd410bb2cde19367fb8c6981bd4a2ff72be8dd47a"
+  },
+  "seconds": 81.833,
+  "indexed": true,
+  "library_id": 1540,
+  "reviewed_source_bytes": 9870,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

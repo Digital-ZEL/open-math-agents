@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "MarkedMore",
+      "sha256": "ef67d7b8a870623634518a69b9d3723cdafaffd8689d4657c300cf6332aaab27"
+    }
+  ],
+  "theorem": "NumberCube.MarkedLines.firstTwelve",
+  "statement_sha256": "e103a9d27981e11caf35588f84bd58f106a1fa33a3a6350fc6e0921194dbda54"
+}
