@@ -1,0 +1,25 @@
+[
+  {
+    "order": 13,
+    "input": 87142,
+    "removed": {
+      "descent": 2735,
+      "more13": 512,
+      "roots64": 64
+    },
+    "remaining": 83831,
+    "sha256": "af4faa0d974d7873ff60e9348a2b087c9b28f33c6302c0c44f5b4110b5b8218c"
+  },
+  {
+    "order": 14,
+    "input": 94641,
+    "removed": {
+      "descent": 454,
+      "deeper14": 64,
+      "wide14": 448,
+      "horizon14": 512
+    },
+    "remaining": 93163,
+    "sha256": "92b18f0622ad3ab7103184320ae0a69234c13917778bf2511ce8324ac55671a0"
+  }
+]
