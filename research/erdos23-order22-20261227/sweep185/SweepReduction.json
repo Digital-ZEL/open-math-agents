@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "SweepReduction",
+      "sha256": "db77895fb1c13b581fa77eea399d99f317da94cedb7819efbe96479289b8ae19"
+    }
+  ],
+  "theorem": "SweepReduction.checked",
+  "statement_sha256": "2aeb0bb56a61447c67fe2b915d11c4e7bc52592a3ec8de262f9827a184052d5d"
+}

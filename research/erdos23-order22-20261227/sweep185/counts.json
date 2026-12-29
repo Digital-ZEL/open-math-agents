@@ -1,0 +1,16 @@
+{
+  "13": {
+    "supplied": 82384,
+    "weighted": 133,
+    "remaining": 82251,
+    "inventory_sha256": "12fc2c60c914a49f524c5e81949a5a14f3d6b9e468bb821577451f2f133f4192",
+    "minimal": 84
+  },
+  "14": {
+    "supplied": 92760,
+    "weighted": 52,
+    "remaining": 92708,
+    "inventory_sha256": "565a0c5504b71ed1fc5f8c5fb918269bf2719822009f128a77d436630d089550",
+    "minimal": 28
+  }
+}

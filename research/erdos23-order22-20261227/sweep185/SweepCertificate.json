@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "SweepCertificate",
+      "sha256": "a338d2204ccbb1652ef080ceebcfb74cba8412f58c16066c40a49f6e282c9b8a"
+    }
+  ],
+  "theorem": "SweepTransfer.verified",
+  "statement_sha256": "9d392d01398dfc4dd83a6d482657aa27e7a3d03b74546d769c7aaaed080fc123"
+}
