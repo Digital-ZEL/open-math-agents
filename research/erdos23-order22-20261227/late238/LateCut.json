@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "LateCut",
+      "sha256": "7916ae0a769626686ba33d5491db8998d1052a29f880ba76a3e7f6005539de76"
+    }
+  ],
+  "theorem": "LateReduction.checked",
+  "statement_sha256": "c501117f21c76f5b5e2c281c29ce6f54b087672fe813279d213671834b65a175"
+}
