@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "PrefixCutBudget",
+      "sha256": "9651b8282a7cc8cae17de4030a0d707d3c387348826cee2a7c44d244a5ebfcd4"
+    }
+  ],
+  "theorem": "PrefixCutBudget.sufficient",
+  "statement_sha256": "7a8bb1584b2e496be86f410e91e9830926ca32c9e92e19a023d58ad58f795350"
+}

@@ -1,0 +1,10 @@
+{
+  "Full": {
+    "seconds": 107.07,
+    "peak_RSS_KiB": 25986508
+  },
+  "Grouped": {
+    "seconds": 190.83,
+    "peak_RSS_KiB": 41962288
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "DensePoolPilot",
+      "sha256": "84c7a3f9f09a34919c9df4a95e572f31930091e939ef2112802c517d559440be"
+    }
+  ],
+  "theorem": "DensePool.verified",
+  "statement_sha256": "19a4e8b1032d3c47669422d7c28ebd5ed98a2aa4e7a8bf541f639b55fa9c61f1"
+}
