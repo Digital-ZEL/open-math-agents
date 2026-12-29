@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ShiftWindow",
+      "sha256": "99e3ea4c3badc9ab8608439b70c5c9b37fa893b5f2e12c93c5a1b31e5281f7c0"
+    }
+  ],
+  "theorem": "ShiftWindow.locality",
+  "statement_sha256": "ffbbd5fd39714b330683f7addaeb42a158e38edea5e7cc81693ef7d33b61e9c1"
+}
