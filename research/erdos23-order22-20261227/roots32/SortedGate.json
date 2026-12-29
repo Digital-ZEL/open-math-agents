@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "BirchCount",
+      "sha256": "52c80687b57f5e9733217d40f1878401565765e867d4e4055cb97ae137c2e608"
+    }
+  ],
+  "theorem": "BirchCount.verified",
+  "statement_sha256": "3721cb22748e6b571df2f224fdb86dd50e0deca22538888a01cae730529eae15"
+}

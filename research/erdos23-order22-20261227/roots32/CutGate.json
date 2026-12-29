@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "BirchCut",
+      "sha256": "86c1e4a15348c3d1f1d7e0e2d07e79fe79749b4e6aa02f12f8e41630aa1cdf77"
+    }
+  ],
+  "theorem": "BirchCut.bound",
+  "statement_sha256": "3d37b88eb1951053fe4d3941996fe596df87378f7f3ef1c14c1d3f50955f373d"
+}

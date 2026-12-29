@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "BirchRoots",
+        "sha256": "0d39724d79ccbde8fe8f7b1c8593299042552b44451cee7ebb36160ead6664ee",
+        "replay": "replaying BirchRoots"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "17eda9aaccdde1c1e66a28f710bb59b0df87a14c801b1b59efacf42acb21feaf",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "BirchRoots.sound",
+    "statement": "BirchRoots.sound (H : BaseCut.Matrix 13) (peak : RangeTree.Peak H 8 36 54) (v : ℕ) (h : v ∈ BirchRoots.roots)\n  (he : PrefixTree.slice H 11 = LiveBranch.unpack v) : LiveBranch.Valid H",
+    "statement_sha256": "e10035a5584da89380e99daac1cfcb824f15e5db604a3b8256f4c50fbecbf72b",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 38.373,
+  "indexed": true,
+  "library_id": 1150,
+  "reviewed_source_bytes": 542,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

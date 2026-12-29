@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "BirchCount",
+        "sha256": "52c80687b57f5e9733217d40f1878401565765e867d4e4055cb97ae137c2e608",
+        "replay": "replaying BirchCount"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "c25f464a04d03a781bb7acf779719ee396aa1949a1f7db4cd739be51aea394fe",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "BirchCount.verified",
+    "statement": "BirchCount.verified :\n  BirchCount.parents.length = 792 ∧\n    BirchCount.parents.Nodup ∧\n      BirchCount.terminals.length = 15386 ∧\n        BirchCount.terminals.Nodup ∧\n          BirchCount.groups.all KeyGroups.fits = true ∧\n            MergeKeys.projects BirchCount.parents BirchRoots.roots = true ∧\n              (BirchRoots.roots.all fun r => BirchCount.parents.any fun p => p % 2 ^ 55 == r) = true",
+    "statement_sha256": "3721cb22748e6b571df2f224fdb86dd50e0deca22538888a01cae730529eae15",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 69.369,
+  "indexed": true,
+  "library_id": 1152,
+  "reviewed_source_bytes": 1526,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

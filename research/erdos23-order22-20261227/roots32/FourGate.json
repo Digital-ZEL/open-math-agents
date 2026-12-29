@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "BirchRoots",
+      "sha256": "0d39724d79ccbde8fe8f7b1c8593299042552b44451cee7ebb36160ead6664ee"
+    }
+  ],
+  "theorem": "BirchRoots.sound",
+  "statement_sha256": "e10035a5584da89380e99daac1cfcb824f15e5db604a3b8256f4c50fbecbf72b"
+}

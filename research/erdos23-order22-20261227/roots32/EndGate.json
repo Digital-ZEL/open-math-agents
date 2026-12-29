@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Birch22",
+      "sha256": "aea71ad3992d275bffaa7983bbd13a9160896e0377ca5198fd40695e2457b464"
+    }
+  ],
+  "theorem": "Birch22.remaining",
+  "statement_sha256": "11973e5276d5ed8c0898b1cdabb6569cba8969b7b8c1d45c6387f7f959853965"
+}
