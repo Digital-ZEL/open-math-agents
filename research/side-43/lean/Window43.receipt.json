@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Window43",
+        "sha256": "8d7e8f80022cb4211edde1d40f6c5e3832cc502a897a603469a3bff680cf6a59",
+        "replay": "replaying Window43"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "f46abd75c783b63bbeaf1ebfc1e5467395cacd9a59e86cd3666cf741302e4a90",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.window43",
+    "statement": "NumberCube.window43 (a : ℤ) (lo : 1393 ≤ NumberCube.endStart 43 a) (hi : NumberCube.endStart 43 a ≤ 1408) :\n  IsLeast (NumberCube.fixedSupport 43 a)\n    (if NumberCube.endStart 43 a = 1393 then 2774 else if NumberCube.endStart 43 a = 1408 then 2776 else 2775)",
+    "statement_sha256": "c9f6d57184ebce226769b0339e04827befe063fffc23773542932971e1ac7e98",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "bb050f469bb278051d9fd89b678eb48eed04623d0f57c8e62f302e5bb4601b11"
+  },
+  "seconds": 6.925,
+  "indexed": true,
+  "library_id": 1137,
+  "reviewed_source_bytes": 2087,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Band43Part8",
+        "sha256": "8b7ce13cf3c8cac1dd3a75c624d0f577d42cb32a223c2d3e2456a8ae41095148",
+        "replay": "replaying Band43Part8"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "0ccefb3bd036190c37851dcbf406d0c0a9661bf956fc9a738d1339be31454946",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Band43Part8.sharp",
+    "statement": "NumberCube.Band43Part8.sharp (a : ℤ) (h : NumberCube.endStart 43 a ∈ NumberCube.Band43Part8.starts) :\n  IsLeast (NumberCube.fixedSupport 43 a) (NumberCube.correctedFloor 43 a)",
+    "statement_sha256": "b0dab91a3138b6cd92f988a5b32b7f172afc7a0d862fad60b9a2cd3cec1b5ce1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "2cec15264ecd8f22e2c2f38d3346c67bfe1fc3c8d0600cd6c6716232f8d99ddc"
+  },
+  "seconds": 385.159,
+  "indexed": true,
+  "library_id": 1135,
+  "reviewed_source_bytes": 554710,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
