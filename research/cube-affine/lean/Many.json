@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Many",
+      "sha256": "ec5fe1c68cc0f3071aaadcaad07708dcfdaf43849a9759f51ba943b3f17b6837"
+    }
+  ],
+  "theorem": "NumberCube.Half.many",
+  "statement_sha256": "ec0fb534e3bfd6104d6b33d083a523f74ed6b319cd72b0666416bdc97f4513c4"
+}

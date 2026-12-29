@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "SevenStart",
+      "sha256": "c076c53dbe1a00bb71a508ed8508d1c936a37e22daa194061be319534795a519"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_SevenStart",
+  "statement_sha256": "66c4c9f7970b3cf86cf6c1a6a76cf7f35a1962aa6220916c2a426931d11b9cea"
+}

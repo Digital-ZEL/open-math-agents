@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ThreeFar",
+      "sha256": "e92f22ece806caa55b209d31516a34fd9aff1ab06d2f276755318c1849507e9f"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_ThreeFar",
+  "statement_sha256": "ab0b57ebf699efd2c9abdd4416ba765ceddfa646e62872acd0594df3ac22bb04"
+}

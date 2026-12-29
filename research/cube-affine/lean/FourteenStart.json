@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "FourteenStart",
+      "sha256": "5eb8f48f82ff79972651b115ac2c9f3123cf6acde3d5165f2db681cace39a801"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_FourteenStart",
+  "statement_sha256": "f6b0572ba8397299700112fe721ad994e530c47d049652b25de2bad69e7f3934"
+}

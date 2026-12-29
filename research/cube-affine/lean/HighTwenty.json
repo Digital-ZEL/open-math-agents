@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "HighTwenty",
+      "sha256": "d09a37f4e2fb4e4f1b396a7e36e19767b8c997fac06e338dd57e283253a06c03"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_HighTwenty",
+  "statement_sha256": "ddb889ca44deeda35a49d079f02a9f54633167d700b2df3f1103a77921a5f509"
+}

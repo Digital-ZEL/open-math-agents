@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "DualP2AtN3Even",
+      "sha256": "fa0152b3325d4820e57417bf22e3d6365e8bf11eff35590d6f37ed0fc989f020"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_DualP2AtN3Even",
+  "statement_sha256": "5e683eb94e6ab682f4d52603d4c9dfbde2d60a283d4eb60be792ed458d2843a2"
+}

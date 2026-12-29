@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "MidBands",
+      "sha256": "e7d01e2d0f337c97aee80859871a25203966e5b9840394c4fd7b571ff1ab5cf0"
+    }
+  ],
+  "theorem": "NumberCube.Half.midpoint",
+  "statement_sha256": "bb792f70b73ec5a3510868d58c06ec090be4986a8be5d814e4251bead87477dd"
+}

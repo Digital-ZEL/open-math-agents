@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "SmallStart",
+      "sha256": "d0e48f03ee1f975aa418a2e07d79af1a2d4e4c2ea609773dbb125fa42f0398f9"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_SmallStart",
+  "statement_sha256": "5df21682856b3f2cdebf737d475f8f0c4a91f07e14579a25cd2f3d16e779bc70"
+}

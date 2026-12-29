@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ThreeHigh",
+      "sha256": "e8ae989ad8dbc0477c8e1c932f9f6f539d42c13e8da277a1d8f1513868d7cda5"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_ThreeHigh",
+  "statement_sha256": "787d6bfbe4c0e71455d4bd8f49bb3ae52dc48488768b6eb324b2b0afcc3ee51c"
+}

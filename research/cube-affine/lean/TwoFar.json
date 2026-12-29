@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "TwoFar",
+      "sha256": "59c4dc1a2f042ace3804c2c297d715dea4303dd46071f00ddc04195c7fcad729"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_TwoFar",
+  "statement_sha256": "686fb2e474461997c3f549fbe90c8dafdb454e8264d5a708a80f2fb44992f1c0"
+}

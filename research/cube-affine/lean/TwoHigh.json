@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "TwoHigh",
+      "sha256": "f11a1b7d47229a71895e22223ac22c404b354df74a6f7b1640d2418ac1e1381f"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_TwoHigh",
+  "statement_sha256": "bc50990c8037d62641597d0d4186297891116bc9d1b7dcc64d973a930c3399de"
+}

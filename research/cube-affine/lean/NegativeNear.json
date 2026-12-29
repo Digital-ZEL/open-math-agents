@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "NegativeNear",
+      "sha256": "1127f90ff1f53fd51674b55fa28f4c734a75c0f30e840b4ec42e06415bdb2a87"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_NegativeNear",
+  "statement_sha256": "954d9b77081dd77b9f394a7708a77046add5dc0f1314978555285c47c53258f5"
+}

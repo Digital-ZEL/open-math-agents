@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Center",
+      "sha256": "65d72133c8d2036c8509605b3df7e4509d269f9a8595bc048d13a143bd0600e5"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_Center",
+  "statement_sha256": "2ce7ad48f8bb4e26bc0113f429eaf6944bac8483b0167a4b8ba00fa15bbe750b"
+}

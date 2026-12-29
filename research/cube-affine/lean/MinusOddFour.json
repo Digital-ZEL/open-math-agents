@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "MinusOddFour",
+      "sha256": "4e985e1428f6dcc0842ed2afa565dd6ef64c0cc420f5a1b3dbfc58183113760f"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_MinusOddFour",
+  "statement_sha256": "283de7f64fef716f6868053e40be6032b17dcbf32f3aec74bf02675751d7fa49"
+}

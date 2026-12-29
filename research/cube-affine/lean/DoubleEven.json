@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "DoubleEven",
+      "sha256": "46e1f02c095689dbb04394f25d9408cce717c73f857ef923251f682ed195b904"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_DoubleEven",
+  "statement_sha256": "2a4b9d127fea386be749fa197e9a90577cd8f9c5f40965d0a4e6aca8a7515947"
+}

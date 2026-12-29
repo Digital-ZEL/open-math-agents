@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "TwoNine",
+      "sha256": "8d66f7cd93c077e42bdf27cdfd220e8ae6052962833844f6df399c4f8e64739b"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_TwoNine",
+  "statement_sha256": "fe17e93a5d4f102a6d274aaa7f17623e3778b4a29fc2e293f6ed2072b675f594"
+}

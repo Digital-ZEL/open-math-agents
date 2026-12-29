@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "FourUp",
+      "sha256": "304d7b0ddb512ba8cb8292ba80c7ee7155b673ab23844f243c9541ce7da3fba2"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_FourUp",
+  "statement_sha256": "b205c7b40bc83df981d288f75f459ca1f7818bbfc5ccef9c2665689a5eec17ed"
+}

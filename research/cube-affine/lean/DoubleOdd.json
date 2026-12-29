@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "DoubleOdd",
+      "sha256": "7aa42206d0eb8e6727bac315b734b194cb1b9d08df7a76aa54ab2fc14a7a7afe"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_DoubleOdd",
+  "statement_sha256": "071bc72928eb6df403ee11a37ec0ab4729bbe091ba9b42b588d71fb8a5a0bb51"
+}

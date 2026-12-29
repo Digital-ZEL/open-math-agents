@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "CenterMore",
+      "sha256": "4ca3010384aab24840bdace839b402905deed53ff7831503528ad7c4855d1259"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_CenterMore",
+  "statement_sha256": "44140187ef2069ce240133f0444ee91eb929e0b65bc0cd50ae76735508834eb4"
+}

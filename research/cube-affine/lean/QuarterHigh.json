@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "QuarterHigh",
+      "sha256": "6286fb3a018aaba056f5184493ff49c76d863216f865de648186ab7daddf4b31"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_QuarterHigh",
+  "statement_sha256": "c6618363b56fe2d8dce89acd199a330fbb1a62443cb52de3c8c9397a6baf2314"
+}

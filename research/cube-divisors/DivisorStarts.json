@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "DivisorStarts",
+      "sha256": "1f5a3f91aba9822f1eb8804635ce0e9750c44617214c5284b1f43615ceed0545"
+    }
+  ],
+  "theorem": "NumberCube.Half.DivisorStarts.family",
+  "statement_sha256": "a1d2bcad8abb389c05537cd2958e463dbf9fcd83d071b91d17d7a3455673f92c"
+}

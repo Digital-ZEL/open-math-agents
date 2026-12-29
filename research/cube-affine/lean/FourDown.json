@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "FourDown",
+      "sha256": "5f3b3e7a732c42a77bce9cba64f7e2d724e699c045f2f5d685d14c433d836519"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_FourDown",
+  "statement_sha256": "b23ecddf56e718b8af1a8256aed9cfc48271062425be74f47df75181f7eaecd8"
+}

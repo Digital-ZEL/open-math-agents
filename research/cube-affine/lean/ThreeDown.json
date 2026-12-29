@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ThreeDown",
+      "sha256": "e5677a1c34423aa45a3ef3138a5a5c433fd3ee2b71e919c18d8cab64cff58c70"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_ThreeDown",
+  "statement_sha256": "480cfed661ff81d281abd8c7b54ee292ea23b37b7835b804f017b3de99b14f67"
+}

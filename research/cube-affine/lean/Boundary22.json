@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Boundary22",
+      "sha256": "b1b5a7d11ea6449d19e4dd7bf428be68fcba72c5afbd96e9f81daec34d9daac8"
+    }
+  ],
+  "theorem": "NumberCube.Half.boundary22",
+  "statement_sha256": "e18d3b1e0ad3a0fc86496568d757ea69881cefef1ed31c4519286f68f47cd91c"
+}
