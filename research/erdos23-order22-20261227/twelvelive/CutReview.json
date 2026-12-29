@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "TwelveCut",
+        "sha256": "1f66ad20f095124347f202109a995c1fe2635bfde524c561730a57b14ee70317",
+        "replay": "replaying TwelveCut"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "ea2f5951fcd5eae5742f9dead573b66d487a33f0df8e366ee20e26538c8e3711",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "TwelveCut.bound",
+    "statement": "TwelveCut.bound {V α : Type} [LinearOrder V] (G : SimpleGraph V) (T : Finset V) (N : Finset α) (A : α → Finset V)\n  (n : N.card = 8) (fr : ∀ i ∈ N, A i ⊆ T ∧ GraphCost.Free G (A i)) (e : Core13.I ≃ ↑↑T) (H : BaseCut.Matrix 13)\n  (eq : ∀ (x y : Core13.I), G.Adj ↑(e x) ↑(e y) ↔ H x y) (peak : RangeTree.Peak H 8 36 54) (v : ℕ)\n  (h : v ∈ TwelveRoots.roots) (he : PrefixTree.slice H 11 = LiveBranch.unpack v) :\n  ∃ S ⊆ T, GraphCost.loss G T S + ∑ i ∈ N, GraphCost.fee (A i) S ≤ 17",
+    "statement_sha256": "30636b5b35155c8b54408ddeba873274426f0b8fec97b8897a49d411b00a1ec5",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 72.882,
+  "indexed": true,
+  "library_id": 1126,
+  "reviewed_source_bytes": 780,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

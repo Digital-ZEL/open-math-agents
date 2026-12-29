@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "KeyCount",
+      "sha256": "9456b2a3ed81b0c7783dcf0bf37b74c9670d5263022d677ba987d3fd8a17279d"
+    }
+  ],
+  "theorem": "KeyCount.verified",
+  "statement_sha256": "50865fca6da7cf8e5ae0c147a3bcf92f3d196696398e86024295496774c5ecfe"
+}

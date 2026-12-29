@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "TwelveRoots",
+        "sha256": "1a4ba342981a0767c7ff43b3ed6f4a6bb870162180a5e397899a77a7ef12e555",
+        "replay": "replaying TwelveRoots"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "bd2236eb51671cab25aa406cf2676073ddf972230b0df951e1ed9dbe216a3b10",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "TwelveRoots.sound",
+    "statement": "TwelveRoots.sound (H : BaseCut.Matrix 13) (peak : RangeTree.Peak H 8 36 54) (v : ℕ) (h : v ∈ TwelveRoots.roots)\n  (he : PrefixTree.slice H 11 = LiveBranch.unpack v) : LiveBranch.Valid H",
+    "statement_sha256": "b30a58b1f8ceaf640a2dc386d8e262ec1a3bd96760dcf18f1650d7ee6d83f7e7",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 19.181,
+  "indexed": true,
+  "library_id": 1125,
+  "reviewed_source_bytes": 544,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

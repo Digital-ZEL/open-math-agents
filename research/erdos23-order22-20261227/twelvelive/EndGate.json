@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Twelve22",
+      "sha256": "ad5705fa195ad5dcc3ded8a9340ed82e601518cfccbcf0fb9ec294126cc89223"
+    }
+  ],
+  "theorem": "Twelve22.remaining",
+  "statement_sha256": "141f39df0bd226176c700e6616a3077a74315dc32211bfc2f49e29ee7338db43"
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "TwelveCut",
+      "sha256": "1f66ad20f095124347f202109a995c1fe2635bfde524c561730a57b14ee70317"
+    }
+  ],
+  "theorem": "TwelveCut.bound",
+  "statement_sha256": "30636b5b35155c8b54408ddeba873274426f0b8fec97b8897a49d411b00a1ec5"
+}

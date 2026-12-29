@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "KeyCount",
+        "sha256": "9456b2a3ed81b0c7783dcf0bf37b74c9670d5263022d677ba987d3fd8a17279d",
+        "replay": "replaying KeyCount"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "919d84b114f145c1d4ec1c55301d6006dadc8a5796fc0bdd0760330e6eb5a4e8",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "KeyCount.verified",
+    "statement": "KeyCount.verified :\n  KeyCount.parents.length = 181 ∧\n    KeyCount.parents.Nodup ∧\n      KeyCount.terminals.length = 2404 ∧\n        KeyCount.terminals.Nodup ∧\n          KeyBundle.groups.all KeyGroups.fits = true ∧\n            (KeyCount.parents.all fun p => TwelveRoots.roots.contains (p % 2 ^ 55)) = true ∧\n              (TwelveRoots.roots.all fun r => KeyCount.parents.any fun p => p % 2 ^ 55 == r) = true",
+    "statement_sha256": "50865fca6da7cf8e5ae0c147a3bcf92f3d196696398e86024295496774c5ecfe",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 19.527,
+  "indexed": true,
+  "library_id": 1132,
+  "reviewed_source_bytes": 833,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

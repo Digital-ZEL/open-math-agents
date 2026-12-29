@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "TwelveRoots",
+      "sha256": "1a4ba342981a0767c7ff43b3ed6f4a6bb870162180a5e397899a77a7ef12e555"
+    }
+  ],
+  "theorem": "TwelveRoots.sound",
+  "statement_sha256": "b30a58b1f8ceaf640a2dc386d8e262ec1a3bd96760dcf18f1650d7ee6d83f7e7"
+}
