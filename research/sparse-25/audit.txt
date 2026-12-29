@@ -1,0 +1,5 @@
+23 vertices, 6 extremal entries, all maximum degree 10
+22 vertices, 1076 extremal entries, 1071 direct witnesses, 1332 independent five-set extensions checked
+24 distinct assignments, each saturated, triangle-free, 7-regular and witnessed
+One graph up to column permutations, minimum 9 edges, 18 optimal labeled halves
+First verified twelve-set [0, 1, 2, 3, 4, 5, 6, 7, 8, 19, 20, 21]
