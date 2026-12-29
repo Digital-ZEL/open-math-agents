@@ -1,0 +1,8 @@
+1 ((5, 5),) 4 {'all': 35, 'density': 35, 'degrees': 20, 'saturated': 12, 'witness': 12}
+2 ((5, 4),) 4 {'all': 345, 'density': 267, 'degrees': 89, 'saturated': 43, 'witness': 43}
+2 ((5, 5),) 3 {'all': 230, 'density': 230, 'degrees': 130, 'saturated': 21, 'witness': 21}
+2 ((2, 1), (4, 4)) 2 {'all': 6060, 'density': 1988, 'degrees': 1224, 'saturated': 268, 'witness': 268}
+2 ((2, 2), (4, 4)) 1 {'all': 3030, 'density': 1448, 'degrees': 1136, 'saturated': 136, 'witness': 136}
+2 ((3, 2), (4, 3)) 1 {'all': 3030, 'density': 808, 'degrees': 544, 'saturated': 58, 'witness': 58}
+2 ((3, 3), (3, 3)) 1 {'all': 3030, 'density': 648, 'degrees': 336, 'saturated': 24, 'witness': 24}
+witnesses 562
