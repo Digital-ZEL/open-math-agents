@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "HexJoin",
+      "sha256": "1bfa1a22e62e9f9b6b9e2ca45fd65a24fe493018655f92a655f0fadfe10316ba"
+    }
+  ],
+  "theorem": "NumberCube.OddBridge.hexIdentities",
+  "statement_sha256": "7630bae9d0682b7d72bf7e13ecf4b6c55e38fa0a71f4cbbfae69f915167383f6"
+}
