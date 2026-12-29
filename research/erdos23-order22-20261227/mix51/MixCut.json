@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "MixCut",
+      "sha256": "6aaf4b6c8df29d0ca13457e6521b4eb9783b6647451a96858d2bd39794b2eb8d"
+    }
+  ],
+  "theorem": "MixReduction.checked",
+  "statement_sha256": "2056c8be12ef77247d2e5a3feb1cc690baf43aec1d4f6203e99a92ed01e6f70a"
+}
