@@ -1,0 +1,5 @@
+side 13 generated 9680 profiles 3 for_columns 0 calls 1612949 leaves 693882
+side 14 generated 34480 profiles 20618 for_columns 12559 calls 1761439130 leaves 958031389
+side 15 generated 16793 profiles 0 for_columns 0 calls 3146725 leaves 529313
+large 12559 isolate_possible 8069 pairs_started 72279 assigned 30 terminal 24
+depths 72279 130587 239499 1340850 2328568 11878113 10491722 12425644 2232552 179292 30
