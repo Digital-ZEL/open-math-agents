@@ -1,0 +1,12 @@
+large, eligible, started, assigned, terminal: 55662 54436 1850824 19026 5668
+depths: 1850824 103085046 42501666 15583294 86881380 85670659 357219610 147592650 1513798298 115026030 82978132 19026
+terminal SHA-256: b6a58a66d48d2b39884039f9bc5628961847e3f87909808bb46de6e35fb4a17f
+Catalogue: 6 at order 23, all maximum degree 10. Among 1076 at order 22,
+one has 67 edges and maximum degree at most 7. Degrees: twenty 6 and two 7.
+Example witness [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 20, 22] edges 13
+5668 terminal assignments on 131 larger sides
+First witnesses: 24 with 12 edges, 5644 with 13 edges
+One-center moves: 36 balance improvements, 5632 local optima
+degree 8 weight tuples 36 low graphs 1949 masks 7716 nodes 253499 survivors 0
+degree 9 weight tuples 68 low graphs 399 masks 813 nodes 14208 survivors 0
+Independent weight check: 582 graphs before filtering, 148 and 41 weighted cases, no extensions
