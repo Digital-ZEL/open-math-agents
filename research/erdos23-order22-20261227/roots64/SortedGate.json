@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "FjordCount",
+      "sha256": "24a2a42ee53efb5a3e2063704723fa53a53491048e176b9e77aa7b35a55d9384"
+    }
+  ],
+  "theorem": "FjordCount.verified",
+  "statement_sha256": "176f230d40e1e51189db5e74569e9a33bbd8e31bc82085d112c725d418abe24c"
+}

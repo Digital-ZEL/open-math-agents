@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "FjordCut",
+      "sha256": "96915b5e851ca4ae6f1da208f443136fb1c776d0bc18d7887c215fa9fe625233"
+    }
+  ],
+  "theorem": "FjordCut.bound",
+  "statement_sha256": "828622697ed6393e6c165141c7281d4b84f4050c79454ff9d6d95474373204b5"
+}

@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "FjordRoots",
+        "sha256": "60334e7b4d8b5c6991c7e103197ed444004e7cb57058a1e096eb95969737eee9",
+        "replay": "replaying FjordRoots"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "5406fd46b05e37cf60957d662aa339779347fb9e0eda0749aa21b31914b57e73",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "FjordRoots.sound",
+    "statement": "FjordRoots.sound (H : BaseCut.Matrix 13) (peak : RangeTree.Peak H 8 36 54) (v : ℕ) (h : v ∈ FjordRoots.roots)\n  (he : PrefixTree.slice H 11 = LiveBranch.unpack v) : LiveBranch.Valid H",
+    "statement_sha256": "8c12e9a08fe0109c0e16f187fccbd48a8ba22d3e17de4bc6ff6d14599f165dfe",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 44.885,
+  "indexed": true,
+  "library_id": 1188,
+  "reviewed_source_bytes": 542,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

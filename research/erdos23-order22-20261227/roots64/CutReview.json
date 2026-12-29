@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "FjordCut",
+        "sha256": "96915b5e851ca4ae6f1da208f443136fb1c776d0bc18d7887c215fa9fe625233",
+        "replay": "replaying FjordCut"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "542a0307fc867a114438215518958e7b0d93915058fef64e0c5c9575ea35fb82",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "FjordCut.bound",
+    "statement": "FjordCut.bound {V α : Type} [LinearOrder V] (G : SimpleGraph V) (T : Finset V) (N : Finset α) (A : α → Finset V)\n  (n : N.card = 8) (fr : ∀ i ∈ N, A i ⊆ T ∧ GraphCost.Free G (A i)) (e : Core13.I ≃ ↑↑T) (H : BaseCut.Matrix 13)\n  (eq : ∀ (x y : Core13.I), G.Adj ↑(e x) ↑(e y) ↔ H x y) (peak : RangeTree.Peak H 8 36 54) (v : ℕ)\n  (h : v ∈ FjordRoots.roots) (he : PrefixTree.slice H 11 = LiveBranch.unpack v) :\n  ∃ S ⊆ T, GraphCost.loss G T S + ∑ i ∈ N, GraphCost.fee (A i) S ≤ 17",
+    "statement_sha256": "828622697ed6393e6c165141c7281d4b84f4050c79454ff9d6d95474373204b5",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 206.54,
+  "indexed": true,
+  "library_id": 1206,
+  "reviewed_source_bytes": 775,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

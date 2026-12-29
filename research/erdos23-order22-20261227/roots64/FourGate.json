@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "FjordRoots",
+      "sha256": "60334e7b4d8b5c6991c7e103197ed444004e7cb57058a1e096eb95969737eee9"
+    }
+  ],
+  "theorem": "FjordRoots.sound",
+  "statement_sha256": "8c12e9a08fe0109c0e16f187fccbd48a8ba22d3e17de4bc6ff6d14599f165dfe"
+}
