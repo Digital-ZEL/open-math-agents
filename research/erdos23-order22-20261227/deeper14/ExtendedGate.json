@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Extended14",
+      "sha256": "8a5d631c5382401b0b3ef5e3a7acf3bac2d722ad61c580dc1add7b91c718905d"
+    }
+  ],
+  "theorem": "Extended14.exclusions",
+  "statement_sha256": "e18bc7f2c46329671ff8fad992e7f62a77682d9c7a3e1bec5b421e7cde7637ae"
+}

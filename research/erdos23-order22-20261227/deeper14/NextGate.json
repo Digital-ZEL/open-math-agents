@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Deep22",
+      "sha256": "f988c581b0bf3f282d8003df78d85012c479a0674c9616660849c58b9af2cc05"
+    }
+  ],
+  "theorem": "Deep22.remaining",
+  "statement_sha256": "0779939f82652a6a9f5fce1911a99202c23d56170b91a4eb4faa7c07f0be135e"
+}

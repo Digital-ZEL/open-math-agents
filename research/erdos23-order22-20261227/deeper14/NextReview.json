@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Deep22",
+        "sha256": "f988c581b0bf3f282d8003df78d85012c479a0674c9616660849c58b9af2cc05",
+        "replay": "replaying Deep22"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "9263a161f8f781962d9951b7e208c326cfcf114cd487f42adeaaf57b94e9ebca",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Deep22.remaining",
+    "statement": "Deep22.remaining (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (right : BranchCut.Graph 14 → Option Core14.Row)\n  (small : Outside.Ready Atlas22.covered 0 8 36 54 11 s Finish64.hit)\n  (large : Outside.Ready Extended14.large 0 7 36 56 11 t (TwoBooleans.packed14 right)) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "0779939f82652a6a9f5fce1911a99202c23d56170b91a4eb4faa7c07f0be135e",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 316.655,
+  "indexed": true,
+  "library_id": 1182,
+  "reviewed_source_bytes": 1891,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

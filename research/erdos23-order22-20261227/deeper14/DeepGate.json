@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "DeepRows",
+      "sha256": "df0a93c2afe982a33bd675e0c857355bf97b0c0d4f52cabd637053ef09ce68f9"
+    }
+  ],
+  "theorem": "DeepRows.exclude",
+  "statement_sha256": "5622c3a50a927911f63c88272d6992d21cf256ffd7ef14e2020cd2ec5b8ded6b"
+}

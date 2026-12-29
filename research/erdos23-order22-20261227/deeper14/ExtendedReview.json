@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Extended14",
+        "sha256": "8a5d631c5382401b0b3ef5e3a7acf3bac2d722ad61c580dc1add7b91c718905d",
+        "replay": "replaying Extended14"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "661a112b9d9f746807babb8f6a1620c53aecc54378ebba962c0cd76a640dee85",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Extended14.exclusions",
+    "statement": "Extended14.exclusions :\n  Deeper14.masks.length = 64 ∧\n    Extended14.large.length = 518 ∧\n      Extended14.large.Nodup ∧ ∀ P ∈ Extended14.large, ¬∃ H, RangeTree.Peak H 7 36 56 ∧ PrefixTree.slice H 11 = P",
+    "statement_sha256": "e18bc7f2c46329671ff8fad992e7f62a77682d9c7a3e1bec5b421e7cde7637ae",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 216.4,
+  "indexed": true,
+  "library_id": 1156,
+  "reviewed_source_bytes": 1388,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

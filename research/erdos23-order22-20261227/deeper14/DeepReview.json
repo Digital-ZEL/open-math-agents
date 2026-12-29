@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "DeepRows",
+        "sha256": "df0a93c2afe982a33bd675e0c857355bf97b0c0d4f52cabd637053ef09ce68f9",
+        "replay": "replaying DeepRows"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "c0ac12678aeb9d81b57e7ce962f947322f7947f3554766b3537f657dfb223de1",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "DeepRows.exclude",
+    "statement": "DeepRows.exclude {n a lo hi : ℕ} (z : Fin n) (hz : ↑z = 0) (moves : DeepRows.Table) (d k : ℕ) (E : PrefixTree.Edges n)\n  (pass : DeepRows.check z a lo hi moves d k [] E = true) : ¬∃ H, RangeTree.Peak H a lo hi ∧ PrefixTree.slice H k = E",
+    "statement_sha256": "5622c3a50a927911f63c88272d6992d21cf256ffd7ef14e2020cd2ec5b8ded6b",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 58.844,
+  "indexed": true,
+  "library_id": 1153,
+  "reviewed_source_bytes": 2619,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
