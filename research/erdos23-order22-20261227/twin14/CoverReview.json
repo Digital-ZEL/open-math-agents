@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "TwinCoverage",
+        "sha256": "b5b9ae008699a542ecaa10c344e651dbdca5d71dfc42795e34c1501234ad08cb",
+        "replay": "replaying TwinCoverage"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "5ab607406e51412d04394977ec02b5e6ff648bbb214dc09d3e3cb4159048bbe4",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "TwinCoverage.coverage",
+    "statement": "TwinCoverage.coverage :\n  PineCoverage.covered.length = 3951 ∧\n    PineCoverage.covered.Nodup ∧\n      TwinUnion.large.length = 1600 ∧\n        TwinUnion.large.Nodup ∧\n          (∀ P ∈ PineCoverage.covered,\n              ∀ (H : BaseCut.Matrix 13), RangeTree.Peak H 8 36 54 → PrefixTree.slice H 11 = P → TwoTrees.Row13 H) ∧\n            ∀ P ∈ TwinUnion.large, ¬∃ H, RangeTree.Peak H 7 36 56 ∧ PrefixTree.slice H 11 = P",
+    "statement_sha256": "d2c2663feae4570882aa5654d454c5001a864d21ecd65926fc870aa44ff58494",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 312.519,
+  "indexed": true,
+  "library_id": 1403,
+  "reviewed_source_bytes": 793,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

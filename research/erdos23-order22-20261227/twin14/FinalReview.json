@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Twin22",
+        "sha256": "5aa13b4bef56d7d10a74f92ec59610ca88d547f971ae44b0aaa898cf5959cccf",
+        "replay": "replaying Twin22"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "5b12a6af34572f27eceff77bc83ddff8ad7bdb70e5c545430e2f6520aed69825",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Twin22.remaining",
+    "statement": "Twin22.remaining (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (right : BranchCut.Graph 14 → Option Core14.Row)\n  (small : Refined.Ready PineCoverage.covered 0 8 36 54 11 s Finish64.hit)\n  (large : Refined.Ready TwinUnion.large 0 7 36 56 11 t (TwoBooleans.packed14 right)) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "6eb3268dc86266e1535bb572cbc94a0b87018fe9490ee7f9714f7462fe58b3d5",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 318.09,
+  "indexed": true,
+  "library_id": 1404,
+  "reviewed_source_bytes": 2644,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

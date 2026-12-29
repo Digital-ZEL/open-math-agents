@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "TwinCoverage",
+      "sha256": "b5b9ae008699a542ecaa10c344e651dbdca5d71dfc42795e34c1501234ad08cb"
+    }
+  ],
+  "theorem": "TwinCoverage.coverage",
+  "statement_sha256": "d2c2663feae4570882aa5654d454c5001a864d21ecd65926fc870aa44ff58494"
+}

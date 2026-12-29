@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "SevenChildren",
+      "sha256": "ff98e639ed7e113e84c204b4d551846ec8784d056c00b093ae70255cbb9b9e55"
+    }
+  ],
+  "theorem": "SevenChildren.exclusions",
+  "statement_sha256": "0d2c6d80d00bfb7455ca705b5b1db752a0f343f9b09483d5bb6210cb78085ad0"
+}

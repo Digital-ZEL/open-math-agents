@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "TwinUnion",
+      "sha256": "fb144ca945e96d13e9605e238a67f315afe5f4d2d3485b32dda60bac6e584878"
+    }
+  ],
+  "theorem": "TwinUnion.exclusions",
+  "statement_sha256": "fe7b55b559dd8067423b70d46aff8f11a0ab8ee54bed1b63abb39f1c9232f99d"
+}

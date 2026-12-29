@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Twin22",
+      "sha256": "5aa13b4bef56d7d10a74f92ec59610ca88d547f971ae44b0aaa898cf5959cccf"
+    }
+  ],
+  "theorem": "Twin22.remaining",
+  "statement_sha256": "6eb3268dc86266e1535bb572cbc94a0b87018fe9490ee7f9714f7462fe58b3d5"
+}

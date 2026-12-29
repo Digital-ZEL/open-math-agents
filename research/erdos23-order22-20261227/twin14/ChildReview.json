@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "SevenChildren",
+        "sha256": "ff98e639ed7e113e84c204b4d551846ec8784d056c00b093ae70255cbb9b9e55",
+        "replay": "replaying SevenChildren"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "78567d2f817b971ae61fcfb55ee500935c3c0112346d898c647b8d492bdf4ae1",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "SevenChildren.exclusions",
+    "statement": "SevenChildren.exclusions :\n  (List.map SevenChildren.unpack SevenChildren.masks).length = 7 ∧\n    (List.map SevenChildren.unpack SevenChildren.masks).Nodup ∧\n      ∀ P ∈ List.map SevenChildren.unpack SevenChildren.masks,\n        ¬∃ H, RangeTree.Peak H 7 36 56 ∧ PrefixTree.slice H 12 = P",
+    "statement_sha256": "0d2c6d80d00bfb7455ca705b5b1db752a0f343f9b09483d5bb6210cb78085ad0",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 280.872,
+  "indexed": true,
+  "library_id": 1408,
+  "reviewed_source_bytes": 2372,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

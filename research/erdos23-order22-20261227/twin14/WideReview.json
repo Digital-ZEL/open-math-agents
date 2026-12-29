@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "TwinUnion",
+        "sha256": "fb144ca945e96d13e9605e238a67f315afe5f4d2d3485b32dda60bac6e584878",
+        "replay": "replaying TwinUnion"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "61a061cd630f8f544d5b1e5277e6a3db4efcd9206acce7f71a82fe2d8587c81c",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "TwinUnion.exclusions",
+    "statement": "TwinUnion.exclusions :\n  TwinMasks.masks.length = 2 ∧\n    TwinUnion.large.length = 1600 ∧\n      TwinUnion.large.Nodup ∧ ∀ P ∈ TwinUnion.large, ¬∃ H, RangeTree.Peak H 7 36 56 ∧ PrefixTree.slice H 11 = P",
+    "statement_sha256": "fe7b55b559dd8067423b70d46aff8f11a0ab8ee54bed1b63abb39f1c9232f99d",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 191.255,
+  "indexed": true,
+  "library_id": 1396,
+  "reviewed_source_bytes": 1724,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

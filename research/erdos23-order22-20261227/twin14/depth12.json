@@ -1,0 +1,13 @@
+{
+  "all": 1164767,
+  "edges11": 59,
+  "edges13": 1851,
+  "intersection": 1910,
+  "parents_emptied": 2,
+  "parents_touched": 1910,
+  "remaining_children": 1161195,
+  "retained": 1163105,
+  "sha256": "adeff3f7449e2136dc5d1fa35025f3865b44407df62c2458852eef29e89fc4d2",
+  "subsets": 7823360,
+  "tight": 12889
+}
