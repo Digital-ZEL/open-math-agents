@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "OddFrames",
+        "sha256": "b181d6b65f7fcd2fa5d22f86fde6cc13b082bcc82e9c4fd42cb600fc37725623",
+        "replay": "replaying OddFrames"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "434631dcb93f71b4b7b5d3023d5c92c15bc35bbaeec88837b3cc95025336bdd9",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Geometry.OddFrames.tiles",
+    "statement": "NumberCube.Geometry.OddFrames.tiles :\n  NumberCube.Geometry.OddFrames.Frame 12 5 66 ∧\n    NumberCube.Geometry.OddFrames.Frame 12 7 78 ∧\n      NumberCube.Geometry.OddFrames.Frame 16 5 104 ∧\n        NumberCube.Geometry.OddFrames.Frame 18 5 126 ∧\n          NumberCube.Geometry.OddFrames.Frame 20 5 150 ∧\n            NumberCube.Geometry.OddFrames.Frame 22 5 176 ∧ NumberCube.Geometry.OddFrames.Frame 26 5 234",
+    "statement_sha256": "e573cb3245accb0fa9f535b2172074b3198d7a1bdc4f4b77cfc69b46505bda8c",
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "ecd0e02f3a4cf24908076d841a1b6a023bc50be1de5d449416add1c29201532f"
+  },
+  "seconds": 31.773,
+  "indexed": true,
+  "library_id": 1578,
+  "reviewed_source_bytes": 91452,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

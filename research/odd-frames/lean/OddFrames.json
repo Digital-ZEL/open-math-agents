@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "OddFrames",
+      "sha256": "b181d6b65f7fcd2fa5d22f86fde6cc13b082bcc82e9c4fd42cb600fc37725623"
+    }
+  ],
+  "theorem": "NumberCube.Geometry.OddFrames.tiles",
+  "statement_sha256": "e573cb3245accb0fa9f535b2172074b3198d7a1bdc4f4b77cfc69b46505bda8c"
+}
