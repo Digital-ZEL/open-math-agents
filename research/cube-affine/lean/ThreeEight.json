@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ThreeEight",
+      "sha256": "4de93db75e3f02d99bc4db3714f98461a6893f9566644fc05e6e8d277a5d7ce2"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_ThreeEight",
+  "statement_sha256": "24ae1336e3c58319c288a7d98ef1cf15aae3f46ce20d033eb7f3d2f3d47c2186"
+}

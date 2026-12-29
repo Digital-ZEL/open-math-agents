@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "CommonBands",
+      "sha256": "95faec7616774486b9b182653bdd6917a6cb9cc0b8708fb3e0a5ece9973485a1"
+    }
+  ],
+  "theorem": "NumberCube.Half.bands",
+  "statement_sha256": "e934031d36b783b4791f31fc9f2ac7ff0e3e509d42f599214446fe20a32987db"
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "BandN3AtN12",
+      "sha256": "e078a51e3cb7b251916465f347ad9ccbcf56832d2f63751f808fa92ba01c377f"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_BandN3AtN12",
+  "statement_sha256": "c173856601d7f37ea95b04a856ebdc6f2c35181215da0d32af4bcc327b6f26f0"
+}

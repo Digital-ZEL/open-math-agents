@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "TwoUp",
+      "sha256": "0737efc998a6d006f0657061bb50262ef262e690eb2fa7a0063d5ffe675f1138"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_TwoUp",
+  "statement_sha256": "4820f26d3b04b231262c10d6fe2366ffc6bcb929df9e3418df947cb733500584"
+}

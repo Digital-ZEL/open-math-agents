@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "FiveUp",
+      "sha256": "a356ae922b6270bfc4d9cb2e05cb12459edb1a69cb9233014d242b39b7c7fc79"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_FiveUp",
+  "statement_sha256": "201481d68bb095f6ece76f83281655bf2c15c8efa098e9c9833a020eb1aa4951"
+}

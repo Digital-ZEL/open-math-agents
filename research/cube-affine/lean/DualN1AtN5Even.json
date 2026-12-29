@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "DualN1AtN5Even",
+      "sha256": "ea1cae7bb491ae64316717307058c46d431dc8d055f51d38c9974bfcdf761b63"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_DualN1AtN5Even",
+  "statement_sha256": "8d70c04319ba022778676c825b344ad4e178211546cc5e851b38908a7ad9e5aa"
+}

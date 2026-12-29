@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "SharpCounts",
+      "sha256": "f125cb1a382b7a562be0a819b8b2e223b27d7d06b29702c965e4e5718daedcd7"
+    }
+  ],
+  "theorem": "NumberCube.Half.Counts.certified",
+  "statement_sha256": "4905e6feadbdc920e56c43ff90084545a690f9baf5bcf250c83c647eb8d79d19"
+}

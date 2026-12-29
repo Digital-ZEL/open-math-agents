@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "FiveLow",
+      "sha256": "280e85aa7bf2a808ec19e1bf239767333e68af33a9cc094e8311f324b379c8e1"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_FiveLow",
+  "statement_sha256": "d38e19c6a8f6d1d2c3350038cda8b2d312f57a92f2c767ef6fbd95708fc495cf"
+}

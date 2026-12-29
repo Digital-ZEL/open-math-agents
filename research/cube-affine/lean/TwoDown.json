@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "TwoDown",
+      "sha256": "52c1dd7d573929f5207c7406b65920f492ab4df6b71f13db4bb1b9a03935de9c"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_TwoDown",
+  "statement_sha256": "40ef2168c7bb5fe999f3c3129c595c456939957036c58849b7dfec6454968192"
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "MidP1AtP2Odd",
+      "sha256": "37ac19cdf1967e7f5f7b72fdd07f1c4cdaf14b91de9eaf72f6a8eb73abae75ef"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_MidP1AtP2Odd",
+  "statement_sha256": "733b870a3d23a50880204a4d8838837bf8361fb3daaeb3998e34d35f029f0bb7"
+}

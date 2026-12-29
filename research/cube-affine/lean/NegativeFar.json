@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "NegativeFar",
+      "sha256": "78645ccdd827fcdfceb43787d9635fd7eb91dc59692005ff205000a7c3a1faec"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_NegativeFar",
+  "statement_sha256": "fdc2e4debbe74c4b6649f272efd496888c5b020859cd686610fd12cde5d8d778"
+}

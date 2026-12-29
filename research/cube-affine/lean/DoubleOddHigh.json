@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "DoubleOddHigh",
+      "sha256": "10a2e57d94078247542cd29609036ed295bd5bcfff9af6987b28a00042997509"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_DoubleOddHigh",
+  "statement_sha256": "53a6503a139b690cc7866f0496aa2cdf3280702acafe4a4b0742d39897b14703"
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "FiveFar",
+      "sha256": "c5a07355abedf0268d13e9806ef5e6102762c2d6916e59b79ef5d1b25ed42aaf"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_FiveFar",
+  "statement_sha256": "74f6c4ac8fbfb9d40d65643db3cc45d1b7d664910b91c146ebe54cd5e5a057b7"
+}

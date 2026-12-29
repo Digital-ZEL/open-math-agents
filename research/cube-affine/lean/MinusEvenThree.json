@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "MinusEvenThree",
+      "sha256": "84a47677d384caae137a3ec2da54a743a483e462d6073eb3b74840ca279e9199"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_MinusEvenThree",
+  "statement_sha256": "6c676dc353d900f1507a7cc4b430dfc3e94cd45d7ccf703e0fff7af881dda702"
+}

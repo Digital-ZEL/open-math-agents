@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "FiveHigh",
+      "sha256": "4f5df0ac487b11d069c1228cee78b472d838d77f6b7c25c2b48f0cc3b2018421"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_FiveHigh",
+  "statement_sha256": "8280ba7dda2ad1ce827370b6c688c70e0dbba4afd437057fe4d82119f58b2dd6"
+}

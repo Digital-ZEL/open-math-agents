@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "DoubleOddLow",
+      "sha256": "f406e7f81ea4c1e44b9e518f2dc929ba600b584d2d49e7885fd4a588daeb1ea8"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_DoubleOddLow",
+  "statement_sha256": "5f35826c476bf470d2058092b96dfec2ee05f801c961e04b3840715c17362390"
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "FiveDown",
+      "sha256": "bc3a2d9c510eb1af153a4bddcdda8beec454146dc7b3a6c0de369009a16a8d4d"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_FiveDown",
+  "statement_sha256": "c1574d1c15ce26bde145631d8c3c0706961d627e4bfb07de29db465ee0ffcb7a"
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "MidP1AtP3Even",
+      "sha256": "e8420598789fe0491aebe4cd45f06b2d5d6f4601670ba77fed08285310f5d7cc"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_MidP1AtP3Even",
+  "statement_sha256": "99d03306f08b8a2815d3dfa39edae4c1fc9ba7973848ca045f3863657571253a"
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "MinusOddFar",
+      "sha256": "23c4234f01a72c68714862ff7ed1d636e8a609fee4638514a96169d7835379cc"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_MinusOddFar",
+  "statement_sha256": "515d92c7f2017b1c39e3d4855b39ce43aad29c751bcdccd16d1d959d3fcb281f"
+}

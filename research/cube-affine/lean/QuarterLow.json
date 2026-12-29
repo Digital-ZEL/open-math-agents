@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "QuarterLow",
+      "sha256": "4fc156b98f54984d7b8a96732a35112391e1fda10425b468cbd01e7f4143154b"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_QuarterLow",
+  "statement_sha256": "c85ff6d86543ebee6fdfaf2742c91f80ef2f78e823191b8f4a4b49e92d94e663"
+}
