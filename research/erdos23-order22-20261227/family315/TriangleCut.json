@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "TriangleCut",
+      "sha256": "a4e1a655e4cec2e2af44517ef2322ad25b0fe96f631023c53c0912e73ff5148e"
+    }
+  ],
+  "theorem": "TriangleReduction.checked",
+  "statement_sha256": "1047e084d37240e921c1cd05b88eeb2e597fe2d3ce514454286c5a81e4c39fbb"
+}

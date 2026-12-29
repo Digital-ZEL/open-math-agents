@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "FamilyCut",
+      "sha256": "957df75fabc11f537708150cdea153294523ce52104d9db36ae18dc13344f16b"
+    }
+  ],
+  "theorem": "FamilyReduction.checked",
+  "statement_sha256": "ee652b5b474b75534b19c3557faf6125f233eef4ae6947ce161c97b52788451f"
+}
