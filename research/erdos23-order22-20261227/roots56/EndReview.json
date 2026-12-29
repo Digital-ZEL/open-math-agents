@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Ember22",
+        "sha256": "2f404d499b02d3ea40cdc3eb0e85215c83520ffb575d78f1101df69507ce3ad3",
+        "replay": "replaying Ember22"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "4925cd37885d6df4cd9c859c20a21f3a835abb250cc98a444013be43668ae144",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Ember22.remaining",
+    "statement": "Ember22.remaining (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (right : BranchCut.Graph 14 → Option Core14.Row)\n  (small : Outside.Ready Ember22.covered 0 8 36 54 11 s Finish64.hit)\n  (large : Outside.Ready AllRows.large 0 7 36 56 11 t (TwoBooleans.packed14 right)) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "bc26b187d86d6ef752ef98dbf9f66922b859fe8e32ae19384b5feaa8a7ac4334",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 292.236,
+  "indexed": true,
+  "library_id": 1187,
+  "reviewed_source_bytes": 2223,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

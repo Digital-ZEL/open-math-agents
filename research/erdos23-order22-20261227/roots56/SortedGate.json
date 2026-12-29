@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "EmberCount",
+      "sha256": "3b60c48e36fe106adda51bfbe129e9e4a996b42b6b54591bcf4f76ee204874b7"
+    }
+  ],
+  "theorem": "EmberCount.verified",
+  "statement_sha256": "c3388c22b50dccb0adff77fe769d5548ffa5dfed211fca2b7ecb6575e53fa617"
+}

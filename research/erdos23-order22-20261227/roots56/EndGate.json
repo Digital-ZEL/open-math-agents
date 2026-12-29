@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Ember22",
+      "sha256": "2f404d499b02d3ea40cdc3eb0e85215c83520ffb575d78f1101df69507ce3ad3"
+    }
+  ],
+  "theorem": "Ember22.remaining",
+  "statement_sha256": "bc26b187d86d6ef752ef98dbf9f66922b859fe8e32ae19384b5feaa8a7ac4334"
+}

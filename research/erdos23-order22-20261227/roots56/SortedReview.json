@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "EmberCount",
+        "sha256": "3b60c48e36fe106adda51bfbe129e9e4a996b42b6b54591bcf4f76ee204874b7",
+        "replay": "replaying EmberCount"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "1703ad88454d0bbfa242d4fd9ef8355f6a8fce5d62819a9c59742517179ef30a",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "EmberCount.verified",
+    "statement": "EmberCount.verified :\n  EmberCount.parents.length = 1817 ∧\n    EmberCount.parents.Nodup ∧\n      EmberCount.terminals.length = 44032 ∧\n        EmberCount.terminals.Nodup ∧\n          EmberCount.groups.all KeyGroups.fits = true ∧\n            MergeKeys.projects EmberCount.parents EmberRoots.roots = true ∧\n              (EmberRoots.roots.all fun r => EmberCount.parents.any fun p => p % 2 ^ 55 == r) = true",
+    "statement_sha256": "c3388c22b50dccb0adff77fe769d5548ffa5dfed211fca2b7ecb6575e53fa617",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 62.459,
+  "indexed": true,
+  "library_id": 1183,
+  "reviewed_source_bytes": 1961,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

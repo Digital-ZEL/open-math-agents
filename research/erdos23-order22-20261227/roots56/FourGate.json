@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "EmberRoots",
+      "sha256": "21fd5028b6cb237c2976ed74efaf8a59800602ad2c630b251b3e7158d3b64335"
+    }
+  ],
+  "theorem": "EmberRoots.sound",
+  "statement_sha256": "20a1d0fb6ce84a9785ebba32c0cd668883e2b13c34361d3d7d03794530b50071"
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "EmberCut",
+      "sha256": "fadc637301a09f28e14e76a4613db3bb95c2ac291f0b18b6b40de2a1db5ff8bd"
+    }
+  ],
+  "theorem": "EmberCut.bound",
+  "statement_sha256": "14f36e48d346a7af88a09029472277e61c52de11797cf591f0864debbd474a16"
+}
