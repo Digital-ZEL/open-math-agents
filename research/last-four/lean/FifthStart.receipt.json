@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "FifthStart",
+        "sha256": "ae8fb9575995af89b128c1359d3099b77c050cba6d786c0f6fa950f41cc3466d",
+        "replay": "replaying FifthStart"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "3cec192b365e37252833fb7e48cc157fc6de80c9d0c5576fc2f36935060dbd9e",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.FifthStart.sharp",
+    "statement": "NumberCube.FifthStart.sharp :\n  NumberCube.FifthStart.Good NumberCube.FifthStart.one ∧\n    NumberCube.FifthStart.Good NumberCube.FifthStart.two ∧\n      (NumberCube.OddEdge.supp NumberCube.FifthStart.one \\\n              NumberCube.OddEdge.seen (NumberCube.OddEdge.supp NumberCube.FifthStart.one)).card =\n          1 ∧\n        (NumberCube.OddEdge.onL (NumberCube.OddEdge.supp NumberCube.FifthStart.one) (0, 0, 0)).card = 3 ∧\n          (NumberCube.OddEdge.supp NumberCube.FifthStart.two \\\n                  NumberCube.OddEdge.seen (NumberCube.OddEdge.supp NumberCube.FifthStart.two)).card =\n              2 ∧\n            (NumberCube.OddEdge.onL\n                    (NumberCube.OddEdge.supp NumberCube.FifthStart.two \\\n                      NumberCube.OddEdge.seen (NumberCube.OddEdge.supp NumberCube.FifthStart.two))\n                    (2, 0, 0)).card =\n                2 ∧\n              IsLeast (NumberCube.fixedSupport 5 21) 38",
+    "statement_sha256": "0bfa24701d45d318d8b5a82c4bca2591a8188f76244b992ea8c01cc4a90b3331",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "e647f0c27e53e16fc19793b06d02bb6cb8d8de55fbccc0525d0062295745ba76"
+  },
+  "seconds": 20.358,
+  "indexed": true,
+  "library_id": 1611,
+  "reviewed_source_bytes": 1878,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
