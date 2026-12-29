@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "TwoRows",
+        "sha256": "e85239d8339d8facf62373c6ee4be43899681c381e1eea4dbc358a8dcd0a9dc8",
+        "replay": "replaying TwoRows"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "f52a48bf5529ec36fe9e5aef2a680071026240fdca1b34a207346bd744ffeac3",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.TwoRows.coverage",
+    "statement": "NumberCube.TwoRows.coverage (u v : Int) (hu : 0 ≤ u) (hv : 0 ≤ v) (x : Int) (lo : 7 + v ≤ x)\n  (hi : x ≤ 81 + 12 * u + 13 * v) : NumberCube.TwoRows.Hit u v x",
+    "statement_sha256": "fcfbf24af7dd44dd0dc551c085831a272731b747211a48ab3874a825bb83f5a7",
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "e5c1ebd33cbc599f2403e8cf7ea95084af03badfb9292da0857bf71a78656786"
+  },
+  "seconds": 9.731,
+  "indexed": true,
+  "library_id": 1561,
+  "reviewed_source_bytes": 26334,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
