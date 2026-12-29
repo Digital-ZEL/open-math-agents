@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "MergeKeys",
+      "sha256": "37db6d9cdf1d51918bb9b424c743a485af00405488e28c9ccc3bc4348c717192"
+    }
+  ],
+  "theorem": "MergeKeys.merge",
+  "statement_sha256": "e1c167fdf85c25e151666140f94f872d559cc74fd6f81bbe65a08142fc9f0a6b"
+}

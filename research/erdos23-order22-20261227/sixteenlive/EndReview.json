@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Sixteen22",
+        "sha256": "06d313f21d256f8b4ebe2a7bbce6f177b2267a38d843b29d03b00060894e0bf4",
+        "replay": "replaying Sixteen22"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "46cc5dbafafe9eb3f91e55e8217f94207fefb3cc2a605d3cbdd98451601887a1",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Sixteen22.remaining",
+    "statement": "Sixteen22.remaining (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (right : BranchCut.Graph 14 → Option Core14.Row)\n  (small : Outside.Ready Sixteen22.covered 0 8 36 54 11 s Finish64.hit)\n  (large : Outside.Ready AllRows.large 0 7 36 56 11 t (TwoBooleans.packed14 right)) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "cd9e122515e9dfb08cebc51906a95c7a57630574492ae5069d900109937af5ab",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 168.405,
+  "indexed": true,
+  "library_id": 1142,
+  "reviewed_source_bytes": 2238,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,249 @@
+{
+  "scope": "external masks only, no proof or publication status",
+  "included_roots": 16,
+  "included_parents": 281,
+  "included_terminals": 4363,
+  "remaining_roots": 48,
+  "remaining": [
+    {
+      "root": "4796634555155531",
+      "parents": 29,
+      "terminals": 544
+    },
+    {
+      "root": "1708101544641611",
+      "parents": 29,
+      "terminals": 570
+    },
+    {
+      "root": "874663123551307",
+      "parents": 34,
+      "terminals": 571
+    },
+    {
+      "root": "27727633023173707",
+      "parents": 24,
+      "terminals": 578
+    },
+    {
+      "root": "7618793643902027",
+      "parents": 30,
+      "terminals": 587
+    },
+    {
+      "root": "9873066318824523",
+      "parents": 27,
+      "terminals": 590
+    },
+    {
+      "root": "9309021131965515",
+      "parents": 32,
+      "terminals": 626
+    },
+    {
+      "root": "9870867295568971",
+      "parents": 30,
+      "terminals": 627
+    },
+    {
+      "root": "1057600802161739",
+      "parents": 26,
+      "terminals": 690
+    },
+    {
+      "root": "10442613376091211",
+      "parents": 35,
+      "terminals": 747
+    },
+    {
+      "root": "5360670564877387",
+      "parents": 38,
+      "terminals": 749
+    },
+    {
+      "root": "23944342293906507",
+      "parents": 35,
+      "terminals": 803
+    },
+    {
+      "root": "5225708741919819",
+      "parents": 30,
+      "terminals": 806
+    },
+    {
+      "root": "13804923087422539",
+      "parents": 38,
+      "terminals": 814
+    },
+    {
+      "root": "14937416876360779",
+      "parents": 36,
+      "terminals": 834
+    },
+    {
+      "root": "23944342326936651",
+      "parents": 38,
+      "terminals": 887
+    },
+    {
+      "root": "10293905435067467",
+      "parents": 36,
+      "terminals": 901
+    },
+    {
+      "root": "28288377460032587",
+      "parents": 37,
+      "terminals": 940
+    },
+    {
+      "root": "1436513598899275",
+      "parents": 38,
+      "terminals": 947
+    },
+    {
+      "root": "4813113774244939",
+      "parents": 44,
+      "terminals": 948
+    },
+    {
+      "root": "865867064083531",
+      "parents": 37,
+      "terminals": 953
+    },
+    {
+      "root": "775571801932875",
+      "parents": 28,
+      "terminals": 964
+    },
+    {
+      "root": "14928623971009611",
+      "parents": 41,
+      "terminals": 978
+    },
+    {
+      "root": "14937415802618955",
+      "parents": 39,
+      "terminals": 982
+    },
+    {
+      "root": "5932416644875339",
+      "parents": 39,
+      "terminals": 1017
+    },
+    {
+      "root": "300718072202315",
+      "parents": 40,
+      "terminals": 1041
+    },
+    {
+      "root": "14919824690316363",
+      "parents": 40,
+      "terminals": 1059
+    },
+    {
+      "root": "4797720611456075",
+      "parents": 44,
+      "terminals": 1085
+    },
+    {
+      "root": "302917094409291",
+      "parents": 41,
+      "terminals": 1116
+    },
+    {
+      "root": "872464100295755",
+      "parents": 48,
+      "terminals": 1132
+    },
+    {
+      "root": "28992061681108043",
+      "parents": 47,
+      "terminals": 1165
+    },
+    {
+      "root": "21675088822699083",
+      "parents": 39,
+      "terminals": 1201
+    },
+    {
+      "root": "23943249257759819",
+      "parents": 45,
+      "terminals": 1261
+    },
+    {
+      "root": "10292805922915403",
+      "parents": 43,
+      "terminals": 1294
+    },
+    {
+      "root": "23382493999072331",
+      "parents": 51,
+      "terminals": 1440
+    },
+    {
+      "root": "14919827877987403",
+      "parents": 52,
+      "terminals": 1448
+    },
+    {
+      "root": "9169105039328331",
+      "parents": 51,
+      "terminals": 1527
+    },
+    {
+      "root": "18859241691448395",
+      "parents": 41,
+      "terminals": 1578
+    },
+    {
+      "root": "23925519632761931",
+      "parents": 52,
+      "terminals": 1703
+    },
+    {
+      "root": "19985139450807371",
+      "parents": 52,
+      "terminals": 1966
+    },
+    {
+      "root": "23380294975816779",
+      "parents": 63,
+      "terminals": 2000
+    },
+    {
+      "root": "1338521755354187",
+      "parents": 47,
+      "terminals": 2013
+    },
+    {
+      "root": "1479259243709515",
+      "parents": 49,
+      "terminals": 2275
+    },
+    {
+      "root": "1971840452953163",
+      "parents": 59,
+      "terminals": 2469
+    },
+    {
+      "root": "1285606668174411",
+      "parents": 67,
+      "terminals": 2792
+    },
+    {
+      "root": "19985139484361803",
+      "parents": 70,
+      "terminals": 3015
+    },
+    {
+      "root": "1760734220420171",
+      "parents": 72,
+      "terminals": 3710
+    },
+    {
+      "root": "354465324500043",
+      "parents": 74,
+      "terminals": 3766
+    }
+  ]
+}

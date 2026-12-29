@@ -1,0 +1,35 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "MergeKeys",
+        "sha256": "37db6d9cdf1d51918bb9b424c743a485af00405488e28c9ccc3bc4348c717192",
+        "replay": "replaying MergeKeys"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "593a09723f6f9117c3fd56373610cbdce86b95038afbf89b1cb677379f548c53",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "MergeKeys.merge",
+    "statement": "MergeKeys.merge {x y : List KeyGroups.Group} {a b : List ℕ} (nx : (List.map Prod.fst x).Nodup)\n  (ny : (List.map Prod.fst y).Nodup) (left : MergeKeys.projects (List.map Prod.fst x) a = true)\n  (right : MergeKeys.projects (List.map Prod.fst y) b = true) (apart : a.Disjoint b) (fx : x.all KeyGroups.fits = true)\n  (fy : y.all KeyGroups.fits = true) :\n  (List.map Prod.fst (x ++ y)).Nodup ∧ (List.flatMap Prod.snd (x ++ y)).Nodup ∧ (x ++ y).all KeyGroups.fits = true",
+    "statement_sha256": "e1c167fdf85c25e151666140f94f872d559cc74fd6f81bbe65a08142fc9f0a6b",
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 30.64,
+  "indexed": true,
+  "library_id": 1138,
+  "reviewed_source_bytes": 1195,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

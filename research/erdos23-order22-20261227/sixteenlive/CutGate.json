@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "SixteenCut",
+      "sha256": "ed6d7a0702660d776bca181e39955a488efd4fedbf0dd261017cf762f0262f28"
+    }
+  ],
+  "theorem": "SixteenCut.bound",
+  "statement_sha256": "c06d78afe16c1a0f359dca306259f0d4bf8a1120f914588d1ba42acbd2981d52"
+}

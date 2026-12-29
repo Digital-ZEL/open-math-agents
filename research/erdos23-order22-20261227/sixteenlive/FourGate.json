@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "SixteenRoots",
+      "sha256": "9b8d02be99fd62306ff9247f3be217b516af5aeca5fa2421b92935fe536c8d52"
+    }
+  ],
+  "theorem": "SixteenRoots.sound",
+  "statement_sha256": "7b58b6af7907d55c650d8d4d173ae0acd0e9dc7e25469466e045dc42776a8a34"
+}

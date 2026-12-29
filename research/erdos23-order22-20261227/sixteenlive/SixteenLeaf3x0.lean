@@ -1,0 +1,17 @@
+import BandStep
+set_option maxHeartbeats 900000000
+set_option maxRecDepth 120000
+namespace SixteenLeaf3x0
+def chunk0 := ([4632134775396212276828506097052330921021352990127064861317121217979506281844624494648190764886144552421292314188929944822635342544428252230099501163081868653267353999213284201626122211490405398023177291, 1126196243498233131402291665550087174517506704089401312231184915921740469429326017419067271888805252169674107558786420291950502291359568200381222370737025232665641524666234214284957763950073521305260507243624339895156674176453177213881905798349460316169527739566797924721767122182063822703894821149553298906657397451478467659] : List Nat).map Compact64.unpack
+theorem ok0 : chunk0.all Aligned.valid = true := by decide +kernel
+def rows := chunk0
+theorem checked : rows.all Aligned.valid = true := by
+  simp only [rows,List.all_append,ok0,Bool.and_self]
+def keys : List Nat := [5930226211554379, 151115733382054858392651]
+theorem linked : rows.map Prod.fst = keys := by decide +kernel
+def moves : PivotRows.Table := []
+theorem walked : BandStep.check 12 5930226211554379 keys moves = true := by decide +kernel
+theorem sound (H : BaseCut.Matrix 13) (peak : RangeTree.Peak H 8 36 54)
+    (eq : PrefixTree.slice H 12 = LiveBranch.unpack 5930226211554379) : LiveBranch.Valid H := by
+  exact LiveBranch.finish peak rows checked (BandStep.step peak 12 5930226211554379 _ moves eq (by rw [linked]; exact walked))
+end SixteenLeaf3x0

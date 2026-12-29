@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Sixteen22",
+      "sha256": "06d313f21d256f8b4ebe2a7bbce6f177b2267a38d843b29d03b00060894e0bf4"
+    }
+  ],
+  "theorem": "Sixteen22.remaining",
+  "statement_sha256": "cd9e122515e9dfb08cebc51906a95c7a57630574492ae5069d900109937af5ab"
+}

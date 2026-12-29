@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "SixteenCount",
+      "sha256": "9c1d85997b8475d441f151144817945b52927346b10270abff26ad5be0a1ff06"
+    }
+  ],
+  "theorem": "SixteenCount.verified",
+  "statement_sha256": "e6c96b1fcfcf71999559d676477546db8fd79b608f7badf24e8d0cb003ea9ade"
+}
