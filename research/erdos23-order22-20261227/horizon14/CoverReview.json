@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "HorizonCoverage",
+        "sha256": "f20ee42102f6ec01a2b6183c60886f8482d43ed3e5e1a0e80fdb868502b6a36a",
+        "replay": "replaying HorizonCoverage"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "58ca19e1d5f3dfcb9a77623313ba2183ca9fb81d1491835f1859f38cffd61359",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "HorizonCoverage.coverage",
+    "statement": "HorizonCoverage.coverage :\n  Fjord22.covered.length = 2799 ∧\n    Fjord22.covered.Nodup ∧\n      HorizonUnion.large.length = 1478 ∧\n        HorizonUnion.large.Nodup ∧\n          (∀ P ∈ Fjord22.covered,\n              ∀ (H : BaseCut.Matrix 13), RangeTree.Peak H 8 36 54 → PrefixTree.slice H 11 = P → TwoTrees.Row13 H) ∧\n            ∀ P ∈ HorizonUnion.large, ¬∃ H, RangeTree.Peak H 7 36 56 ∧ PrefixTree.slice H 11 = P",
+    "statement_sha256": "a0a60cbe11ced2fd830571953dd69765dd0aee439a07c31444cdf490236123ed",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 384.179,
+  "indexed": true,
+  "library_id": 1252,
+  "reviewed_source_bytes": 969,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

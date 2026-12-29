@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "HorizonUnion",
+        "sha256": "685c83169ce3020119ccdb93bead43970cfc6776f4f8375b355d34746cd7e658",
+        "replay": "replaying HorizonUnion"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "f4111b99c07423a647860be649ed30981a0d2041f3a75001700bd5e6b6cce401",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "HorizonUnion.exclusions",
+    "statement": "HorizonUnion.exclusions :\n  Horizon14.masks.length = 512 ∧\n    HorizonUnion.large.length = 1478 ∧\n      HorizonUnion.large.Nodup ∧ ∀ P ∈ HorizonUnion.large, ¬∃ H, RangeTree.Peak H 7 36 56 ∧ PrefixTree.slice H 11 = P",
+    "statement_sha256": "a14e0f094af608993f9ff744bc36ec0c7852da75685eff183344cc0c518667ad",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 309.883,
+  "indexed": true,
+  "library_id": 1243,
+  "reviewed_source_bytes": 1399,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

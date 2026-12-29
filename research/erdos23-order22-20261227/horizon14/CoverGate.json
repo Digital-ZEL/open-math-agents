@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "HorizonCoverage",
+      "sha256": "f20ee42102f6ec01a2b6183c60886f8482d43ed3e5e1a0e80fdb868502b6a36a"
+    }
+  ],
+  "theorem": "HorizonCoverage.coverage",
+  "statement_sha256": "a0a60cbe11ced2fd830571953dd69765dd0aee439a07c31444cdf490236123ed"
+}

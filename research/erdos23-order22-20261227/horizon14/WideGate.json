@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "HorizonUnion",
+      "sha256": "685c83169ce3020119ccdb93bead43970cfc6776f4f8375b355d34746cd7e658"
+    }
+  ],
+  "theorem": "HorizonUnion.exclusions",
+  "statement_sha256": "a14e0f094af608993f9ff744bc36ec0c7852da75685eff183344cc0c518667ad"
+}

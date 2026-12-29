@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Horizon22",
+        "sha256": "35e158dd0f8cbcdf1f7d472d75c513fd51242ac346c5034f87e1e04006299358",
+        "replay": "replaying Horizon22"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "8b775ee9f006239f36255a1b08e20796ed91bee5245385be16a8fe6a64b040b1",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Horizon22.remaining",
+    "statement": "Horizon22.remaining (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (right : BranchCut.Graph 14 → Option Core14.Row)\n  (small : Outside.Ready Fjord22.covered 0 8 36 54 11 s Finish64.hit)\n  (large : Outside.Ready HorizonUnion.large 0 7 36 56 11 t (TwoBooleans.packed14 right)) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "7eb5804ce0b70b0c9dec7931f434855e3b815cda79809a2e4b096d7961b586ab",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 348.108,
+  "indexed": true,
+  "library_id": 1247,
+  "reviewed_source_bytes": 1909,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

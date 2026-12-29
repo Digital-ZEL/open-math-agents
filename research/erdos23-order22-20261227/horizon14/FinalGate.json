@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Horizon22",
+      "sha256": "35e158dd0f8cbcdf1f7d472d75c513fd51242ac346c5034f87e1e04006299358"
+    }
+  ],
+  "theorem": "Horizon22.remaining",
+  "statement_sha256": "7eb5804ce0b70b0c9dec7931f434855e3b815cda79809a2e4b096d7961b586ab"
+}
