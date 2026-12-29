@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "HexJoin",
+        "sha256": "1bfa1a22e62e9f9b6b9e2ca45fd65a24fe493018655f92a655f0fadfe10316ba",
+        "replay": "replaying HexJoin"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "516447dc1359cf823995f2d4dba439238394e011c9f2e2d31122c021885f8323",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.OddBridge.hexIdentities",
+    "statement": "NumberCube.OddBridge.hexIdentities (A B C D E F m x : ℤ) (hf : F = C + 1) (hb : A + B = D + E + 1) :\n  (have a := A + 1;\n    have d := D + 1;\n    have e := E + 1;\n    have f := F - 2;\n    [d + e, f + a, A + B, C + D] = [B + a, A + C, e + D, d + f]) ∧\n    (3 * m - 3 ≤ x ∧ x < 9 * m ∧ (x < 4 * m - 3 ∨ 4 * m ≤ x) ↔\n      have y := 12 * m - 2 - x;\n      3 * m - 1 ≤ y ∧ y < 9 * m + 2 ∧ (y < 8 * m - 1 ∨ 8 * m + 2 ≤ y))",
+    "statement_sha256": "7630bae9d0682b7d72bf7e13ecf4b6c55e38fa0a71f4cbbfae69f915167383f6",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "9e7e4c2985c61e023e7ede05b330f4fa2635f77d84f98077cedc8e1fc2d94a1f"
+  },
+  "seconds": 6.802,
+  "indexed": true,
+  "library_id": 1464,
+  "reviewed_source_bytes": 754,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

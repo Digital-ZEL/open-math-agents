@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Window51",
+        "sha256": "c8a63953973363524bd59ce0a43526ce7ebb61feb86d7465d3f005d66d6dbde5",
+        "replay": "replaying Window51"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "7aa9abf6349b966dc0cbf771b5e3943d14fcf8c6568722762b06a7784175ba05",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.window51",
+    "statement": "NumberCube.window51 (a : ℤ) (lo : 1958 ≤ NumberCube.endStart 51 a) (hi : NumberCube.endStart 51 a ≤ 1998) :\n  IsLeast (NumberCube.fixedSupport 51 a)\n    (if NumberCube.endStart 51 a ≤ 1971 then 3903 else if NumberCube.endStart 51 a ≤ 1985 then 3904 else 3905)",
+    "statement_sha256": "8805bcbdea2fe7028ac25d010829c756a689c1ef75ab57bdfcbcf2de837ece60",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "cae3eb51466ae264864d4d4e86109dcf40709d036f429d2a2cbef769e7406312"
+  },
+  "seconds": 7.357,
+  "indexed": true,
+  "library_id": 1494,
+  "reviewed_source_bytes": 4701,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

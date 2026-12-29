@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "OddBridgeLower",
+      "sha256": "aa0558255dedf970e4b5b9e40da71cd6346b5cf8a06661a5ca654de9c859ee7f"
+    }
+  ],
+  "theorem": "NumberCube.oddBridgeLower",
+  "statement_sha256": "8c0ab629e6dafcdc824ed067ebc4597172576f2729b5a476d92cadd169b9cc37"
+}

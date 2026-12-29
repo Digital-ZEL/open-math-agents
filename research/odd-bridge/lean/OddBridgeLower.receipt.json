@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "OddBridgeLower",
+        "sha256": "aa0558255dedf970e4b5b9e40da71cd6346b5cf8a06661a5ca654de9c859ee7f",
+        "replay": "replaying OddBridgeLower"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "009feef6a3cd9c5dc5466da51cd290fee30cec0cee42445f1b37fc5bcc3a7379",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.oddBridgeLower",
+    "statement": "NumberCube.oddBridgeLower {n s j : ℕ} {a : ℤ} (odd : 3 * n ^ 2 % 4 = 3) (space : 29 + 36 * j ≤ 3 * n ^ 2)\n  (lo :\n    3 * ↑n ^ 2 + 33 + 108 * ↑j ≤ 4 * NumberCube.endStart n a ∨ j = 0 ∧ 4 * NumberCube.endStart n a = 3 * ↑n ^ 2 + 29)\n  (hs : s ∈ NumberCube.fixedSupport n a) :\n  (3 * n ^ 2 + 3) / 2 + 2 * j ≤ s ∧\n    (3 * ↑n ^ 2 + 81 + 108 * ↑j < 4 * NumberCube.endStart n a → (3 * n ^ 2 + 3) / 2 + 2 * j < s)",
+    "statement_sha256": "8c0ab629e6dafcdc824ed067ebc4597172576f2729b5a476d92cadd169b9cc37",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "5ea16698f4ed492db85de123c4ae6d20e9e00ec0ea5c9ad9e506e1153c09871e"
+  },
+  "seconds": 7.374,
+  "indexed": true,
+  "library_id": 1451,
+  "reviewed_source_bytes": 1833,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
