@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Unified22",
+        "sha256": "3e06b48afc4d5afa5b1183912b58918cc5cef2702f41fc8ae3a2cf9aa1cb32bd",
+        "replay": "replaying Unified22"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "11ac7ce08001c347d0d604ec6e71248d2df7784bf6987d8277222d0f726a1cff",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Unified22.remaining",
+    "statement": "Unified22.remaining (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (right : BranchCut.Graph 14 → Option Core14.Row)\n  (small : Outside.Ready Fjord22.covered 0 8 36 54 11 s Finish64.hit)\n  (large : Outside.Ready Joint14.large 0 7 36 56 11 t (TwoBooleans.packed14 right)) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "174490d7525e83226ee586ce0276aca106e087ad3e1bae6cd2e0141c9af568ac",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 450.394,
+  "indexed": true,
+  "library_id": 1215,
+  "reviewed_source_bytes": 1884,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

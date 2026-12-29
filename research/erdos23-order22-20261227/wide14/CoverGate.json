@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "United64",
+      "sha256": "0a82290e77d6d9ac20dcf2b2edc4dd21aeed080f689356c3e7e8893d6666308c"
+    }
+  ],
+  "theorem": "United64.coverage",
+  "statement_sha256": "f5d3f1b31550bc8b59bb26d8362b768daeb705603ed950a8db4b0220bff8b0f8"
+}

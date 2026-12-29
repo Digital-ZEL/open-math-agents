@@ -1,0 +1,43 @@
+import Joint14
+import Live22
+import Fjord22
+/-! Use the enlarged exclusions in the order-14 walk. -/
+namespace Unified22
+open BranchCut TwoBooleans
+open Nine Finset SimpleGraph Gain Support Complement22 BaseCut ProofLeaves TwoTrees
+open scoped Classical
+set_option maxHeartbeats 6000000
+theorem seven (t : Adaptive.Hints 14) (right : Graph 14 → Option Core14.Row)
+    (large : Outside.Ready Joint14.large 0 7 36 56 11 t (packed14 right)) : Band28.Outside 7 Core14.Listed := by
+  intro G T c top _ I A arr _
+  have card : Fintype.card ↥T = 14 := by
+    rw [Fintype.card_coe]
+    have := c.size
+    omega
+  let e : Fin 14 ≃ ↥(T : Set V) := (Fintype.equivFinOfCardEq card).symm
+  obtain ⟨p,hp⟩ := Outside.reach 0 rfl 11 (by decide) t _ (sound14 right) Joint14.large Joint14.exclusions.2.2.2 large _ (band c top e)
+  let f := p.trans e
+  rcases hp with ⟨r,ok,eq⟩ | cert
+  · refine Core14.fromRow G T I A arr.1 ?_ r (Quick14.justify r ok) f eq
+    intro i h
+    exact ⟨(arr.2.1 i h).1.1,(arr.2.1 i h).1.2.1⟩
+  exact BaseCut.transfer G T f I A arr (by decide) cert
+
+theorem remaining (s : Adaptive.Hints 13)
+    (t : Adaptive.Hints 14) (right : Graph 14 → Option Core14.Row)
+    (small : Outside.Ready Fjord22.covered 0 8 36 54 11 s Finish64.hit) (large : Outside.Ready Joint14.large 0 7 36 56 11 t (packed14 right)) :
+    OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1 := by
+  apply Peak.remaining FinalSix30.six (Band28.seven (seven t right large))
+  apply Advance28.eight Advance28.exactTwo
+  intro G T c bound out _ I A arr screen
+  by_cases exactSize : vol G T = 56
+  · refine Down28.exactEight G T c exactSize I A arr.1 ?_
+    intro i hi
+    have p := (arr.2.1 i hi).1
+    exact ⟨p.1,p.2.1⟩
+  obtain ⟨z,hz⟩ := Scan12.evenVol G T
+  change vol G T = 2*z at hz
+  exact Fjord22.eight s small G T c (by omega) out I A arr screen
+
+
+end Unified22

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Joint14",
+      "sha256": "3d994ddd675ddeffea5f28a2a7f560c8508ad6e98b0f62a4fdfea1a517b5ac44"
+    }
+  ],
+  "theorem": "Joint14.exclusions",
+  "statement_sha256": "87a826428152c00b0c02d466f2a28495f306095b7b946836fef87f32249ca541"
+}

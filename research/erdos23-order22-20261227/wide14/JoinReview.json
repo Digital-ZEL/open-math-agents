@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "PrefixUnion",
+        "sha256": "d360c0bcf521c81dfb22ccd91136609bb2e421c09f77a4675000da6243d64f5d",
+        "replay": "replaying PrefixUnion"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "eb2e65323d98b4254e0b7ec1252396023393a28855776405989c13b4ceccc058",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "PrefixUnion.join",
+    "statement": "PrefixUnion.join (xs : List ℕ) (unique : xs.Nodup) (bound : (xs.all fun m => decide (m < 2 ^ 55)) = true)\n  (apart : (AllRows.left.all fun m => !xs.contains m) = true) : (AllRows.small ++ List.map LiveBranch.unpack xs).Nodup",
+    "statement_sha256": "682399c6ce13a2fc579a6a864c33ce5c4002d8785cf1a34c2726b915689b598d",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 379.135,
+  "indexed": true,
+  "library_id": 1211,
+  "reviewed_source_bytes": 1635,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

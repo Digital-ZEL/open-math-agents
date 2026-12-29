@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "PrefixUnion",
+      "sha256": "d360c0bcf521c81dfb22ccd91136609bb2e421c09f77a4675000da6243d64f5d"
+    }
+  ],
+  "theorem": "PrefixUnion.join",
+  "statement_sha256": "682399c6ce13a2fc579a6a864c33ce5c4002d8785cf1a34c2726b915689b598d"
+}

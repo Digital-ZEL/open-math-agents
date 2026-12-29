@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Unified22",
+      "sha256": "3e06b48afc4d5afa5b1183912b58918cc5cef2702f41fc8ae3a2cf9aa1cb32bd"
+    }
+  ],
+  "theorem": "Unified22.remaining",
+  "statement_sha256": "174490d7525e83226ee586ce0276aca106e087ad3e1bae6cd2e0141c9af568ac"
+}
