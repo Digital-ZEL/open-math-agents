@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "IntervalSamples",
+      "sha256": "81b60ec18641358b2b7fc96bcc317958def465697497e6f867d060e0a39e293e"
+    }
+  ],
+  "theorem": "NumberCube.IntervalSamples.sharp",
+  "statement_sha256": "60f36ec621b63458562b98b6fe5beb8e534221f3620bfceafc2bf3ddd6288bf1"
+}
