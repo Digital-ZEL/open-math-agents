@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "MapleCoverage",
+        "sha256": "7faccb7ab40e80207ba013cf3697b3252ff0e8ea8756dadffbd7fe7088d122a1",
+        "replay": "replaying MapleCoverage"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "ae8d75f94de3de23aed24895c68a5d56af53e31845a3b9bea1ee342e26fc3016",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "MapleCoverage.coverage",
+    "statement": "MapleCoverage.coverage :\n  MapleCoverage.covered.length = 3823 ∧\n    MapleCoverage.covered.Nodup ∧\n      ∀ P ∈ MapleCoverage.covered,\n        ∀ (H : BaseCut.Matrix 13), RangeTree.Peak H 8 36 54 → PrefixTree.slice H 11 = P → TwoTrees.Row13 H",
+    "statement_sha256": "963fec246c9817fc2c7380870bd30ff62492413b2ea4b2b0c3caebf7cb55ab80",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 478.083,
+  "indexed": true,
+  "library_id": 1383,
+  "reviewed_source_bytes": 1661,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

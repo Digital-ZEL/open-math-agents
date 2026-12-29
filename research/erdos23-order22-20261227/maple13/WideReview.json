@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "MapleUnion",
+        "sha256": "f9232e987746c3330e5acf8e982f7d211e2a5e62c6e242e936d3c63729a4eb8c",
+        "replay": "replaying MapleUnion"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "fbbeb69fa0c8baa8b2fb4fe1e23d20930d85de13c30473199658a55a6253f151",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "MapleUnion.exclusions",
+    "statement": "MapleUnion.exclusions :\n  MapleMasks.masks.length = 512 ∧\n    MapleUnion.excluded.length = 3759 ∧\n      MapleUnion.excluded.Nodup ∧ ∀ P ∈ MapleUnion.excluded, ¬∃ H, RangeTree.Peak H 8 36 54 ∧ PrefixTree.slice H 11 = P",
+    "statement_sha256": "3b7304273409f2252ce562e90f07adbab564523b1e2e2206b8b655b57914ac16",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 274.326,
+  "indexed": true,
+  "library_id": 1377,
+  "reviewed_source_bytes": 35602,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

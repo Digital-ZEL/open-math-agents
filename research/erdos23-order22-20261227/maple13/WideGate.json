@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "MapleUnion",
+      "sha256": "f9232e987746c3330e5acf8e982f7d211e2a5e62c6e242e936d3c63729a4eb8c"
+    }
+  ],
+  "theorem": "MapleUnion.exclusions",
+  "statement_sha256": "3b7304273409f2252ce562e90f07adbab564523b1e2e2206b8b655b57914ac16"
+}

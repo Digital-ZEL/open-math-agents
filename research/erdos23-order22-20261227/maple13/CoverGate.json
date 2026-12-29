@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "MapleCoverage",
+      "sha256": "7faccb7ab40e80207ba013cf3697b3252ff0e8ea8756dadffbd7fe7088d122a1"
+    }
+  ],
+  "theorem": "MapleCoverage.coverage",
+  "statement_sha256": "963fec246c9817fc2c7380870bd30ff62492413b2ea4b2b0c3caebf7cb55ab80"
+}
