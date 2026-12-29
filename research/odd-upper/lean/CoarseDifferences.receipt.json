@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "CoarseDifferences",
+        "sha256": "bc1c7dceff7e04bb74fe6e8d3d249d86f1abf34d3c1bc68e70d634c5f169a183",
+        "replay": "replaying CoarseDifferences"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "0ced38905643d56c075a0ab5a5b1805b713a74d5ae830555d77b7411cff7e74b",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.OddUpper.coarseDifferences",
+    "statement": "NumberCube.OddUpper.coarseDifferences (r d u : ℕ) (hr : 3 ≤ r) (hd : NumberCube.OddUpper.keep r d)\n  (hu : NumberCube.OddUpper.keep r u) :\n  (0 < NumberCube.OddUpper.second r d ∧ NumberCube.OddUpper.second r d < 2 * r ∧ NumberCube.OddUpper.second r d ≠ r) ∧\n    (0 < NumberCube.OddUpper.third r d ∧ NumberCube.OddUpper.third r d < 2 * r ∧ NumberCube.OddUpper.third r d ≠ r) ∧\n      (d + NumberCube.OddUpper.third r d = NumberCube.OddUpper.second r d ∨\n          d + NumberCube.OddUpper.third r d = NumberCube.OddUpper.second r d + 2 * r) ∧\n        (NumberCube.OddUpper.second r d = NumberCube.OddUpper.second r u ∨\n            NumberCube.OddUpper.third r d = NumberCube.OddUpper.third r u →\n          d = u)",
+    "statement_sha256": "2ef6c1f65dc2102b0aad5d81355ee6d5d747b26f80efef9020fffb37e415e3b4",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "d9209d31ad1705fe75eb53d5daf9cf89d48b69fcb7fd666885a3fc71f4213da0"
+  },
+  "seconds": 7.281,
+  "indexed": true,
+  "library_id": 1503,
+  "reviewed_source_bytes": 958,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "CrossAllocation",
+        "sha256": "2b06ad381611dcda960af5bde7ae68fd92c2261af3b12b198da12b4e4b4363a9",
+        "replay": "replaying CrossAllocation"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "674635d5f49c1115a76af4fe9c8f61df23ccebb5f0fb3213f2b3ccb653077062",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.OddUpper.boxAllocation",
+    "statement": "NumberCube.OddUpper.boxAllocation (M j Q : ℕ) (hM : 6 ≤ M) (hj : j ≤ 7 * M + 23) (hQ : M * (M + 1) ≤ Q) (one : j ≠ 1) :\n  ∃ x y, 2 * x + 3 * y = j ∧ x + y ≤ Q ∧ x ≤ 2",
+    "statement_sha256": "3ab787d66587979db5a612d97e2e52e9729b6d21f820a365a98b78b99edd4f9e",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "ab8e118fe745343ad0af003240ce5c28f216dca678232802e5ccb1690ddc66d6"
+  },
+  "seconds": 6.642,
+  "indexed": true,
+  "library_id": 1502,
+  "reviewed_source_bytes": 510,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
