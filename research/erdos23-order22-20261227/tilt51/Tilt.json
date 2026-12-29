@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Tilt",
+      "sha256": "ea560b9943a9b6faf971cf03cb5c09b675fdfe93a88adfe720b61d0151fd3343"
+    }
+  ],
+  "theorem": "TiltReduction.checked",
+  "statement_sha256": "031417e3106568945ebf86a6f48f6554b3920ce888959b528f21871e3cc13688"
+}
