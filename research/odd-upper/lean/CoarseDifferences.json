@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "CoarseDifferences",
+      "sha256": "bc1c7dceff7e04bb74fe6e8d3d249d86f1abf34d3c1bc68e70d634c5f169a183"
+    }
+  ],
+  "theorem": "NumberCube.OddUpper.coarseDifferences",
+  "statement_sha256": "2ef6c1f65dc2102b0aad5d81355ee6d5d747b26f80efef9020fffb37e415e3b4"
+}

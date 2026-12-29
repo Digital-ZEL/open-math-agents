@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "OddJunction",
+        "sha256": "a088de6053bcd7a76774cb71c7bde9aff7e708dae84964b8c99a8bf4bea58cc3",
+        "replay": "replaying OddJunction"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "31973c9318f803914af5bee88faf875954d1e12d30c4afd49cc6da75dc3143e7",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.OddUpper.oddJunction",
+    "statement": "NumberCube.OddUpper.oddJunction (f h : ℤ) (hf : 8 ≤ f) (hh : h = 1 ∨ h = 3 ∨ h = 5) :\n  have J := (h + 2) * f + h / 2;\n  have top := (if h = 3 then 0 else 6) + 18 * (3 * f * (f - 1) + f - 1);\n  3 * (6 * f + h) ^ 2 - 27 = 2 * top + 36 * J ∧ 3 * f ≤ J ∧ J ≤ 7 * f + 2 ∧ 3000 ≤ top",
+    "statement_sha256": "6df796d516367efd951a61560b9c4fc447df27b6e714aee0efc20db4880a45b0",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "4235deb7b45bf002848dd9cf4d0ccaa7e34a575fc0ba5d8eefbd65fa9497befa"
+  },
+  "seconds": 6.593,
+  "indexed": true,
+  "library_id": 1504,
+  "reviewed_source_bytes": 608,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

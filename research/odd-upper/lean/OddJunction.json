@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "OddJunction",
+      "sha256": "a088de6053bcd7a76774cb71c7bde9aff7e708dae84964b8c99a8bf4bea58cc3"
+    }
+  ],
+  "theorem": "NumberCube.OddUpper.oddJunction",
+  "statement_sha256": "6df796d516367efd951a61560b9c4fc447df27b6e714aee0efc20db4880a45b0"
+}

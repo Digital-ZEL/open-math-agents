@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "OddStaircase",
+      "sha256": "5028d5dc981fe48169acf642093a78f1a51e0e4fe4d0d9b1a748222335661e39"
+    }
+  ],
+  "theorem": "NumberCube.oddStaircase",
+  "statement_sha256": "8f3a3590062231a03c70c7df357bafeae3e74128556b9e912aa404a5b94c7fd3"
+}

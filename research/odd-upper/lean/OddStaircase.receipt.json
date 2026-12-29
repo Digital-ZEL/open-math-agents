@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "OddStaircase",
+        "sha256": "5028d5dc981fe48169acf642093a78f1a51e0e4fe4d0d9b1a748222335661e39",
+        "replay": "replaying OddStaircase"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "0e55db07c67747f8b224d3b8c16562f4d730a5965c34c25aa0b9b7f90f8e4a60",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.oddStaircase",
+    "statement": "NumberCube.oddStaircase {n i : ℕ} {a : ℤ} (hn : 51 ≤ n) (ho : n % 2 = 1)\n  (hi : 4 * NumberCube.endStart n a = 3 * ↑n ^ 2 + 29 + 4 * ↑i) :\n  have cap := (5 * n ^ 2 + 2) / 3;\n  have s := (3 * n ^ 2 + 3) / 2 + (2 * i - 1) / 27;\n  (∀ w ∈ NumberCube.fixedSupport n a, min cap s ≤ w) ∧\n    (s < cap → (∃ w ∈ NumberCube.fixedSupport n a, w ≤ s) → IsLeast (NumberCube.fixedSupport n a) s) ∧\n      (cap ≤ s → IsLeast (NumberCube.fixedSupport n a) cap)",
+    "statement_sha256": "8f3a3590062231a03c70c7df357bafeae3e74128556b9e912aa404a5b94c7fd3",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "617e7879b2efd11a02c391ff41c71e92975d17cd987f515c8bbca32f27511860"
+  },
+  "seconds": 11.07,
+  "indexed": true,
+  "library_id": 1500,
+  "reviewed_source_bytes": 1784,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

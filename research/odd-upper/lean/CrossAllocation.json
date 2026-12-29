@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "CrossAllocation",
+      "sha256": "2b06ad381611dcda960af5bde7ae68fd92c2261af3b12b198da12b4e4b4363a9"
+    }
+  ],
+  "theorem": "NumberCube.OddUpper.boxAllocation",
+  "statement_sha256": "3ab787d66587979db5a612d97e2e52e9729b6d21f820a365a98b78b99edd4f9e"
+}

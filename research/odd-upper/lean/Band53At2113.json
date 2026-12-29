@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Band53At2113",
+      "sha256": "02f10bb11293a991038a8d830ce8b9bdba5bd8158cd28c4206e8c28374e42909"
+    }
+  ],
+  "theorem": "NumberCube.Band53At2113.sharp",
+  "statement_sha256": "bfd7843e89cb5661ac35231ce4649bd114bcfc98ffd2c2cfcc6e2fa4647cf7b3"
+}
