@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "FirUnion",
+      "sha256": "e8096ed61a5b9fbf6313d877f880f1dfccf8901d736e31a269829026b4ec1b2e"
+    }
+  ],
+  "theorem": "FirUnion.exclusions",
+  "statement_sha256": "42e7d00a425fe6f9ff0cff1b5ac177d078e66cc8d06e078090b955b828a1a0fa"
+}

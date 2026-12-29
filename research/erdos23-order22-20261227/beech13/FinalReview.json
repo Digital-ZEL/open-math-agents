@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Beech22",
+        "sha256": "635bb6b39a7e0973d2481409ae133557aa546a90c85df4ffefa0d3a0a12162ff",
+        "replay": "replaying Beech22"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "4667b056b6e4669679af14fba9a20904d7f3bfc126815494e6e932e1ce8c59f0",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Beech22.remaining",
+    "statement": "Beech22.remaining (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (right : BranchCut.Graph 14 → Option Core14.Row)\n  (small : Refined.Ready BeechCoverage.covered 0 8 36 54 11 s Finish64.hit)\n  (large : Refined.Ready AshUnion.large 0 7 36 56 11 t (TwoBooleans.packed14 right)) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "9d3f337f85c2c2cd5d4074e4f347a7962c91cc7e4ab67ef9ad43ddcc51578da3",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 319.478,
+  "indexed": true,
+  "library_id": 1445,
+  "reviewed_source_bytes": 2643,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

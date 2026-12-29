@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "BeechUnion",
+      "sha256": "33a05f8763be19216389bea37036300e70119e6c3bde07abab45694d61cc4e74"
+    }
+  ],
+  "theorem": "BeechUnion.exclusions",
+  "statement_sha256": "af15a07ccb1f83cf4cf11cb96376bcf5c352fbf3b274cf86f7b6464965e27e6e"
+}

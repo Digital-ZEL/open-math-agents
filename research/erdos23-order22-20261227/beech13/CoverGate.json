@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "BeechCoverage",
+      "sha256": "6bacf6e05382310c8cbe6edf3d1d610c69cf97e680d1c35659417213f9dac971"
+    }
+  ],
+  "theorem": "BeechCoverage.coverage",
+  "statement_sha256": "7120cd1bda81b930f888b48c4ad7d7b8303f08b3c8fc448db04c36d8bbb0db9f"
+}

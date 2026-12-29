@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "FirCoverage",
+      "sha256": "480cefa4239b7fccf5e512be54a63f793cef2decd21970ace73369179563aa36"
+    }
+  ],
+  "theorem": "FirCoverage.coverage",
+  "statement_sha256": "8adc862e5067629533d39f504790e6dc9b4e2d3f22d8d25217d0b5c2758fb831"
+}

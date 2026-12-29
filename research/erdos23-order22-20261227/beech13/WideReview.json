@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "BeechUnion",
+        "sha256": "33a05f8763be19216389bea37036300e70119e6c3bde07abab45694d61cc4e74",
+        "replay": "replaying BeechUnion"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "9a570da7323afb999a8975ab49ddd2d5098ef824bf1cba690060dba5760543ef",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "BeechUnion.exclusions",
+    "statement": "BeechUnion.exclusions :\n  BeechMasks.masks.length = 96 ∧\n    BeechUnion.excluded.length = 4031 ∧\n      BeechUnion.excluded.Nodup ∧ ∀ P ∈ BeechUnion.excluded, ¬∃ H, RangeTree.Peak H 8 36 54 ∧ PrefixTree.slice H 11 = P",
+    "statement_sha256": "af15a07ccb1f83cf4cf11cb96376bcf5c352fbf3b274cf86f7b6464965e27e6e",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 206.408,
+  "indexed": true,
+  "library_id": 1441,
+  "reviewed_source_bytes": 7775,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

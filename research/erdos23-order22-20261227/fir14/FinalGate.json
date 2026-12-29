@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Fir22",
+      "sha256": "5043c2933067c17f51f6253e8cbbda82603cdbc401ec5d3cd2eae2e68dced5b2"
+    }
+  ],
+  "theorem": "Fir22.remaining",
+  "statement_sha256": "58b1e23d16857eff3eda6bba0222cc03367e220b1b8bef5d3946b8c15991707f"
+}

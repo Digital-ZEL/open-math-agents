@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Beech22",
+      "sha256": "635bb6b39a7e0973d2481409ae133557aa546a90c85df4ffefa0d3a0a12162ff"
+    }
+  ],
+  "theorem": "Beech22.remaining",
+  "statement_sha256": "9d3f337f85c2c2cd5d4074e4f347a7962c91cc7e4ab67ef9ad43ddcc51578da3"
+}
