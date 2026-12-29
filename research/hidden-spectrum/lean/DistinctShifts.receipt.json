@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "DistinctShifts",
+        "sha256": "e972127f7b2d022b223dc21a3e57df1112f50f1b350246ffe896eb3e9b713875",
+        "replay": "replaying DistinctShifts"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "cc0809fe435353cccabe0ec1063f5b02edb2f524564578b2dbdd1f0cea2b2a1e",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "DistinctShifts.window",
+    "statement": "DistinctShifts.window (A U : Finset ℤ) (a : ℤ) (f : ℤ → ℤ) (sub : U ⊆ A) (low : ∀ b ∈ A, a ≤ b) (lo : ∀ b ∈ U, a ≤ f b)\n  (inj : Set.InjOn f ↑U) (fresh : ∀ b ∈ U, f b ∉ A) :\n  have k := ↑A.card;\n  have r := ↑U.card;\n  have d := ∑ b ∈ U, (f b - b);\n  have margin := 2 * ∑ b ∈ A, b + d - k * (2 * a + k - 1) - r * r;\n  0 ≤ margin ∧\n    (margin = 0 →\n      A \\ U = Finset.Icc a (a + (k - r) - 1) ∧\n        A ∪ Finset.image f U = Finset.Icc a (a + (k + r) - 1) ∧\n          ∀ (g : ℤ → ℤ),\n            (∀ b ∈ U, g (f b) = g b) →\n              ∑ b ∈ Finset.Icc a (a + (k + r) - 1), g b - ∑ b ∈ Finset.Icc a (a + (k - r) - 1), g b = 2 * ∑ b ∈ U, g b)",
+    "statement_sha256": "f61fbf249577be5082bdc64fd69eaac2565e370ef609fb04bc15c3ac2c359d6f",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "e2b1982099708e74402d78e09bc8d5bebbc4f75b832cd1a4807e7cb99c0b680d"
+  },
+  "seconds": 8.345,
+  "indexed": true,
+  "library_id": 1674,
+  "reviewed_source_bytes": 3051,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

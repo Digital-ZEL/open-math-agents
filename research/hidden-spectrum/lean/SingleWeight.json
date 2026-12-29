@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "SingleWeight",
+      "sha256": "dd0e1f0685682fbc9c88b6fb68212b99462e6577d4686b06642c79dff35646d7"
+    }
+  ],
+  "theorem": "NumberCube.SingleWeight.bounds",
+  "statement_sha256": "6e9f5f000cf6fbbb2b63784609a51d039b82ac6352041aecdc41d3ebef307509"
+}

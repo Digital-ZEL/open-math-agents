@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "FiveCheck",
+      "sha256": "95dce0b22072ca8b297036de6da1bf6f0f15552d0b05a83a577b23a5b27f4e4f"
+    }
+  ],
+  "theorem": "NumberCube.FiveCheck.covers",
+  "statement_sha256": "3491f5e0c16f1aed7be4e4fff282b99e0adad64b3a9c0a59b265e94e4b591a1d"
+}

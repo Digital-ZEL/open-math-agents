@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "NeighborBounds",
+        "sha256": "b647d0f3d0be99747cfa9fc445195773fe0f886ef13ababab7cd4ca4234b8f0e",
+        "replay": "replaying NeighborBounds"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "d3fe060fb735ba20f0409c8edb0e93ac4c292b2913cd6162930529dc0c4e6995",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.NeighborBounds.byOverlap",
+    "statement": "NumberCube.NeighborBounds.byOverlap (n q : ℕ) (a e z : ℤ) (C : NumberCube.Free.Array3 ℤ n) (hn : 3 * n ^ 2 = 2 * q + 9)\n  (hq : 4 ≤ q) (he : 1 ≤ e ∧ e ≤ 4) (ha : 2 * a + 2 * e = ↑q + 19) (hz : 3 * z = 27 + e * ↑q)\n  (hi : NumberCube.Free.Distinct C)\n  (hr : Finset.image (NumberCube.Free.line C) Finset.univ = Finset.Icc a (a + 3 * ↑n ^ 2 - 1))\n  (hs : NumberCube.Free.support C = q + 5) (p r : NumberCube.OddEdge.Point n)\n  (hp : p ∈ NumberCube.OddEdge.supp C \\ NumberCube.OddEdge.seen (NumberCube.OddEdge.supp C))\n  (hr' : r ∈ NumberCube.OddEdge.supp C \\ NumberCube.OddEdge.seen (NumberCube.OddEdge.supp C)) (ne : p ≠ r) :\n  have c := (NumberCube.NeighborBounds.near C r ∩ NumberCube.NeighborBounds.near C p).card;\n  c ≤ 2 ∧\n    (c = 0 → 3 ≤ z + 2 * NumberCube.OddEdge.w C p) ∧\n      (c = 1 → 2 ≤ z + 2 * NumberCube.OddEdge.w C p) ∧\n        (0 < c → 2 * NumberCube.OddEdge.w C p ≤ z + ↑q + 5) ∧\n          (c = 0 → z + 2 * NumberCube.OddEdge.w C p = 3 → NumberCube.OddEdge.w C r = 3)",
+    "statement_sha256": "c30e5a053ae1ccc722390881e8d231d7b989a033e61c377a1b128f72f458ebea",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "5d83d426eea55c00bcf4f59d0a59d33cc0747b180866e7c62d749378c0c6b970"
+  },
+  "seconds": 9.445,
+  "indexed": true,
+  "library_id": 1663,
+  "reviewed_source_bytes": 8974,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

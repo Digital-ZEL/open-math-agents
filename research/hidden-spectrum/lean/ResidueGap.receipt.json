@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "ResidueGap",
+        "sha256": "5f52085a53c023cc93504711afd1e4bc30d421f2ab4a23897964de6cf9203693",
+        "replay": "replaying ResidueGap"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "46c9a99c9959f69b1da796e74a99c4050f3b840065c56d473168d370521dace1",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.ResidueGap.exception",
+    "statement": "NumberCube.ResidueGap.exception (C : NumberCube.Free.Array3 ℤ 5) (hi : NumberCube.Free.Distinct C)\n  (hr : Finset.image (NumberCube.Free.line C) Finset.univ = Finset.Icc 25 99) (hs : NumberCube.Free.support C = 38)\n  (p r : NumberCube.OddEdge.Point 5)\n  (hp : p ∈ NumberCube.OddEdge.supp C \\ NumberCube.OddEdge.seen (NumberCube.OddEdge.supp C))\n  (hr' : r ∈ NumberCube.OddEdge.supp C \\ NumberCube.OddEdge.seen (NumberCube.OddEdge.supp C)) (ne : p ≠ r)\n  (hc : (NumberCube.NeighborBounds.near C r ∩ NumberCube.NeighborBounds.near C p).card = 0) :\n  -7 ≤ NumberCube.OddEdge.w C p",
+    "statement_sha256": "7cd0a98aa45cf4a36061e510054aa42de38e19f2cfb9101a348f97eb8cacebe7",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "2f283d08c380ad23097b1ca5a18fe42e4a4df7baea5f337eb72e1faa85d5bce8"
+  },
+  "seconds": 9.118,
+  "indexed": true,
+  "library_id": 1665,
+  "reviewed_source_bytes": 8141,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

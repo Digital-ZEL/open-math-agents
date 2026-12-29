@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ResidueGap",
+      "sha256": "5f52085a53c023cc93504711afd1e4bc30d421f2ab4a23897964de6cf9203693"
+    }
+  ],
+  "theorem": "NumberCube.ResidueGap.exception",
+  "statement_sha256": "7cd0a98aa45cf4a36061e510054aa42de38e19f2cfb9101a348f97eb8cacebe7"
+}

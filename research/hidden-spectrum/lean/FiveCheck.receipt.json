@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "FiveCheck",
+        "sha256": "95dce0b22072ca8b297036de6da1bf6f0f15552d0b05a83a577b23a5b27f4e4f",
+        "replay": "replaying FiveCheck"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "e1fa3c20c770e82aae5aaa97612a4c3c0328ee06049ec7a3591f1a102b984a1d",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.FiveCheck.covers",
+    "statement": "NumberCube.FiveCheck.covers {m : ℕ} {p r : NumberCube.OddEdge.Point 5} {a c b d : ℕ} {T R : ℕ → ℕ}\n  (h : NumberCube.FiveCheck.Layout m p r) (hl : 38 ≤ NumberCube.correctedFloor 5 ↑a)\n  (ok : NumberCube.FiveCheck.row m p r a c b d T R = true) (y : ℤ) :\n  -↑b ≤ y → y ≤ ↑d → y ≠ 0 → NumberCube.FiveCheck.Realized (↑a) c y",
+    "statement_sha256": "3491f5e0c16f1aed7be4e4fff282b99e0adad64b3a9c0a59b265e94e4b591a1d",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "c5619b56047c1e220f1abff4f5d8617d11fbd208e9539582c8fdfe9d4deffb1a"
+  },
+  "seconds": 10.424,
+  "indexed": true,
+  "library_id": 1666,
+  "reviewed_source_bytes": 5183,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
