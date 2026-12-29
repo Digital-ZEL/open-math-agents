@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "OakUnion",
+      "sha256": "ede1353556b8bf521e04ab31ae302a1897b8f478d71f42332420577efcbe2a45"
+    }
+  ],
+  "theorem": "OakUnion.exclusions",
+  "statement_sha256": "72df0a012dd22d573a68fd61ce33e5583b7622bc2313270de98f59f9e8e297d8"
+}

@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "OakUnion",
+        "sha256": "ede1353556b8bf521e04ab31ae302a1897b8f478d71f42332420577efcbe2a45",
+        "replay": "replaying OakUnion"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "baf43c91f97dfa0b678440ef9da71782a08b578aa3fbaef8b5dfe79515776696",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "OakUnion.exclusions",
+    "statement": "OakUnion.exclusions :\n  OakMasks.masks.length = 96 ∧\n    OakUnion.large.length = 1574 ∧\n      OakUnion.large.Nodup ∧ ∀ P ∈ OakUnion.large, ¬∃ H, RangeTree.Peak H 7 36 56 ∧ PrefixTree.slice H 11 = P",
+    "statement_sha256": "72df0a012dd22d573a68fd61ce33e5583b7622bc2313270de98f59f9e8e297d8",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 233.403,
+  "indexed": true,
+  "library_id": 1376,
+  "reviewed_source_bytes": 7976,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

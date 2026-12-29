@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "OakCoverage",
+      "sha256": "b26f44b8a9ae98c087545c63e76ef4b233dc1391f97869b687f2c0de3b2eb283"
+    }
+  ],
+  "theorem": "OakCoverage.coverage",
+  "statement_sha256": "916e63925b0d8d8e73441797ea44324bbc180cacfc6fb20da25f7c2387810858"
+}

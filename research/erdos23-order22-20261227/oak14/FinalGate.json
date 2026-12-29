@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Oak22",
+      "sha256": "e7c103090f7af17b27599bdfccf1e1ab96f303dcab6cbfcfe96556fbe5344188"
+    }
+  ],
+  "theorem": "Oak22.remaining",
+  "statement_sha256": "02a344cec6db22ccd0e10a1bb96bf28a83db6350a97d2201658fdb26dfe74465"
+}

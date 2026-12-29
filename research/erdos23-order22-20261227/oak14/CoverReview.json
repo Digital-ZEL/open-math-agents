@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "OakCoverage",
+        "sha256": "b26f44b8a9ae98c087545c63e76ef4b233dc1391f97869b687f2c0de3b2eb283",
+        "replay": "replaying OakCoverage"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "66d736bbf903b2e38ee7623e56d557bf26eb7e987be0f539e88d300b14920de6",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "OakCoverage.coverage",
+    "statement": "OakCoverage.coverage :\n  MapleCoverage.covered.length = 3823 ∧\n    MapleCoverage.covered.Nodup ∧\n      OakUnion.large.length = 1574 ∧\n        OakUnion.large.Nodup ∧\n          (∀ P ∈ MapleCoverage.covered,\n              ∀ (H : BaseCut.Matrix 13), RangeTree.Peak H 8 36 54 → PrefixTree.slice H 11 = P → TwoTrees.Row13 H) ∧\n            ∀ P ∈ OakUnion.large, ¬∃ H, RangeTree.Peak H 7 36 56 ∧ PrefixTree.slice H 11 = P",
+    "statement_sha256": "916e63925b0d8d8e73441797ea44324bbc180cacfc6fb20da25f7c2387810858",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 412.641,
+  "indexed": true,
+  "library_id": 1384,
+  "reviewed_source_bytes": 793,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

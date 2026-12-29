@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Oak22",
+        "sha256": "e7c103090f7af17b27599bdfccf1e1ab96f303dcab6cbfcfe96556fbe5344188",
+        "replay": "replaying Oak22"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "f6a3b9db2c0f77e153599c4d005518811f4486d46762df70cbb45b4900ca4552",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Oak22.remaining",
+    "statement": "Oak22.remaining (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (right : BranchCut.Graph 14 → Option Core14.Row)\n  (small : Outside.Ready MapleCoverage.covered 0 8 36 54 11 s Finish64.hit)\n  (large : Outside.Ready OakUnion.large 0 7 36 56 11 t (TwoBooleans.packed14 right)) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "02a344cec6db22ccd0e10a1bb96bf28a83db6350a97d2201658fdb26dfe74465",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 436.212,
+  "indexed": true,
+  "library_id": 1386,
+  "reviewed_source_bytes": 2582,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
