@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "ShiftWindow",
+        "sha256": "99e3ea4c3badc9ab8608439b70c5c9b37fa893b5f2e12c93c5a1b31e5281f7c0",
+        "replay": "replaying ShiftWindow"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "5f44998613a3c5823bb84cc177881d9ea12c946d2a0ac1c394864a563f3a95fa",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "ShiftWindow.locality",
+    "statement": "ShiftWindow.locality (a b u d : ℤ) (S F : Finset ℤ) (hd : 0 < d) (lo : a ≤ u) (hi : u ≤ b) (low : ∀ i ∈ S, a ≤ i)\n  (hu : u ∉ S) (hv : u + d ∉ S)\n  (opt :\n    ∀ (x : ℤ) (T : Finset ℤ),\n      a ≤ x →\n        x ≤ b →\n          x ∉ F →\n            x + d ∉ F →\n              T ⊆ insert u (insert (u + d) S) →\n                T.card = S.card →\n                  x ∉ T → x + d ∉ T → (x + ∑ i ∈ T, i ≤ u + ∑ i ∈ S, i → x ≤ u) ∧ u + ∑ i ∈ S, i ≤ x + ∑ i ∈ T, i) :\n  min (a + ↑S.card) b - 2 * ↑F.card ≤ u ∧ u ≤ min (a + ↑S.card + 2 * ↑F.card) b",
+    "statement_sha256": "ffbbd5fd39714b330683f7addaeb42a158e38edea5e7cc81693ef7d33b61e9c1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "dabb3c72c1c5175801a1299c092218688a71635ad872c7a2ce02f0239a5fb93e"
+  },
+  "seconds": 16.234,
+  "indexed": true,
+  "library_id": 1701,
+  "reviewed_source_bytes": 5358,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
