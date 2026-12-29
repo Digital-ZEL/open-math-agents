@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "EvenCore",
+        "sha256": "9596272b18f8c543ee30fc2f917230648bd0570241b573476603308c6c6a8900",
+        "replay": "replaying EvenCore"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "89c16f08396ade4bcdf3e0e9093c8a4adc8dad8fefe2b2ade21b8ecc48289a4a",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Half.smallCore",
+    "statement": "NumberCube.Half.smallCore (q : ℕ) (lower : 2 ≤ q) (upper : q ≤ 12) (t : ℤ) (lo : 1 - 6 * ↑q ≤ t) (hi : t ≤ 6)\n  (nz : t ≠ 0) : NumberCube.Half.Covers q t",
+    "statement_sha256": "cd03c7d21ca33b6ee28ae4a23c85ab71b16737237fc3ff438e2fc6c71a417073",
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "b7520802592ce0e5ad9e3eb5893ec5b69a99e1f82f1aa67152712d6c36dda35a"
+  },
+  "seconds": 132.511,
+  "indexed": true,
+  "library_id": 1371,
+  "reviewed_source_bytes": 106720,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

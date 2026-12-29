@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "EvenCount",
+        "sha256": "76ff049111ebfe3477f9b5c55e01badcfb538587bdff04fa05bbe0e9728a3ac9",
+        "replay": "replaying EvenCount"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "03594f30004da5937f1fc8c9c45bf1a5da6ba9c1d02aed3507c15e514b035657",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Half.manyStarts",
+    "statement": "NumberCube.Half.manyStarts (k d : ℕ) (hk : 3 ≤ k) (big : 6 * NumberCube.Half.first 1 d ≤ k * k) :\n  ∃ S, S.card = 3 * (k * 2) ^ 2 + 42 + 24 * d ∧ ∀ a ∈ S, IsLeast (NumberCube.fixedSupport (k * 2) a) (6 * k ^ 2)",
+    "statement_sha256": "58debfbf47e88d13537b18849b26251d98231cd48a39cc3ce9c0ba56ae3ab9fe",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "64dccf8621f1940e587c25282a67a142ec48973213d6d6b4e540a67932d1ffd0"
+  },
+  "seconds": 9.025,
+  "indexed": true,
+  "library_id": 1375,
+  "reviewed_source_bytes": 4372,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

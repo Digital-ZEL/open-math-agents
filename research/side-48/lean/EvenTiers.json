@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "EvenTiers",
+      "sha256": "4e53d9bbb3ef0e3afa166e86b82e891a7de2b77f1bb7f2b5237b319a2e580e68"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaledTiers",
+  "statement_sha256": "db7d845ea694a5b608d563a568b24cdfa2ec4287ba3886880990f32e65ebb859"
+}

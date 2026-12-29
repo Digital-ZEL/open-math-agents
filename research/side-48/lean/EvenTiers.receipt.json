@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "EvenTiers",
+        "sha256": "4e53d9bbb3ef0e3afa166e86b82e891a7de2b77f1bb7f2b5237b319a2e580e68",
+        "replay": "replaying EvenTiers"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "834d313a722c03e56d54cf8e1e1a12d6bf766ea9f1deb6a1727273711a7a20b6",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Half.scaledTiers",
+    "statement": "NumberCube.Half.scaledTiers (k q h m d : ℕ) (a t : ℤ) (hm : 3 ≤ m) (size : k * k = q * (2 * h + 1))\n  (lo : NumberCube.Half.first m d ≤ q) (hi : q < NumberCube.Half.first m d + 5 ^ (d + 1)) (l : 3 * ↑m - 2 ≤ t)\n  (u : t ≤ 3 * ↑m) (start : NumberCube.endStart (k * 2) a = (2 * ↑h + 1) * t - ↑h) :\n  IsLeast (NumberCube.fixedSupport (k * 2) a) (6 * k ^ 2)",
+    "statement_sha256": "db7d845ea694a5b608d563a568b24cdfa2ec4287ba3886880990f32e65ebb859",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "cb704cc29fc936bc48834d29b754a578b389cb42a81d4a486545e9d4fe3d12ce"
+  },
+  "seconds": 7.948,
+  "indexed": true,
+  "library_id": 1373,
+  "reviewed_source_bytes": 3374,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
