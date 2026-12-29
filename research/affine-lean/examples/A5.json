@@ -1,0 +1,63 @@
+{
+  "parameters": 2,
+  "left": [
+    {
+      "first": [
+        -5,
+        2,
+        -7
+      ],
+      "count": [
+        1,
+        0,
+        2
+      ],
+      "step": -1,
+      "multiplicity": 1
+    },
+    {
+      "first": [
+        19,
+        -31,
+        4
+      ],
+      "count": [
+        2,
+        1,
+        1
+      ],
+      "step": 3,
+      "multiplicity": 1
+    }
+  ],
+  "right": [
+    {
+      "first": [
+        19,
+        -31,
+        4
+      ],
+      "count": [
+        2,
+        1,
+        1
+      ],
+      "step": 3,
+      "multiplicity": 1
+    },
+    {
+      "first": [
+        -5,
+        2,
+        -7
+      ],
+      "count": [
+        1,
+        0,
+        2
+      ],
+      "step": -1,
+      "multiplicity": 1
+    }
+  ]
+}
