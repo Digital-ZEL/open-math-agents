@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "HalfThirteen",
+        "sha256": "d6345808b6975c16fb5e7b30fd8a7811a41ced66400ca5693a4e58896ff4c3d3",
+        "replay": "replaying HalfThirteen"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "366728c0f5de4d2e27627f6739dd82331c2806f3e1ca9f7243ca1bc47bad2f24",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Half.scaled_minimum13",
+    "statement": "NumberCube.Half.scaled_minimum13 (k q h : ℕ) (a T : ℤ) (hq : 5 ≤ q) (size : k * k = q * (2 * h + 1))\n  (lo : 3 * ↑q - 12 ≤ T) (hi : T ≤ 3 * ↑q) (start : NumberCube.endStart (k * 2) a = (2 * ↑h + 1) * T - ↑h) :\n  IsLeast (NumberCube.fixedSupport (k * 2) a) (6 * k ^ 2)",
+    "statement_sha256": "6dea7dbb74c87c991d06e1a20031e9abc37fec86f884a239ca178c5d589f1151",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "72eceb6ec2848c4f66384035dd7d7c3b8890a86ea41e1974c6b6f85c03a0c923"
+  },
+  "seconds": 13.91,
+  "indexed": true,
+  "library_id": 1143,
+  "reviewed_source_bytes": 25747,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

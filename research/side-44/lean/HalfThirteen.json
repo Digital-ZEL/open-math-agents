@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "HalfThirteen",
+      "sha256": "d6345808b6975c16fb5e7b30fd8a7811a41ced66400ca5693a4e58896ff4c3d3"
+    }
+  ],
+  "theorem": "NumberCube.Half.scaled_minimum13",
+  "statement_sha256": "6dea7dbb74c87c991d06e1a20031e9abc37fec86f884a239ca178c5d589f1151"
+}
