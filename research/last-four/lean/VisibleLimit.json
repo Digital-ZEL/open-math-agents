@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "VisibleLimit",
+      "sha256": "59b785f4690c269efd1aebdb5be6ffa152d8a8aa9933f29010aa5f70b9b60041"
+    }
+  ],
+  "theorem": "NumberCube.VisibleLimit.cutoff",
+  "statement_sha256": "48006f41fa22d03e3147dfdde977d9465c29d527a9b099424b59ad9c403b1374"
+}

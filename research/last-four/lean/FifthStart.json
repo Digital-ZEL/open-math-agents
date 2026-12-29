@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "FifthStart",
+      "sha256": "ae8fb9575995af89b128c1359d3099b77c050cba6d786c0f6fa950f41cc3466d"
+    }
+  ],
+  "theorem": "NumberCube.FifthStart.sharp",
+  "statement_sha256": "0bfa24701d45d318d8b5a82c4bca2591a8188f76244b992ea8c01cc4a90b3331"
+}

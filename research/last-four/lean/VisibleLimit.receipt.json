@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "VisibleLimit",
+        "sha256": "59b785f4690c269efd1aebdb5be6ffa152d8a8aa9933f29010aa5f70b9b60041",
+        "replay": "replaying VisibleLimit"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "826c684ec68c3b2fa507864263c35f4018cd07f89c19c077c5bb8b90d29f54cd",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.VisibleLimit.cutoff",
+    "statement": "NumberCube.VisibleLimit.cutoff :\n  (∀ (n q : ℕ) (a : ℤ) (C : NumberCube.Free.Array3 ℤ n),\n      3 * n ^ 2 = 2 * q + 9 →\n        NumberCube.Free.Distinct C →\n          Finset.image (NumberCube.Free.line C) Finset.univ = Finset.Icc a (a + 3 * ↑n ^ 2 - 1) →\n            NumberCube.Free.support C = q + 5 →\n              NumberCube.OddEdge.seen (NumberCube.OddEdge.supp C) = NumberCube.OddEdge.supp C → 2 * a ≤ ↑q + 2) ∧\n    NumberCube.Free.Distinct NumberCube.VisibleLimit.exampleFive ∧\n      Finset.image (NumberCube.Free.line NumberCube.VisibleLimit.exampleFive) Finset.univ = Finset.Icc 17 91 ∧\n        NumberCube.Free.support NumberCube.VisibleLimit.exampleFive = 38 ∧\n          NumberCube.OddEdge.seen (NumberCube.OddEdge.supp NumberCube.VisibleLimit.exampleFive) =\n              NumberCube.OddEdge.supp NumberCube.VisibleLimit.exampleFive ∧\n            IsLeast (NumberCube.fixedSupport 5 17) 38",
+    "statement_sha256": "48006f41fa22d03e3147dfdde977d9465c29d527a9b099424b59ad9c403b1374",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "d0514ba5a833709b3b336a379c3593d24ee86c5155d5b06b08c4d211179ddc2d"
+  },
+  "seconds": 11.578,
+  "indexed": true,
+  "library_id": 1612,
+  "reviewed_source_bytes": 2404,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
