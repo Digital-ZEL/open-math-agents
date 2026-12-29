@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ZeroIntervals",
+      "sha256": "136180bad2fffb7346ec2998b453c9025b1b0629f30c453681fee526d384c373"
+    }
+  ],
+  "theorem": "NumberCube.zeroIntervals",
+  "statement_sha256": "3ccdf6ea49b645e59bca4fa3588342ad38594dd5345ad19a020a705d8a373da8"
+}

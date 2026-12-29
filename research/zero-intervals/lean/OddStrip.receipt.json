@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "OddStrip",
+        "sha256": "3a4356c5f94f407fb47b6b57c2694a9723356d41c937556ec69e06374bff05d7",
+        "replay": "replaying OddStrip"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "a32fb71e884333f982a3d096f5f1f98aae86dcf7250528e22058eac4fe917b45",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.SignedCore.stripRange",
+    "statement": "NumberCube.SignedCore.stripRange (j q m p : ℕ) (strip : NumberCube.SignedCore.Strip m p)\n  (core : NumberCube.SignedCore.Labeled j q (m - 12 * p)) : NumberCube.SignedCore.Labeled j (q + p) m",
+    "statement_sha256": "d0d4ad7efb2612f6a330eeda8fd25e13105d08c2e337fb2b3ddcb6f9963a2924",
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "f2a74ad8b43e0e31f722f9942d80e848e2b0fd1a1ddc50e73483c76b4cb4431e"
+  },
+  "seconds": 9.758,
+  "indexed": true,
+  "library_id": 1402,
+  "reviewed_source_bytes": 10494,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

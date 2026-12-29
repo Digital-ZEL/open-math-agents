@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "OddMiddle",
+      "sha256": "37a7b3e0fb4dd6de29071e86540b85cb8466de411f1ec93d8314285cbcd212ee"
+    }
+  ],
+  "theorem": "NumberCube.SignedCore.oddMiddle",
+  "statement_sha256": "8d4fba62dd5689c8ec45ecc0564b696e5402a93996d70bd51cf15cef91e1926e"
+}

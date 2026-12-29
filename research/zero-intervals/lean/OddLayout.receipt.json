@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "OddLayout",
+        "sha256": "e1d217d34717dd6ae4346f25613d533c3741b110c6e0298ff93784c8b65dbcf7",
+        "replay": "replaying OddLayout"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "d3c65ffc05127b4947ab2995612602454b3c31a47868eedd34e9350e670c956a",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Geometry.Middle.place",
+    "statement": "NumberCube.Geometry.Middle.place (r b : ℕ) (hr : 3 ≤ r) (hl : 3 ≤ b) (hu : b ≤ 9)\n  (hw : ∃ D p h, NumberCube.Joining.Works r (b + 2) D p h) :\n  ∃ v,\n    NumberCube.Geometry.IsRing v (NumberCube.Geometry.Middle.nextCell r b (NumberCube.Geometry.boxes r b)) ∧\n      ∃ d a c,\n        ∀ (i : NumberCube.Geometry.Marks r b (NumberCube.Geometry.boxes r b)), NumberCube.Geometry.pr d (v i) ≠ (a, c)",
+    "statement_sha256": "3456fa30e4ebc1c870186507ad366ee83ab78fd132d18e2c9263e8958e92b124",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "c040644b628d646444c0dfec796d5cfa49aaa56683ff12d515d0ab34803dc8c9"
+  },
+  "seconds": 20.529,
+  "indexed": true,
+  "library_id": 1395,
+  "reviewed_source_bytes": 44054,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

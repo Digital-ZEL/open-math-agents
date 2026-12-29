@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "OddPatterns",
+      "sha256": "d5f3c36a70f484722b681725d77c2a2fc02c9f613960e4122e77f27e3b2460c9"
+    }
+  ],
+  "theorem": "NumberCube.SignedCore.smallCases",
+  "statement_sha256": "c3ee856ca2dacafc079275eb2deeff39861ba994996398a3a8f195b1893b8156"
+}

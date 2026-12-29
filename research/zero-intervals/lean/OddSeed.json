@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "OddSeed",
+      "sha256": "f17574d63f906d14fac5d29d516c72698d478606862cf23beec74b4e2ee63154"
+    }
+  ],
+  "theorem": "NumberCube.SignedCore.seedComplete",
+  "statement_sha256": "2da87d04c0798fe2186ea12484f9bd0173c75d4066bed8bda2adb6f6ad1a764a"
+}

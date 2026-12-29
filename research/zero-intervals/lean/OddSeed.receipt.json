@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "OddSeed",
+        "sha256": "f17574d63f906d14fac5d29d516c72698d478606862cf23beec74b4e2ee63154",
+        "replay": "replaying OddSeed"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "8c22d0d3e7ab4410d282458c9813e9c18a254f60989a9ac8ab685d7c72e919ad",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.SignedCore.seedComplete",
+    "statement": "NumberCube.SignedCore.seedComplete (j m U V ptr : ℕ) (p : NumberCube.OddLabels.Pattern) (B : m ≤ 74 + 24 * j)\n  (g : NumberCube.SignedCore.Good p (74 + 24 * j - m))\n  (cert : NumberCube.Sparse.allBelow 8 (75 + 24 * j) (NumberCube.SignedCore.trial j m U V ptr p) = true) (q : ℕ) :\n  NumberCube.SignedCore.Labeled j q m",
+    "statement_sha256": "2da87d04c0798fe2186ea12484f9bd0173c75d4066bed8bda2adb6f6ad1a764a",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "0ac2b8f9cce0cbe3b47b136d6596e126b07a9148569dc71861aa88478459d75b"
+  },
+  "seconds": 71.933,
+  "indexed": true,
+  "library_id": 1401,
+  "reviewed_source_bytes": 9717,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

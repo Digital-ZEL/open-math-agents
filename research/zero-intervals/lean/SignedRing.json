@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "SignedRing",
+      "sha256": "0b2de52e2bdc341752ffec1691531d24f99e6c7c6c872709045c384be0f0ac0d"
+    }
+  ],
+  "theorem": "NumberCube.SignedCore.signedRing",
+  "statement_sha256": "37b82a7f4b42e937d50c678cf4831662b88a4105292500bf323c12a7b74919a0"
+}

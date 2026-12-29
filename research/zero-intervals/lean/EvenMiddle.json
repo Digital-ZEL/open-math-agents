@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "EvenMiddle",
+      "sha256": "6ea241738cce0e7dd1cc1803948f4c39f5fe51ca548ec9d35b5e037f8b7695ff"
+    }
+  ],
+  "theorem": "NumberCube.Half.evenMiddle",
+  "statement_sha256": "2c7df3f22dbc348cf29f3b0c72d1edddba2e0bd217d76c785b583d88a103ef59"
+}
