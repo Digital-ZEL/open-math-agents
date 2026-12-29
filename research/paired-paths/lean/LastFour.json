@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "LastFour",
+      "sha256": "4d26ed14a6882abe300ea76f436f64b7e27f5d4d45c32869a7730a84d070f48f"
+    }
+  ],
+  "theorem": "NumberCube.LastFour.rigidity",
+  "statement_sha256": "8bfea0e697c91213b6076199b77c427f2b59836ea8b0f0876ec7b1f45710c5a5"
+}
