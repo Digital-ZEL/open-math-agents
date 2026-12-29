@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "DeltaCut",
+      "sha256": "bbe3e3a043627e3415094751abedc41445b997c5149c7265fd6da489ca380085"
+    }
+  ],
+  "theorem": "DeltaCut.bound",
+  "statement_sha256": "c41f30923076587944c0dd788e44867ee01b437d4606bb500f9b85b51529b2d6"
+}

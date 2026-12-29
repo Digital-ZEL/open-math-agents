@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "DeltaRoots",
+        "sha256": "04be541d9eae8090b50a38a2c74f4e30e8bcf6c5d6ff2c33f567e387ba1881eb",
+        "replay": "replaying DeltaRoots"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "57a9fcc35a48e3a1ff01330152d8f5ecaa59dfeca6e628bc5c629acfc47afd66",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "DeltaRoots.sound",
+    "statement": "DeltaRoots.sound (H : BaseCut.Matrix 13) (peak : RangeTree.Peak H 8 36 54) (v : ℕ) (h : v ∈ DeltaRoots.roots)\n  (he : PrefixTree.slice H 11 = LiveBranch.unpack v) : LiveBranch.Valid H",
+    "statement_sha256": "da1ff7a36498472390810e65f56a7de44a4d60277d08a8ee07c13034f1776864",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 53.72,
+  "indexed": true,
+  "library_id": 1157,
+  "reviewed_source_bytes": 542,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

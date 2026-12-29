@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Delta22",
+        "sha256": "c693b5fff217cdc24ed4344dc73ce8f61aae0da65569940428e65f5d9e4280af",
+        "replay": "replaying Delta22"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "651f9dbdfc101379151c61e86ea670b5138f964b9237b0682f299bc4b99c38f4",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Delta22.remaining",
+    "statement": "Delta22.remaining (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (right : BranchCut.Graph 14 → Option Core14.Row)\n  (small : Outside.Ready Delta22.covered 0 8 36 54 11 s Finish64.hit)\n  (large : Outside.Ready AllRows.large 0 7 36 56 11 t (TwoBooleans.packed14 right)) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "236311d4475284e57e0b4e2e5ea29b006f02dd9329503beee251bfaa161111f7",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 276.691,
+  "indexed": true,
+  "library_id": 1185,
+  "reviewed_source_bytes": 2223,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

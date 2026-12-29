@@ -1,0 +1,36 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "DeltaCut",
+        "sha256": "bbe3e3a043627e3415094751abedc41445b997c5149c7265fd6da489ca380085",
+        "replay": "replaying DeltaCut"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "441944d1804737af6adeb974e19291aa70a4af22a647ea5ae4c7afafbdc56273",
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "DeltaCut.bound",
+    "statement": "DeltaCut.bound {V α : Type} [LinearOrder V] (G : SimpleGraph V) (T : Finset V) (N : Finset α) (A : α → Finset V)\n  (n : N.card = 8) (fr : ∀ i ∈ N, A i ⊆ T ∧ GraphCost.Free G (A i)) (e : Core13.I ≃ ↑↑T) (H : BaseCut.Matrix 13)\n  (eq : ∀ (x y : Core13.I), G.Adj ↑(e x) ↑(e y) ↔ H x y) (peak : RangeTree.Peak H 8 36 54) (v : ℕ)\n  (h : v ∈ DeltaRoots.roots) (he : PrefixTree.slice H 11 = LiveBranch.unpack v) :\n  ∃ S ⊆ T, GraphCost.loss G T S + ∑ i ∈ N, GraphCost.fee (A i) S ≤ 17",
+    "statement_sha256": "c41f30923076587944c0dd788e44867ee01b437d4606bb500f9b85b51529b2d6",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 130.768,
+  "indexed": true,
+  "library_id": 1184,
+  "reviewed_source_bytes": 775,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Delta22",
+      "sha256": "c693b5fff217cdc24ed4344dc73ce8f61aae0da65569940428e65f5d9e4280af"
+    }
+  ],
+  "theorem": "Delta22.remaining",
+  "statement_sha256": "236311d4475284e57e0b4e2e5ea29b006f02dd9329503beee251bfaa161111f7"
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "DeltaRoots",
+      "sha256": "04be541d9eae8090b50a38a2c74f4e30e8bcf6c5d6ff2c33f567e387ba1881eb"
+    }
+  ],
+  "theorem": "DeltaRoots.sound",
+  "statement_sha256": "da1ff7a36498472390810e65f56a7de44a4d60277d08a8ee07c13034f1776864"
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "DeltaCount",
+      "sha256": "9697d80d9f15b887e90a17090f40405fb419f0017315c5a6ba18a8b620bd7af7"
+    }
+  ],
+  "theorem": "DeltaCount.verified",
+  "statement_sha256": "f06b06a538722ae973e35d5aed89f8e690197828f57300c70433e03d788065dc"
+}
