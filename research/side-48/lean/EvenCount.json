@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "EvenCount",
+      "sha256": "76ff049111ebfe3477f9b5c55e01badcfb538587bdff04fa05bbe0e9728a3ac9"
+    }
+  ],
+  "theorem": "NumberCube.Half.manyStarts",
+  "statement_sha256": "58debfbf47e88d13537b18849b26251d98231cd48a39cc3ce9c0ba56ae3ab9fe"
+}

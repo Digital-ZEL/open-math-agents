@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "EvenCore",
+      "sha256": "9596272b18f8c543ee30fc2f917230648bd0570241b573476603308c6c6a8900"
+    }
+  ],
+  "theorem": "NumberCube.Half.smallCore",
+  "statement_sha256": "cd03c7d21ca33b6ee28ae4a23c85ab71b16737237fc3ff438e2fc6c71a417073"
+}
