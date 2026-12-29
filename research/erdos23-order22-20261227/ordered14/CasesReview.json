@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "OrderedCases",
+        "sha256": "6e8dc0167d2ebc9f3a2a9909d0fa20f642024ad8c232992d9f16c0fa872125af",
+        "replay": "replaying OrderedCases"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "e00054fa98831783ead7b2d78f725380ae5483edd7cfe23869e76a0d6640e85e",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "OrderedCases.exclusions",
+    "statement": "OrderedCases.exclusions :\n  OrderedCases.listBound.length = 58 ∧\n    OrderedCases.listMeet.length = 115 ∧\n      OrderedCases.corners.length = 3 ∧\n        OrderedCases.selected.length = 176 ∧\n          OrderedCases.selected.Nodup ∧\n            ∀ E ∈ OrderedCases.selected, ¬∃ H, RangeTree.Peak H 7 36 56 ∧ PrefixTree.slice H 12 = E",
+    "statement_sha256": "78d835f505ff2e5e5fbef80732c231a2aed9393f8c05c892d6bf707a24d863eb",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 39.42,
+  "indexed": true,
+  "library_id": 1607,
+  "reviewed_source_bytes": 5087,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

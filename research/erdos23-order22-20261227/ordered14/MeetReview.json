@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "OrderedMeet",
+        "sha256": "d8eff066bcfdfe0bd3a7ccfd6820321a452f17b8c8bf67a8ce3d83ff641a7561",
+        "replay": "replaying OrderedMeet"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "b1f2f4e4bbc1d11e1e35fd097229052f9d8aca757423ceac1eeedb95d43a89b8",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "OrderedMeet.exclude",
+    "statement": "OrderedMeet.exclude {n a lo hi : ℕ} (z : Fin n) (hz : ↑z = 0) (k : ℕ) (E : PrefixTree.Edges n)\n  (pass : OrderedMeet.reject z a lo k E = true) : ¬∃ H, RangeTree.Peak H a lo hi ∧ PrefixTree.slice H k = E",
+    "statement_sha256": "798c550c87f99f5a0807d018614e7097e3e298dfc9ff77d4a23b369356a2bb76",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 205.791,
+  "indexed": true,
+  "library_id": 1586,
+  "reviewed_source_bytes": 5927,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

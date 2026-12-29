@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "OrderedMeet",
+      "sha256": "d8eff066bcfdfe0bd3a7ccfd6820321a452f17b8c8bf67a8ce3d83ff641a7561"
+    }
+  ],
+  "theorem": "OrderedMeet.exclude",
+  "statement_sha256": "798c550c87f99f5a0807d018614e7097e3e298dfc9ff77d4a23b369356a2bb76"
+}

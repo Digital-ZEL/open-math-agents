@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "OrderedBound",
+      "sha256": "a984229f6f93f928236a26731547e05bc04b9b2f505d137b2bccb50a96d1d654"
+    }
+  ],
+  "theorem": "OrderedBound.exclude",
+  "statement_sha256": "062e4b6fa21d2e5ae327f0485ddebe269f1f6bfa4d6679b94b9c6082aee078b9"
+}

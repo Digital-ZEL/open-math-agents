@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "OrderedCases",
+      "sha256": "6e8dc0167d2ebc9f3a2a9909d0fa20f642024ad8c232992d9f16c0fa872125af"
+    }
+  ],
+  "theorem": "OrderedCases.exclusions",
+  "statement_sha256": "78d835f505ff2e5e5fbef80732c231a2aed9393f8c05c892d6bf707a24d863eb"
+}
