@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "SingleWeight",
+        "sha256": "dd0e1f0685682fbc9c88b6fb68212b99462e6577d4686b06642c79dff35646d7",
+        "replay": "replaying SingleWeight"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "8d12700cf6a224ec279bca1b97349093f8f1bc46faa3a0809e8f4d32cc531c35",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.SingleWeight.bounds",
+    "statement": "NumberCube.SingleWeight.bounds (n q : ℕ) (a e z : ℤ) (C : NumberCube.Free.Array3 ℤ n) (hn : 3 * n ^ 2 = 2 * q + 9)\n  (hq : 4 ≤ q) (he : 1 ≤ e ∧ e ≤ 4) (ha : 2 * a + 2 * e = ↑q + 19) (hz : 3 * z = 27 + e * ↑q)\n  (hi : NumberCube.Free.Distinct C)\n  (hr : Finset.image (NumberCube.Free.line C) Finset.univ = Finset.Icc a (a + 3 * ↑n ^ 2 - 1))\n  (hs : NumberCube.Free.support C = q + 5) (p r : NumberCube.OddEdge.Point n)\n  (hp : p ∈ NumberCube.OddEdge.supp C \\ NumberCube.OddEdge.seen (NumberCube.OddEdge.supp C))\n  (hr' : r ∈ NumberCube.OddEdge.supp C \\ NumberCube.OddEdge.seen (NumberCube.OddEdge.supp C)) (ne : p ≠ r) :\n  -z ≤ 2 * NumberCube.OddEdge.w C p ∧\n    NumberCube.OddEdge.w C p ≤ z - 3 ∧ (NumberCube.OddEdge.w C p = z - 3 → NumberCube.OddEdge.w C r = 3)",
+    "statement_sha256": "6e9f5f000cf6fbbb2b63784609a51d039b82ac6352041aecdc41d3ebef307509",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "23075af29f1f766979416759e81a0e194ad80b9e4ff9740cb272529425639e20"
+  },
+  "seconds": 10.366,
+  "indexed": true,
+  "library_id": 1651,
+  "reviewed_source_bytes": 9142,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

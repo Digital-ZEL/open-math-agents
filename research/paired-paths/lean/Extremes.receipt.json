@@ -1,0 +1,38 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Extremes",
+        "sha256": "17ca3f03de2fd49bf21f32c3e2a9f8055eb3cafd3f96902948dd012aafd7ab9e",
+        "replay": "replaying Extremes"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "934595c5f28748776fb210a235431481af9042d196bd4c668174dd93071b6a05",
+    "command_timeout_seconds": 900,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "NumberCube.Extremes.sharp",
+    "statement": "NumberCube.Extremes.sharp :\n  NumberCube.Extremes.Attains NumberCube.Extremes.low25 25 (-10) (0, 0, 0) ∧\n    NumberCube.Extremes.Attains NumberCube.Extremes.high25 25 17 (1, 1, 1) ∧\n      NumberCube.Extremes.Attains NumberCube.Extremes.low24 24 (-15) (0, 0, 0) ∧\n        NumberCube.Extremes.Attains NumberCube.Extremes.high24 24 28 (1, 1, 1) ∧\n          NumberCube.Extremes.Attains NumberCube.Extremes.low23 23 (-21) (0, 0, 0) ∧\n            NumberCube.Extremes.Attains NumberCube.Extremes.high23 23 39 (1, 1, 1) ∧\n              NumberCube.Extremes.Attains NumberCube.Extremes.low22 22 (-26) (0, 0, 0) ∧\n                NumberCube.Extremes.Attains NumberCube.Extremes.high22 22 50 (1, 1, 1)",
+    "statement_sha256": "a3ca33c758568405cc6578cdfa5d85739f4c82fbe60ce29e90ef2c69ba322205",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "olean_sha256": "63d9f5577fe77f8b633723608aa7b91bcd2b44ce0a2c684b208f27edb48cb3c5"
+  },
+  "seconds": 43.937,
+  "indexed": true,
+  "library_id": 1652,
+  "reviewed_source_bytes": 3978,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}
