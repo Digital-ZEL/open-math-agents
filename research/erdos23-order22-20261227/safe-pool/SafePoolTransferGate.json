@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "SafePoolTransfer",
+      "sha256": "6a68acbc5052eaa797b34c47aef6829d9a96b90b7ed2e883717e02b15cf7ba14"
+    }
+  ],
+  "theorem": "SafePool.checked",
+  "statement_sha256": "fd53fd99ff346baacddb5f10ddb0d81dd296c150f8f3d23c5105c2bf7c7ec51d"
+}
