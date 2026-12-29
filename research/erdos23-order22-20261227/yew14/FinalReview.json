@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "Yew22",
+        "sha256": "e61c7a54685132227386fe7ab607b991b1bde271b721b92982c98a52ae68615b",
+        "replay": "replaying Yew22"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "2e35f83c61ce5646c79fa07e85272d88d8d241a23f6278334138a05401bcc58d",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "Yew22.remaining",
+    "statement": "Yew22.remaining (s : Adaptive.Hints 13) (t : Adaptive.Hints 14) (right : BranchCut.Graph 14 → Option Core14.Row)\n  (small : Refined.Ready LarchCoverage.covered 0 8 36 54 11 s Finish64.hit)\n  (large : Refined.Ready YewUnion.large 0 7 36 56 11 t (TwoBooleans.packed14 right)) :\n  OMA.R_Erdos23_erdos_23_variants_n5_R2_H2_R1_H1_R2_H2_R1.H1",
+    "statement_sha256": "1a5a0e63d73588ec1249e0b509fa8ce6765a9112fb5c2ff87371efa95b6a208b",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 345.848,
+  "indexed": true,
+  "library_id": 1510,
+  "reviewed_source_bytes": 2639,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "LarchUnion",
+      "sha256": "c16d8f2cea40d36af25337d781a29c1ad3169d38fa27522e05abc97d8059fddc"
+    }
+  ],
+  "theorem": "LarchUnion.exclusions",
+  "statement_sha256": "9567d6de540891d1627d65f82e46ec8aa75b0c673bec2e6c1226f69430787c79"
+}

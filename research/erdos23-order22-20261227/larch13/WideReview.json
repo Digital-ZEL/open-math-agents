@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "LarchUnion",
+        "sha256": "c16d8f2cea40d36af25337d781a29c1ad3169d38fa27522e05abc97d8059fddc",
+        "replay": "replaying LarchUnion"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "2d3a1c3938846fe5b7062e3def950adf85b7adae97e9b242eefd113f71b4cdc5",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "LarchUnion.exclusions",
+    "statement": "LarchUnion.exclusions :\n  LarchMasks.masks.length = 96 ∧\n    LarchUnion.excluded.length = 4127 ∧\n      LarchUnion.excluded.Nodup ∧ ∀ P ∈ LarchUnion.excluded, ¬∃ H, RangeTree.Peak H 8 36 54 ∧ PrefixTree.slice H 11 = P",
+    "statement_sha256": "9567d6de540891d1627d65f82e46ec8aa75b0c673bec2e6c1226f69430787c79",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 254.225,
+  "indexed": true,
+  "library_id": 1499,
+  "reviewed_source_bytes": 7781,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

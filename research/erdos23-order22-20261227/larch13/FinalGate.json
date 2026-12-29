@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Larch22",
+      "sha256": "5deeef559814af433f6e43ddbc6e681b2ac137fb422d0226e10d5f859990b09f"
+    }
+  ],
+  "theorem": "Larch22.remaining",
+  "statement_sha256": "b40f255b77141d948c79f274734a1f9f4eeeffd985252711287074c3219eb2ab"
+}

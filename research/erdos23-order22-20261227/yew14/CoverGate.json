@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "YewCoverage",
+      "sha256": "b3cba59f15a127e8cf42213ed3ccca19c9890baef4fdf69e988778b18f00fe59"
+    }
+  ],
+  "theorem": "YewCoverage.coverage",
+  "statement_sha256": "55cd1d985bac12adafc2f8d0d5ea8a4ece65ef70eaf98e43ab2672e2dfab5b64"
+}

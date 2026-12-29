@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "LarchCoverage",
+      "sha256": "2349d4116035ac079c0f94f0f111577251e1fbbc470a79137fd75215373f9fad"
+    }
+  ],
+  "theorem": "LarchCoverage.coverage",
+  "statement_sha256": "86eaec5d79587ebbc500980074e688dd4c5dfa1baf1b8f5636f7ce59ce911db4"
+}

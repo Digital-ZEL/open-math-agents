@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "LarchCoverage",
+        "sha256": "2349d4116035ac079c0f94f0f111577251e1fbbc470a79137fd75215373f9fad",
+        "replay": "replaying LarchCoverage"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "f4ba79fe1e5e920c11c41f29a5a3137e4ff486b2ab0d491937b592e4a85f805d",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "LarchCoverage.coverage",
+    "statement": "LarchCoverage.coverage :\n  LarchCoverage.covered.length = 4191 ∧\n    LarchCoverage.covered.Nodup ∧\n      ∀ P ∈ LarchCoverage.covered,\n        ∀ (H : BaseCut.Matrix 13), RangeTree.Peak H 8 36 54 → PrefixTree.slice H 11 = P → TwoTrees.Row13 H",
+    "statement_sha256": "86eaec5d79587ebbc500980074e688dd4c5dfa1baf1b8f5636f7ce59ce911db4",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 376.691,
+  "indexed": true,
+  "library_id": 1501,
+  "reviewed_source_bytes": 1661,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

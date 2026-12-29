@@ -1,0 +1,37 @@
+{
+  "reviewed_replay": {
+    "verdict": "pass",
+    "modules": [
+      {
+        "name": "YewUnion",
+        "sha256": "7a7ee44d21b12f71c09e73d67fc46dc0bbbadf1abf9fe437cb12a1bc3609d995",
+        "replay": "replaying YewUnion"
+      }
+    ],
+    "scope": "reviewed sources only, relative to local imports",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "manifest_sha256": "74587dc05c7c583a153d92de038737e9a013414792fbe3d544728292a6acad62",
+    "command_timeout_seconds": 720,
+    "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "theorem": "YewUnion.exclusions",
+    "statement": "YewUnion.exclusions :\n  YewMasks.masks.length = 32 ∧\n    YewUnion.large.length = 1680 ∧\n      YewUnion.large.Nodup ∧ ∀ P ∈ YewUnion.large, ¬∃ H, RangeTree.Peak H 7 36 56 ∧ PrefixTree.slice H 11 = P",
+    "statement_sha256": "dcc3cd87691788fa13e9b39585e895e7c67c3dc3c0e508e46b6c6827e8157e26",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": []
+  },
+  "seconds": 262.587,
+  "indexed": true,
+  "library_id": 1498,
+  "reviewed_source_bytes": 3704,
+  "prior_min_bytes": null,
+  "shorter_than_prior": false,
+  "comparison": "Source size only. Recheck definitions and dependencies before reuse."
+}

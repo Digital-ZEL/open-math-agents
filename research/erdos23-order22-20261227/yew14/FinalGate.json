@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Yew22",
+      "sha256": "e61c7a54685132227386fe7ab607b991b1bde271b721b92982c98a52ae68615b"
+    }
+  ],
+  "theorem": "Yew22.remaining",
+  "statement_sha256": "1a5a0e63d73588ec1249e0b509fa8ce6765a9112fb5c2ff87371efa95b6a208b"
+}

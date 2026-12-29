@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "YewUnion",
+      "sha256": "7a7ee44d21b12f71c09e73d67fc46dc0bbbadf1abf9fe437cb12a1bc3609d995"
+    }
+  ],
+  "theorem": "YewUnion.exclusions",
+  "statement_sha256": "dcc3cd87691788fa13e9b39585e895e7c67c3dc3c0e508e46b6c6827e8157e26"
+}
