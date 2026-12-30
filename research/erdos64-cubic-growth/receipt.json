@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Growth",
+      "sha256": "35af8473d5f2972066ba562fbabdbabb15383f15c87690963eaa702f463ab024",
+      "replay": "replaying Growth"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "8c566b93344a03fbce011412a4431a3a246be04dd903fbc6252de9725283e41e",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Growth.certificate",
+  "statement": "Growth.certificate :\n  (∀ (k : Nat), Growth.A k + 101 ≤ 56832 * max 1 (k - 4) ^ 9) ∧\n    (∀ (k i j x y : Nat), i + j ≤ 2 → k / 2 + 2 < x + 2 * i → k / 2 + 2 < y + 2 * j → k < x + y) ∧\n      (∀ (l h p d e delta k : Nat),\n          l = 2 * h + d →\n            l + 3 * e ≤ 2 * p + 6 * d →\n              p ≤ h → delta ≤ 4 * (h - p) + e → k ≤ 2 * delta → k ≤ 20 * d ∧ l + h ≤ 3 * p + 9 * d) ∧\n        (∀ (n d k p : Nat),\n            1 ≤ d → k ≤ 20 * d → n ≤ 3 * p + 9 * d → 2 * p ≤ k * Growth.A k → n ≤ 90000 * (20 * d) ^ 10) ∧\n          ∀ (T W a b c P x y z : Nat),\n            100 ≤ T →\n              W = 6 * T →\n                85 * (4 * T) ≤ 2 * a →\n                  a ≤ b + 4 * (W + 1) + 4 →\n                    4 * b ≤ 3 * c →\n                      c < 2 * P → y < P → 4 * x ≤ 3 * y → z ≤ x + 4 * (W + 1) + 2 → 4 * (W + 1) < P ∧ z ≤ P",
+  "statement_sha256": "70f20e13b0b62b55d84a1323258904bec5bc20244b5fdb323cae790c827a5e5b",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
