@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Star",
+      "sha256": "793daa900a3316b7db3a2ccef0e9600cbb885be74a043d178fd2fd586573de4e"
+    }
+  ],
+  "theorem": "SparseHalf.starHalf",
+  "statement_sha256": "1dda53fbcb8f16c100b53ece7f93c340e6933c05a1d690ad8700afd4ca7910d6"
+}
