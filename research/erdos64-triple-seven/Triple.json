@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Triple",
+      "sha256": "330782169cd999f7672764b221cfcaf0fd9fb9c6b87371a12c9347f3003de26f"
+    }
+  ],
+  "theorem": "Triple.certificate",
+  "statement_sha256": "f50dc8c366a8a0a14fa41ba2ec05f9bfbe4fee82ffdc133d87cde7ff84dbbb40"
+}
