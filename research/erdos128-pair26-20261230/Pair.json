@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Pair",
+      "sha256": "f918754e0c2f616742065e77066c01b94518d538e729c33896228dfbeb395453"
+    }
+  ],
+  "theorem": "SparseHalf.pairHalf",
+  "statement_sha256": "865aad0511ef0b44cb8b3f2c6f58c6ff0570a8ddd9f2a8e0bbcef0a1effbce7b"
+}
