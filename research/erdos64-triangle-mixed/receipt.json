@@ -1,0 +1,25 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Triangle",
+      "sha256": "f6cc5f66fc4d070d42a7558d1c25c1ca6860d50a4d930b0248c08c12a3d5a6fd",
+      "replay": "replaying Triangle"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "538c5ca885d8bcd20d889c84336a7b90705edfab22b6df76e67d8c28f42b0084",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Triangle.certificate",
+  "statement": "Triangle.certificate :\n  Triangle.l0 =\n      [{ bits := 1, phase := 0, mode := 0 }, { bits := 1, phase := 1, mode := 0 }, { bits := 1, phase := 2, mode := 0 },\n        { bits := 1, phase := 3, mode := 0 }, { bits := 1, phase := 4, mode := 0 },\n        { bits := 1, phase := 5, mode := 0 }, { bits := 80784, phase := 0, mode := 2 },\n        { bits := 69136, phase := 0, mode := 2 }, { bits := 40736, phase := 0, mode := 2 },\n        { bits := 31680, phase := 0, mode := 2 }, { bits := 29120, phase := 0, mode := 2 },\n        { bits := 313744, phase := 0, mode := 2 }, { bits := 278032, phase := 0, mode := 2 },\n        { bits := 138272, phase := 0, mode := 2 }, { bits := 81472, phase := 0, mode := 2 },\n        { bits := 63360, phase := 0, mode := 2 }, { bits := 58240, phase := 0, mode := 2 },\n        { bits := 123840, phase := 0, mode := 2 }] ∧\n    Triangle.verify = true ∧ Triangle.l15 = []",
+  "statement_sha256": "d4b22f1b7c12cf03ecc1e8915c5fb7836eaeee43082a1281a2b511cd42215996",
+  "axioms": [
+    "propext"
+  ],
+  "unexpected_axioms": []
+}

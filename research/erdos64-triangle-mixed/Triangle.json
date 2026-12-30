@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Triangle",
+      "sha256": "f6cc5f66fc4d070d42a7558d1c25c1ca6860d50a4d930b0248c08c12a3d5a6fd"
+    }
+  ],
+  "theorem": "Triangle.certificate",
+  "statement_sha256": "d4b22f1b7c12cf03ecc1e8915c5fb7836eaeee43082a1281a2b511cd42215996"
+}
