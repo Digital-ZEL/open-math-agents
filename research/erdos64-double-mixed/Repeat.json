@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Repeat",
+      "sha256": "c9196f3b22163b99d782e486ed255aff25009f8d6b494a6f33bb60be1b535da8"
+    }
+  ],
+  "theorem": "Repeat.certificate",
+  "statement_sha256": "b1bf7d3cf5125eca732189a87832bc9641ec7a55a01cedd54d62dd04b9182a93"
+}

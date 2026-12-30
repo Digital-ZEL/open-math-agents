@@ -1,0 +1,25 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Repeat",
+      "sha256": "c9196f3b22163b99d782e486ed255aff25009f8d6b494a6f33bb60be1b535da8",
+      "replay": "replaying Repeat"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "2a3c098f18d13b6f8057cd1e6a0efd74d4c06526d9e2519e5b5c7a9a05a6ff0d",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Repeat.certificate",
+  "statement": "Repeat.certificate :\n  Repeat.l0 =\n      [{ bits := 1, phase := 0, mode := 0 }, { bits := 1, phase := 1, mode := 0 }, { bits := 1, phase := 2, mode := 0 },\n        { bits := 1, phase := 3, mode := 0 }, { bits := 1, phase := 4, mode := 0 },\n        { bits := 1, phase := 5, mode := 0 }, { bits := 80784, phase := 0, mode := 2 },\n        { bits := 69136, phase := 0, mode := 2 }, { bits := 40736, phase := 0, mode := 2 },\n        { bits := 31680, phase := 0, mode := 2 }, { bits := 29120, phase := 0, mode := 2 },\n        { bits := 313744, phase := 0, mode := 2 }, { bits := 278032, phase := 0, mode := 2 },\n        { bits := 138272, phase := 0, mode := 2 }, { bits := 81472, phase := 0, mode := 2 },\n        { bits := 63360, phase := 0, mode := 2 }, { bits := 58240, phase := 0, mode := 2 },\n        { bits := 123840, phase := 0, mode := 2 }] ∧\n    Repeat.verify = true ∧ Repeat.l15 = []",
+  "statement_sha256": "b1bf7d3cf5125eca732189a87832bc9641ec7a55a01cedd54d62dd04b9182a93",
+  "axioms": [
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
