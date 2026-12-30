@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Concentration",
+      "sha256": "1f523e0a1f1dd8a3292b9f5cc09d4d5e4ed86556aa64de51769c9dbe613e4fc6",
+      "replay": "replaying Concentration"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "4d9e64990888c307752a291071c6ddbefa64ad42dca95e23aeefb14fe48c9a85",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Concentration.certificate",
+  "statement": "Concentration.certificate :\n  (∀ (i u a b : Nat), 2 ≤ i → 2 ≤ u → a ≤ 2 → b ≤ 2 → i + u ≤ a + b → i = 2 ∧ u = 2) ∧\n    (∀ (i b f loss extra : Nat),\n        loss ≤ i * f → extra ≤ f → 2 * ((i + 1) * f) ≤ b → loss + extra ≤ (i + 1) * f ∧ 2 * (loss + extra) ≤ b) ∧\n      (∀ (j h q : Nat), j ≤ 2 * q + h + 2 → 2 * h + 4 ≤ j → j ≤ 4 * q) ∧\n        ∀ (P L w m : Nat), 1 ≤ w → 2 * L + 20 * w = P → 100 * w * w ≤ P → L ≤ m * (2 * w) → 10 * w ≤ m",
+  "statement_sha256": "53739b5996fdefce72cdae53b376bef396eb754776e95579164f7e7c4e730c79",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}

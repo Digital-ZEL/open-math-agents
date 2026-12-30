@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Concentration",
+      "sha256": "1f523e0a1f1dd8a3292b9f5cc09d4d5e4ed86556aa64de51769c9dbe613e4fc6"
+    }
+  ],
+  "theorem": "Concentration.certificate",
+  "statement_sha256": "53739b5996fdefce72cdae53b376bef396eb754776e95579164f7e7c4e730c79"
+}
