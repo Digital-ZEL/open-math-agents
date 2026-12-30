@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Hub",
+      "sha256": "92c9d2f06a032e7e49d481d4277df6c3d09b2d639d3c13e9c90fec533003d6a5",
+      "replay": "replaying Hub"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "3214f48316e0d8182ec33057ab4b6c2fdb21d1f5bc142c028f76f28b87614166",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Hub.certificate",
+  "statement": "Hub.certificate (n p s q d : Nat) (marks : d = p + s) (count : 1 + d + p + 2 * s + q ≤ n)\n  (charge : 2 * p ≤ 2 * s + 2 * q) : 5 * d + 2 ≤ 2 * n ∧ 3 * p + 2 * s + 1 ≤ n",
+  "statement_sha256": "55112c8c2091658818acfb9a64fcc6de465bd088a0578f7363719f4fe532b0f2",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
