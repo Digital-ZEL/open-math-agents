@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Anchor",
+      "sha256": "a1b74cb45eb3601d95e0b8128601a583b7e748ab56b8027906218774f80a8bf7"
+    }
+  ],
+  "theorem": "SparseHalf.anchorHalf",
+  "statement_sha256": "07d5ce6d40363d0a24a56d72da6168907bc6cfe600a85401f01ec250463a4a4a"
+}
