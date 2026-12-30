@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Tail",
+      "sha256": "0518683be14e38cb67fe2d58d9386f7f793d479144185203882adb21718753ab"
+    }
+  ],
+  "theorem": "Nine.tailCheck",
+  "statement_sha256": "2d64d14889c87996f1db63f0a3b6966b6b7b42878f813d332e0decdb9fcde772"
+}
