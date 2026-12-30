@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Capacity",
+      "sha256": "9562a8bec9fe5ac7a2a5aab965338eab1816ecb59eb8dae1b3a371411d5a25cc"
+    }
+  ],
+  "theorem": "Capacity.certificate",
+  "statement_sha256": "ed52479422dc84b68b5145cfb7a6fd3ee19cb4bf09088ffa1f5fc30015a5f1d2"
+}
