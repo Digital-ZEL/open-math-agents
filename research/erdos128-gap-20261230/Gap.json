@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Gap",
+      "sha256": "183308c7665c216d30eb0fc01ef466cf5e46822f34035ae5c1ed1bedcb6f1607"
+    }
+  ],
+  "theorem": "SparseHalf.starBudget",
+  "statement_sha256": "e0ef38e1cd1d741dd59a087b9da3f4d3a1070b953c0dc8560c58ca23d2667a46"
+}
