@@ -1,0 +1,14 @@
+{
+  "cores": 12172,
+  "with_profiles": 2571,
+  "profiles": 477574,
+  "constructions": 33580515131,
+  "five": 4670249427,
+  "marked": 3845296432,
+  "full_and_union": 474018032,
+  "preliminary": 87336469,
+  "covered": 1362,
+  "compulsory": 571,
+  "counts_sha256": "9379bc3bf79a64d532d92c60d647167fad36876c8f99f4502f6db81788537510",
+  "terminal_sha256": "4c0bcc61e7272e7e9787734606207f89832d8da1061032edd6ebe3f86ca2402e"
+}
