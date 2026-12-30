@@ -1,0 +1,26 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Fans",
+      "sha256": "f87ae1748136e1ab7086756c24c6e3d4e3ac8e590fc28ddef4d12671586895eb",
+      "replay": "replaying Fans"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "be24f4cd1b54244db6340c93ac9ca1689aa943ba565d196b917314105283369b",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Fans.certificate",
+  "statement": "Fans.certificate :\n  (∀ (f l : Nat), (f + 1) * 2 ^ l ≤ l * 2 ^ l + 2 ^ f) ∧\n    (∀ (l t b e g a k m : Nat),\n        t ≤ a + e → 2 * l * a ≤ k + l * b → k + a ≤ l * a + m → b ≤ t + g → t ≤ (l + 1) * e + l * g + m) ∧\n      ∀ (d c p t y z w : Nat), 4 * c ≤ d → 2 * d ≤ t + 2 * c + 2 * p → t ≤ y + z + w → 4 * w ≤ d → d ≤ y + z + 2 * p",
+  "statement_sha256": "a59e85c3f12ee5c2a36c91f323e89fdd39b66ab6da41d9dae371f58200a719d2",
+  "axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}

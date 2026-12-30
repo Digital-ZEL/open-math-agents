@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Fans",
+      "sha256": "f87ae1748136e1ab7086756c24c6e3d4e3ac8e590fc28ddef4d12671586895eb"
+    }
+  ],
+  "theorem": "Fans.certificate",
+  "statement_sha256": "a59e85c3f12ee5c2a36c91f323e89fdd39b66ab6da41d9dae371f58200a719d2"
+}
