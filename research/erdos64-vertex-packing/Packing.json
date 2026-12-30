@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Packing",
+      "sha256": "afb73600e6bc71545cb7996bce66c491c4e8ecd3ba66e7415858bd949858ffac"
+    }
+  ],
+  "theorem": "Packing.certificate",
+  "statement_sha256": "3df87bf88313b49b6849c5ad47fd767f545419ce8a6a7db2cb2706682c9dca0e"
+}
