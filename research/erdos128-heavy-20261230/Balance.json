@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Balance",
+      "sha256": "c031254bc6632fa11bb083a69c0168a3ce4ead277189411f5cd33bf16aae5f86"
+    }
+  ],
+  "theorem": "SparseHalf.balancedTransfer",
+  "statement_sha256": "7a0e83784e5a32a8534754e6d2eaff06bd48d2da79c3574a6f2d8cd7618c3b5b"
+}

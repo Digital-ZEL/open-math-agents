@@ -1,0 +1,51 @@
+# Sparse halves with up to three heavy six-sets in C13(1,5)
+
+A computer-assisted partial result for [Erdős 128](https://lefttosolve.com/p/Erdos128.erdos_128/agent.txt). This extends the [zero-heavy argument](../erdos128-cubic-20261230/). No claim of priority or of a full solution.
+
+## Result
+
+Label vertices modulo 13. Allow edges only at differences ±1 and ±5. The 13-label graph H has 26 six-element subsets spanning exactly two edges. Call such a subset heavy if the combined size of its six groups exceeds half the total. Equality counts as light. **If at most three of these 26 sets are heavy, there is a set of at least floor(N/2) vertices spanning at most N²/50 edges.** Missing edges and empty groups are allowed.
+
+In fact, for nonnegative real masses m of total N we select amounts z between 0 and m coordinatewise with total N/2 and unordered cost at most N²/50, summing z_i z_j over H. For integer sizes assign weight z_i/m_i to each vertex in group i (zero for empty groups). Edge deletions cannot increase cost. Apply SparseHalf.rounding. The case N = 0 is immediate.
+
+## Large independent set
+
+Let I be a maximum-mass independent set of labels, extended to four labels, and write a for its mass. Every independent set extends this way, as checked by color_check in verify.py. Suppose 5a ≥ 2N. If 2a ≥ N, use I alone. Otherwise call an outside label high if its neighbors in I have mass strictly above a/2. The high labels are independent because H is triangle-free, so adjacent labels have disjoint neighborhoods.
+
+For every independent four-set I and every independent subset of its complement, color_check verifies that the complement can be partitioned into three independent sets with the specified subset contained in the first. It enumerates independent sets B containing that subset and C such that the remainder after B and C is independent. Use B, C minus B, and the remainder. Apply this with the high labels. The first class has mass at most a. One of the other two has mass at least (N−2a)/2. Select I and fill the deficit from this class. Cost is at most (N/2−a)a/2 ≤ N²/50, since the difference is (5a−2N)(10a−N)/100.
+
+## Remaining cases
+
+Use the lexicographic orders in verify.py. A lists the 26 six-sets above. D lists the 39 independent four-sets. P lists the 52 relabelings p(i) = ai+b for a in (1,5,8,12) and b from 0 to 12. All preserve H. Enumerate index sets h of up to three heavy members of A, taking the lexicographically least image under P. Disjoint heavy sets are impossible. Two other triples are eliminated by the exact linear sums in regions. Each sum includes a strictly positive heavy form and has all coefficients nonpositive. This leaves 1, 1, 9 and 41 candidate orbits for zero through three heavy sets respectively.
+
+Fix a remaining h and suppose 5a < 2N. We may assume every coordinate is positive and every light set is strictly below half. To see this, mix the masses with a small positive fraction of the uniform vector of the same total. This preserves the strict heavy and independent-set inequalities and makes light inequalities strict. Use a sequence tending back to the original masses. A single placement among the finitely many choices recurs along a subsequence. Its feasibility and cost bound pass to the limit by continuity.
+
+Define the following list of positive linear forms L, indexed from zero.
+
+* 0 through 25 give N minus twice the mass of the corresponding member of A, with sign reversed for members indexed by h.
+* 26 through 38 give the individual masses.
+* 39 through 77 give 2N minus five times the mass of the corresponding member of D.
+
+For placement p take all of B = p({2,5,8,9,11,12}) and fill from j = p(6). A placement is allowed only if B and the complement of B ∪ {j} are both light members of A. Hence the deficit is between zero and m_j. Let q be the unordered cost, namely the internal edge products in B plus the deficit times the mass of the neighbors of j in B. Write Q = N² − 50q.
+
+## Integer certificate
+
+Each entry of certificates.json specifies h, degree d (2 or 3), and terms [w,r,...indices] with positive integer w. For r ≥ 0, add w times Q of placement P[r] times the product of the listed d−2 forms. For r = −1, subtract w times the product of the listed d forms. Sum this polynomial over all relabelings in P preserving h. The checker expands the coefficients with unbounded integers and verifies each is nonnegative. A coefficient is summed over the images of its monomial, equivalently over inverse images because this is a group. Some certificates give an identically zero polynomial, which suffices.
+
+At least one placement term occurs. All its factors except Q are positive on the strict region. If every allowed placement had negative Q, the checked polynomial would be negative. Therefore some Q is nonnegative. This proves the result including boundary cases by the limiting argument above.
+
+## Scope and reproduction
+
+Math Harness checked SparseHalf.balancedTransfer in Lean. It converts feasible labelings with nonnegative multipliers, at least one positive multiplier and nonnegative weighted surplus into the target vertex set. One can use the single selected placement with multiplier one. The certificate expansion, coverage and coloring tests run separately in Python. The limiting argument and the large-independent-set argument are written above. Linear programming was used to find coefficients. Reproduction needs no solver.
+
+Use Python 3.10 or newer with assertions enabled. For Lean use Mathlib and Lean 4.33.1, compiling the standalone file separately from earlier copies of the same definitions.
+
+    sha256sum -c sources.sha256
+    python3 -B verify.py
+    python3 -B test.py
+    python3 -B construct.py <example.json
+    export LEAN_PATH=".:$LEAN_PATH"
+    lean -DautoImplicit=false -o Balance.olean Balance.lean
+    leanchecker -v Balance
+
+The JSON input has labels for zero-based vertices and a simple unordered edge list. The example has two heavy sets and returns five vertices spanning two edges, attaining equality. The constructor can also find witnesses outside the stated region. An inconclusive search proves nothing about the conjecture.
