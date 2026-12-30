@@ -1,0 +1,25 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Tail",
+      "sha256": "0518683be14e38cb67fe2d58d9386f7f793d479144185203882adb21718753ab",
+      "replay": "replaying Tail"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "d1c66c531cf3d29ac59481f4630ef01b84cfde3e5b48f88ddaeca0a1e0ee7773",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Nine.tailCheck",
+  "statement": "Nine.tailCheck :\n  ([5, 6, 7, 8, 9, 10].all fun h => (List.range (h + 1)).all fun i => Nine.works (Nine.lengths h i)) = true ∧\n    ((List.range 12).all fun i =>\n        have m := Nine.starts[i]!;\n        have mask := 2 ^ (m + 6) - 1;\n        Nine.lengths 11 i >>> m &&& mask == mask) =\n      true",
+  "statement_sha256": "2d64d14889c87996f1db63f0a3b6966b6b7b42878f813d332e0decdb9fcde772",
+  "axioms": [
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
