@@ -1,0 +1,26 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Packing",
+      "sha256": "afb73600e6bc71545cb7996bce66c491c4e8ecd3ba66e7415858bd949858ffac",
+      "replay": "replaying Packing"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "0f7628c4e8e2a03083f5ca2b312209d5b114bad30dc6015a1dd3520bc943afee",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Packing.certificate",
+  "statement": "Packing.certificate :\n  (∀ (J b e a z k : Nat), b ≤ a + e → 2 * J * a ≤ 2 * k + J * b → k ≤ z → J * b ≤ 2 * z + 2 * J * e) ∧\n    (∀ (k : Nat), k ≤ 2 ^ k) ∧\n      ∀ (J n m b v len C : Nat),\n        4000 * C ≤ J →\n          1 ≤ J → m ≤ C * n → 4000 * (len + 1) * v ≤ n → J * b ≤ 2 * m + 2 * J * ((len + 1) * v) → 1000 * b ≤ n",
+  "statement_sha256": "3df87bf88313b49b6849c5ad47fd767f545419ce8a6a7db2cb2706682c9dca0e",
+  "axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
