@@ -1,0 +1,10 @@
+Rebuilt and searched 18402 assignments
+Residual subsets checked 63502
+Core order, residual edges, matching witness, different witness
+8 34 187 8735
+8 35 44 1373
+8 36 0 337
+9 34 82 2205
+9 35 13 295
+9 36 0 11
+10 40 41 5079
