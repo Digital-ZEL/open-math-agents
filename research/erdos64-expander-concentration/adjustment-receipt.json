@@ -1,0 +1,26 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Expand",
+      "sha256": "9463325f25871c818234ae3ff5b1d9b916eb561b2403be7afe47287e6e8cd558",
+      "replay": "replaying Expand"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "cbe7ed4edaab4c99acfec329dc8ef0b0914531624a61ff163653cf1afd451afb",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Expand.certificate",
+  "statement": "Expand.certificate :\n  (∀ (p q r s : Nat), p + 1 + s + (q + 1 + r) = p + r + (q + s) + 2) ∧\n    (∀ (d m : Nat), 1 < d → d < m → d + (m - (d - 1)) = d - 1 + (m - d) + 2) ∧\n      (∀ (a b c : Nat), (a + b + c) % 2 = 0 → a % 2 = 0 ∨ b % 2 = 0 ∨ c % 2 = 0) ∧\n        ∀ (L w P a b j m : Nat),\n          2 * L + 20 * w = P →\n            L ≤ a →\n              a < L + 2 * w →\n                L ≤ b →\n                  b < L + 2 * w → j ≤ 4 * w → (a + b + j) % 2 = 0 → 10 * w ≤ m → ∃ r, r ≤ m ∧ a + b + j + 2 * r = P",
+  "statement_sha256": "8ce93fea7c2c0d2ab15f64f50de6f30167f431df17ac1b64c0b0a55fb177714c",
+  "axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
