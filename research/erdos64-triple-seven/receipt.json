@@ -1,0 +1,25 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Triple",
+      "sha256": "330782169cd999f7672764b221cfcaf0fd9fb9c6b87371a12c9347f3003de26f",
+      "replay": "replaying Triple"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "f5097d53086020f7bc9c66541d47a6546f174c8749f278d13bcda29da9dba792",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Triple.certificate",
+  "statement": "Triple.certificate :\n  Triple.block &&& 2 ^ 73 - 2 ^ 36 = 2 ^ 73 - 2 ^ 36 ∧ Triple.long = true ∧ Triple.phases.all Triple.test = true",
+  "statement_sha256": "f50dc8c366a8a0a14fa41ba2ec05f9bfbe4fee82ffdc133d87cde7ff84dbbb40",
+  "axioms": [
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
