@@ -1,0 +1,25 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Single",
+      "sha256": "60b69829d87696e52b2ce9c41655cc060c31362650329ece9a3a49273ee68637",
+      "replay": "replaying Single"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "330a4f7907e696b17acf3f4b25c0dbf7a6675f11dfef19ac19cb1cbfb5414376",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Single.certificate",
+  "statement": "Single.certificate :\n  Single.l0 =\n      [{ bits := 1, phase := 0, kind := 0, allowU := false }, { bits := 1, phase := 1, kind := 0, allowU := false },\n        { bits := 1, phase := 2, kind := 0, allowU := false }] ∧\n    Single.verify = true ∧ Single.l14 = []",
+  "statement_sha256": "ab1bf1617aa1898e1891dc93d6e6644d8152dde90f180b8f98820de641f483f4",
+  "axioms": [
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
