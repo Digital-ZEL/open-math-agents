@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Hub",
+      "sha256": "92c9d2f06a032e7e49d481d4277df6c3d09b2d639d3c13e9c90fec533003d6a5"
+    }
+  ],
+  "theorem": "Hub.certificate",
+  "statement_sha256": "55112c8c2091658818acfb9a64fcc6de465bd088a0578f7363719f4fe532b0f2"
+}
