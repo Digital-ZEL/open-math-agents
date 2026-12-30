@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Average",
+      "sha256": "c84babda586d63a783d0ae0f981c95b33dad865ae38ce62ace5251ff80913813"
+    }
+  ],
+  "theorem": "SparseHalf.meanHalf",
+  "statement_sha256": "9bb2805d1e71690a9c1e68f8649386a72c4b758ea26b197104b2dffa17398e00"
+}
