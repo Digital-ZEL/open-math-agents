@@ -1,0 +1,25 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Unified",
+      "sha256": "541cae87ff8023bcca2135b343118b7e3725a3fa0f53d66793693da771482901",
+      "replay": "replaying Unified"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "5d97bad6830b0245f66c27848fc16ab6a6223c71e2a5ed659db93a08882c19ec",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Unified.certificate",
+  "statement": "Unified.certificate :\n  (Unified.p0 = [1] ∧\n      Unified.q0 = [] ∧\n        Unified.check Unified.p0 true false = true ∧\n          Unified.check Unified.q0 true true = true ∧\n            Unified.plain Unified.p0 Unified.p1 = true ∧\n              Unified.cover Unified.p0 Unified.q1 false = true ∧\n                Unified.cover Unified.q0 Unified.q1 true = true ∧\n                  Unified.check Unified.p1 false false = true ∧\n                    Unified.check Unified.q1 false true = true ∧\n                      Unified.plain Unified.p1 Unified.p2 = true ∧\n                        Unified.cover Unified.p1 Unified.q2 false = true ∧\n                          Unified.cover Unified.q1 Unified.q2 true = true ∧\n                            Unified.check Unified.p2 false false = true ∧\n                              Unified.check Unified.q2 false true = true ∧\n                                Unified.plain Unified.p2 Unified.p3 = true ∧\n                                  Unified.cover Unified.p2 Unified.q3 false = true ∧\n                                    Unified.cover Unified.q2 Unified.q3 true = true ∧\n                                      Unified.check Unified.p3 false false = true ∧\n                                        Unified.check Unified.q3 false true = true ∧\n                                          Unified.plain Unified.p3 Unified.p4 = true ∧\n                                            Unified.cover Unified.p3 Unified.q4 false = true ∧\n                                              Unified.cover Unified.q3 Unified.q4 true = true ∧\n                                                Unified.check Unified.p4 false false = true ∧\n                                                  Unified.check Unified.q4 false true = true) ∧\n    [2, 3, 4].all Unified.revisit = true ∧\n      [1, 2, 3].all Unified.bypass = true ∧\n        Unified.hit (Unified.block [2, 9]) = true ∧\n          Unified.hit (Unified.shift (Unified.block [5, 6]) [4, 7]) = true ∧\n            Unified.hit (Unified.shift (Unified.block [5, 6]) [5, 6]) = true ∧\n              ([[2, 5, 9], [2, 6, 9], [3, 6, 7, 8]].all fun c =>\n                    Unified.hit (Unified.shift (Unified.shift (Unified.shift 1 Unified.g) [5, 6]) c)) =\n                  true ∧\n                Unified.contains (Unified.shift (Unified.block [3, 8]) [2, 9]) 14 19 = true",
+  "statement_sha256": "d36040871599575eea6c6625169840a1ee33a2bc1cf159e0b514e285db84652b",
+  "axioms": [
+    "propext"
+  ],
+  "unexpected_axioms": []
+}

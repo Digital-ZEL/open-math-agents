@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Chord",
+      "sha256": "d337235ee955044906921e487eaba95ad4467c4287d1a2b8b102b1801d952588"
+    }
+  ],
+  "theorem": "Chord.certificate",
+  "statement_sha256": "2e0b01435d73172cbc52243b6257b67d7b18a1119f2790a8fa4c6a91b8110745"
+}

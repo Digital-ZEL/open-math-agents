@@ -1,0 +1,25 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Chord",
+      "sha256": "d337235ee955044906921e487eaba95ad4467c4287d1a2b8b102b1801d952588",
+      "replay": "replaying Chord"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "03f233af0eaa1860c5440666b897b608344b26c129edd61cb6b887fb039a39ba",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Chord.certificate",
+  "statement": "Chord.certificate :\n  Chord.directNine = true ∧\n    Chord.s0 = [1] ∧\n      Chord.covers Chord.s0 Chord.s1 = true ∧\n        Chord.covers Chord.s1 Chord.s2 = true ∧\n          Chord.covers Chord.s2 Chord.s3 = true ∧\n            Chord.covers Chord.s3 Chord.s4 = true ∧\n              Chord.covers Chord.s4 Chord.s5 = true ∧\n                Chord.covers Chord.s5 Chord.s6 = true ∧\n                  Chord.covers Chord.s6 Chord.s7 = true ∧\n                    Chord.covers Chord.s7 Chord.s8 = true ∧\n                      Chord.covers Chord.s8 Chord.s9 = true ∧\n                        Chord.covers Chord.s9 Chord.s10 = true ∧\n                          Chord.covers Chord.s10 Chord.s11 = true ∧\n                            Chord.closes Chord.s5 = true ∧\n                              Chord.closes Chord.s6 = true ∧\n                                Chord.closes Chord.s7 = true ∧\n                                  Chord.closes Chord.s8 = true ∧\n                                    Chord.closes Chord.s9 = true ∧\n                                      Chord.closes Chord.s10 = true ∧ Chord.s11.length = 5 ∧ Chord.intervals = true",
+  "statement_sha256": "2e0b01435d73172cbc52243b6257b67d7b18a1119f2790a8fa4c6a91b8110745",
+  "axioms": [
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
