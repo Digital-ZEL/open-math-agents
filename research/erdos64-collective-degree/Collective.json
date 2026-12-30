@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Collective",
+      "sha256": "9f6101f6db8d901906fa8835d0d4eb0a6a7a5e1e95c61ca39b93ab1f9ad607c0"
+    }
+  ],
+  "theorem": "Collective.certificate",
+  "statement_sha256": "1ae7ebb52a9713125931b6e60bb12a804d981dc505402e3439555b45c26fd32c"
+}

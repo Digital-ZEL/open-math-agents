@@ -1,0 +1,26 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Collective",
+      "sha256": "9f6101f6db8d901906fa8835d0d4eb0a6a7a5e1e95c61ca39b93ab1f9ad607c0",
+      "replay": "replaying Collective"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "bc83a8b911ac620b93a2eb36e57925b232d681164f31e0af76f0b274f5656855",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Collective.certificate",
+  "statement": "Collective.certificate :\n  (∀ (n u x p s q k r t e lost mass : Nat),\n      u + x + 2 * p + 3 * s + q ≤ n →\n        k + (2 * r - t) + t ≤ q + e →\n          p ≤ k + r + 9 * e → mass ≤ p + s + lost → u + x + 3 * mass + r ≤ n + 10 * e + 3 * lost) ∧\n    ∀ (n u x mass r e lost v : Nat),\n      u + x + 3 * mass + r ≤ n + 10 * e + 3 * lost →\n        e ≤ 5 * v → lost ≤ 2 * (u + x) + 2 * v → x ≤ 22 * u → 4 * x ≤ v → 4 * u ≤ v → 3 * mass + r ≤ n + 60 * v",
+  "statement_sha256": "1ae7ebb52a9713125931b6e60bb12a804d981dc505402e3439555b45c26fd32c",
+  "axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
