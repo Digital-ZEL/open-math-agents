@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Dense",
+      "sha256": "8d9967065617d4edc672e063ec159bda64f2384f29da3ff573bd68f54aee1244"
+    }
+  ],
+  "theorem": "SparseHalf.denseHalf",
+  "statement_sha256": "9dc8e9b39fd4f369bdd1de805f7c9056a5f1bad02a58c0d2180e261603aa4777"
+}

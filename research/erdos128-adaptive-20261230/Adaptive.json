@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Adaptive",
+      "sha256": "2249473038f290c77faf49cf6aa885255b6896fd1b71de37473cf2e7114a1066"
+    }
+  ],
+  "theorem": "SparseHalf.adaptiveHalf",
+  "statement_sha256": "ec42c66ce40f4d57436bf311e4ef0b40d87f2a7d1ba91f97061a966b6e7b614b"
+}
