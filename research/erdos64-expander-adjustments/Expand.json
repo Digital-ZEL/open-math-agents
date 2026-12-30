@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Expand",
+      "sha256": "9463325f25871c818234ae3ff5b1d9b916eb561b2403be7afe47287e6e8cd558"
+    }
+  ],
+  "theorem": "Expand.certificate",
+  "statement_sha256": "8ce93fea7c2c0d2ab15f64f50de6f30167f431df17ac1b64c0b0a55fb177714c"
+}
