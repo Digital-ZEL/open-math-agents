@@ -1,0 +1,4 @@
+Catalogue size 582. Degree, limit, width, packable weighted cases, survivors
+8 50 7 593 0
+9 58 8 31 0
+9 60 7 31 0

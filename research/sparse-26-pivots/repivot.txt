@@ -1,0 +1,7 @@
+Minimum residual edges and multiplicity among terminal assignments
+28 30
+29 149
+30 1487
+31 2629
+32 584
+33 1036
