@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Slack",
+      "sha256": "a137b861595f8be3e84ee0725af1834013e149a2f52ca27626c4853e6df71ee0"
+    }
+  ],
+  "theorem": "Slack.certificate",
+  "statement_sha256": "adc38dfdfb7a093c249089c04617df6a85488eba1e2741567342d937f33759e8"
+}

@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Slack",
+      "sha256": "a137b861595f8be3e84ee0725af1834013e149a2f52ca27626c4853e6df71ee0",
+      "replay": "replaying Slack"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "7f75b5087d8567e0891c1b3eaa0ca2ebe09b0d945a4a76d7bbbcdabcdb31b36f",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Slack.certificate",
+  "statement": "Slack.certificate :\n  (∀ (a b r u v z d e f : Nat),\n      a ≤ b →\n        1 ≤ r →\n          a < (u + 1) * (u + 1) →\n            b < (v + 1) * (v + 1) →\n              z * z ≤ a + b →\n                100 * d ≤ a + b + 100 * z →\n                  a + r + 100 * u < 100 * e → b + r + 100 * v < 100 * f → e + f ≤ d + 2 * r → a < 64 * r * r) ∧\n    (∀ (n m y s f e : Nat), m + y = n → s + e < n → f + m ≤ s + e → 0 < y ∧ f < y) ∧\n      ∀ (u w l : Nat), 10000 * w ≤ u → 1000000 * l ≤ u → 6000000 * w + 3000000 * l + 500 * u ≤ 1250 * u",
+  "statement_sha256": "adc38dfdfb7a093c249089c04617df6a85488eba1e2741567342d937f33759e8",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
