@@ -1,0 +1,2 @@
+36 1304 uncovered requirements, 13958 direct sparse halves, 0 larger outside counts
+37 2131 uncovered requirements, 25026 direct sparse halves, 0 larger outside counts

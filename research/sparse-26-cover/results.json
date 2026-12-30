@@ -1,0 +1,28 @@
+{
+  "36": {
+    "cores": 12172,
+    "with_profiles": 362,
+    "profiles": 4636,
+    "constructions": 182720278,
+    "five": 20333110,
+    "marked": 20329355,
+    "full_and_union": 45679,
+    "covered": 1304,
+    "remaining": 0,
+    "counts_sha256": "a02afc5a0a70aaa693254bb26cbaafc8961c509c5bb09d41b2d14a2db5aaa6c0",
+    "rows_sha256": "3e26de15af1c534f45bd28102d3de4824214749d5273ca21e9c680fb84d0f271"
+  },
+  "37": {
+    "cores": 12172,
+    "with_profiles": 1162,
+    "profiles": 71834,
+    "constructions": 6673239290,
+    "five": 563189928,
+    "marked": 470418497,
+    "full_and_union": 17184486,
+    "covered": 1331304,
+    "remaining": 0,
+    "counts_sha256": "5543a35ee4a0dcd90f1c9f06d29cbd2d322a3f301adc2392fbc76c73f94d2ed7",
+    "rows_sha256": "40ab47d4b8012af043b52737912e0ce88fbcfbf12547fbbb6f339cf1d08b414a"
+  }
+}
