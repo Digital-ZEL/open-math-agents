@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Growth",
+      "sha256": "35af8473d5f2972066ba562fbabdbabb15383f15c87690963eaa702f463ab024"
+    }
+  ],
+  "theorem": "Growth.certificate",
+  "statement_sha256": "70f20e13b0b62b55d84a1323258904bec5bc20244b5fdb323cae790c827a5e5b"
+}
