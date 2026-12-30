@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Period",
+      "sha256": "00ee5e6a13319fbbdf65f6b4ae2ced4e31c12826910ae9fd7c8e65834936d938"
+    }
+  ],
+  "theorem": "Period.certificate",
+  "statement_sha256": "6e952239433d1e008f6ff5bd4b360cc771d0aba9666f645352bc9da4681ffb41"
+}

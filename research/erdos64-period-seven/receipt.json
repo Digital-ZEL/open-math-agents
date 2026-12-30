@@ -1,0 +1,25 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Period",
+      "sha256": "00ee5e6a13319fbbdf65f6b4ae2ced4e31c12826910ae9fd7c8e65834936d938",
+      "replay": "replaying Period"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "277ed702c8402ed28174b39118787a2c9b50933fa0d2a658f872cfca14bda6e5",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Period.certificate",
+  "statement": "Period.certificate : Period.block = 2 ^ 51 - 2 ^ 22 ∧ Period.long = true ∧ Period.phases.all Period.test = true",
+  "statement_sha256": "6e952239433d1e008f6ff5bd4b360cc771d0aba9666f645352bc9da4681ffb41",
+  "axioms": [
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
