@@ -1,0 +1,26 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Capacity",
+      "sha256": "9562a8bec9fe5ac7a2a5aab965338eab1816ecb59eb8dae1b3a371411d5a25cc",
+      "replay": "replaying Capacity"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "74dfa2580d060642061e647d890b1607ff48ac3a1c8bd6dcefddfc77f793be85",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Capacity.certificate",
+  "statement": "Capacity.certificate :\n  (∀ (p s q e r k z b c : Nat),\n      p ≤ k + r + 9 * e →\n        4 * k + 6 * r ≤ 3 * (b + z) → k ≤ b → z ≤ c + e → s ≤ 2 * c + e → b + c ≤ q → 6 * p + s ≤ 5 * q + 58 * e) ∧\n    (∀ (p s q e n u x mass lost : Nat),\n        6 * p + s ≤ 5 * q + 58 * e →\n          u + x + 2 * p + 3 * s + q ≤ n → mass ≤ p + s + lost → 5 * (u + x) + 16 * mass ≤ 5 * n + 58 * e + 16 * lost) ∧\n      ∀ (mass n u x e lost v : Nat),\n        5 * (u + x) + 16 * mass ≤ 5 * n + 58 * e + 16 * lost →\n          e ≤ 5 * v → lost ≤ 2 * (u + x) + 2 * v → 4 * u ≤ v → 4 * x ≤ v → 16 * mass ≤ 5 * n + 352 * v",
+  "statement_sha256": "ed52479422dc84b68b5145cfb7a6fd3ee19cb4bf09088ffa1f5fc30015a5f1d2",
+  "axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
