@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Extend",
+      "sha256": "1006cb435fc21e5601a01d025b8d39d7ed1c5a7a8040f558863825ddcf90556b"
+    }
+  ],
+  "theorem": "SparseHalf.extendHalf",
+  "statement_sha256": "8b3cf10a874a8b27909022c9bf21bf14e2c8c09c4164714d7de672c257c46a1b"
+}
