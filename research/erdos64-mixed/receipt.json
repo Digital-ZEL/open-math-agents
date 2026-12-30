@@ -1,0 +1,25 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Routes",
+      "sha256": "60bcbdec3f3be937b326d3ddc6b2af5232e96352b61f99831b4e237a61bbd7a4",
+      "replay": "replaying Routes"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "2d96cae5499a377f1c167f1b1022afde2aabe0b4e8fb5b0c7be64c19f0efd6b4",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Routes.certificate",
+  "statement": "Routes.certificate :\n  ((List.range 6).all fun n => (Routes.words n true ++ Routes.words n false).all Routes.test) = true ∧\n    Routes.hit (Routes.sums [Routes.E, Routes.B]) = true ∧\n      Routes.hit (Routes.sums [Routes.E, Routes.Y, [4, 7]]) = true ∧\n        Routes.hit (Routes.sums [Routes.E, Routes.Y, Routes.Y]) = true ∧\n          Routes.hit (Routes.sums [Routes.B, Routes.B, Routes.E, Routes.E, Routes.Y]) = true ∧\n            Routes.hit (Routes.sums [[3, 8], Routes.B, Routes.E, Routes.E, Routes.Y]) = true ∧\n              ((List.range 6).all fun i => (Routes.sums [Routes.E, [3, 8], Routes.B]).testBit (14 + i)) = true",
+  "statement_sha256": "032ceb2ede65c9abe405af7452d20a79353137a26767ecd62deecd01c4a50038",
+  "axioms": [
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
