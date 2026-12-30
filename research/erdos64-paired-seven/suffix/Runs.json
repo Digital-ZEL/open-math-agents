@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Runs",
+      "sha256": "61522a0156fd37a7c0c3f5048b6cd03e1487e40f6ace95fe2ba815b7032696b8"
+    }
+  ],
+  "theorem": "Seven.ranges",
+  "statement_sha256": "d8075d9952da06cbe0a942974736a8653761ac592f7f281f108303094b1a7f0f"
+}
