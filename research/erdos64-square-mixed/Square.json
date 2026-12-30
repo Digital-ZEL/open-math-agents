@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Square",
+      "sha256": "351ac2d8fc2c6128bc5395719a427bab775f4524209b15b0bb83dde507ca140c"
+    }
+  ],
+  "theorem": "Square.certificate",
+  "statement_sha256": "97521f9665261466fbfa566fea1a95442c63703c8be7ed05b14d26216e6d7ac9"
+}
