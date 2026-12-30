@@ -125,6 +125,20 @@ class Ranges(unittest.TestCase):
         self.assertIn("catalogue", r["method"])
         self.assertEqual([x["degree"] for x in r["arithmetic_ranges"]], [6, 7, 8, 9, 10, 11, 12])
 
+    def test_regular_endpoints(self):
+        value = half_ranges(28)
+        self.assertEqual(
+            value["regular_pivot_cases"],
+            [dict(degree=8, residual_edges=48), dict(degree=9, residual_edges=45)],
+        )
+        self.assertEqual(
+            [(x["edge_min"], x["edge_max"]) for x in value["nonregular_pivot_ranges"]],
+            [(44, 47), (38, 44)],
+        )
+        for order in (26, 30):
+            self.assertIsNone(half_ranges(order)["regular_pivot_cases"])
+            self.assertIsNone(half_ranges(order)["nonregular_pivot_ranges"])
+
     def test_independent_threshold(self):
         for n in range(4, 520, 2):
             threshold = half_ranges(n)["sufficient_independent_size"]

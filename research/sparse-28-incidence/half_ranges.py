@@ -186,6 +186,17 @@ def half_ranges(vertices):
         remaining=remaining,
         prior_order_26_reduction=old26,
         minimum_pivot_ranges=minimum,
+        nonregular_pivot_ranges=(
+            [dict(r, edge_max=r["edge_max"] - 1) for r in minimum] if n == 28 else None
+        ),
+        regular_pivot_cases=(
+            [
+                dict(degree=r["degree"], residual_edges=r["degree"] * (14 - r["degree"]))
+                for r in minimum
+            ]
+            if n == 28
+            else None
+        ),
         pivot_caps=caps,
         minimum_pivot_note=(
             "The paired load search excludes the last residual minimum of 39. "
@@ -196,7 +207,7 @@ def half_ranges(vertices):
                 "Otherwise all such vertices form an independent set. The degree-ten search "
                 "excludes both branches at that degree. Degree eight requires a full neighbor at every "
                 "full vertex. Its minimum 48 requires regularity. A minimum of 45 at degree nine "
-                "requires a full edge. The pivot_caps entries are arithmetic bounds before these restrictions."
+                "also requires regularity. The pivot_caps entries are arithmetic bounds before these restrictions."
                 if n == 28
                 else None
             )

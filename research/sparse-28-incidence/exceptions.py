@@ -13,6 +13,22 @@ def require(condition):
 
 
 def check():
+    # A nontrivial component has order s and the nonfull side has size f.
+    for d in (8, 9):
+        t = 28 - 2 * d
+        for s in range(2, 2 * d):
+            p = t + s
+            f = 28 - p
+            if p * f > 2 * (d - 1) * f:
+                continue
+            if p == 2 * (d - 1):
+                require(f >= 11)
+                continue
+            require(d == 9 and s <= 5)
+            if p >= 14:
+                require(p * s // 4 < {14: 16, 15: 19}[p])
+            else:
+                require(19 + (t * s) // 4 - (f + 1) // 2 < 22)
     floors = deletion_floors(12, 15, 18)
     require([floors[k] for k in range(12, 19)] == [15, 18, 21, 26, 31, 36, 41])
     require(

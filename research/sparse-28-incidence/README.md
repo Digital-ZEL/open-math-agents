@@ -9,9 +9,9 @@
 
 A full vertex has maximum degree. Its residual consists of the vertices outside its closed neighborhood. A minimizing vertex is full and leaves the fewest residual edges among all full vertices.
 
-The [degree-ten result](https://github.com/Digital-ZEL/open-math-agents/pull/104) left 17 pairs for a minimizing vertex. We exclude counts 36 and 37 at degree nine and 42 and 43 at degree eight. At the upper endpoints, 48 requires an 8-regular graph and 45 requires two adjacent degree-nine vertices. The intervals are necessary conditions only.
+The [degree-ten result](https://github.com/Digital-ZEL/open-math-agents/pull/104) left 17 pairs for a minimizing vertex. We exclude counts 36 and 37 at degree nine and 42 and 43 at degree eight. At the upper endpoints, 48 requires an 8-regular graph and 45 requires a 9-regular graph. The intervals are necessary conditions only.
 
-**Scope.** This is a computer-assisted reduction. The excluded counts through 42 follow from short counting arguments. The step at 43 uses a finite test on eleven vertices. Two further searches check the weight bounds. Lean 4.33.1 checks eleven numerical implications, with the graph arguments and finite searches external. The verification through order 27 stands. Neither order 28 nor the general conjecture is settled here. There is no prize claim.
+**Scope.** This is a computer-assisted reduction. The excluded counts through 42 follow from short counting arguments. The step at 43 uses a finite test on eleven vertices. Two further searches check the weight bounds. Lean 4.33.1 checks thirteen numerical implications, with the graph arguments and finite searches external. The verification through order 27 stands. Neither order 28 nor the general conjecture is settled here. There is no prize claim.
 
 **Setup.** Add edges while preserving triangle-freeness until every nonedge has a common neighbor. This cannot decrease any induced edge count. We use the earlier exclusions of all maximum degrees except eight and nine, including their catalogue dependencies. Fix a full vertex x of degree d. Write A for its independent neighborhood and T for the residual.
 
@@ -127,11 +127,37 @@ Consequently row 6 has no neighbor of weight four. Its three light neighbors hav
 
 **Degree nine at 45.** If all p full vertices were independent, the earlier deletion bound gives p ≤ 9. Each full pivot has 2m+W ≤ 8·18+p−1. Thus p = 9, m = 45, W = 62 and every nonfull row in its residual has degree eight. The nine owners have degree sum 71, so one has degree below eight. It must be an owner at every full pivot, which would give it nine neighbors.
 
-**Degree eight at 48.** Each full vertex has a full neighbor because 49 > 8·6. For every full edge, the twelve vertices outside both neighborhoods must be full by equality in the pair bound. Suppose a nonfull vertex exists. Every such vertex sees exactly one endpoint of each full edge. This bipartitions each full component. Its opposite classes are completely joined because two vertices in opposite classes have no common neighbor, even among nonfull vertices.
+**Degree eight at 48.** In fact every full vertex at degree eight has a full neighbor, since eight columns of size at most six cannot supply 49 incidences.
 
-## Components and replay
+## Why both endpoints require regularity
 
-For any full edge the two neighborhoods include exactly its component among the full vertices. Thus every component has the same size s and there are 12+s full vertices. We have s ≥ 2 and s divides twelve. A component has at most s²/4 edges, so at least (12+s)(8−s/2) edges run from full to nonfull vertices. There is room for at most 7(16−s). This forces s = 2 and equality. Then the fourteen nonfull vertices are independent, an immediate sparse half. Hence the graph is regular.
+At either upper endpoint we have a full edge. Put t = 28−2d. For every full edge, all t vertices outside its two open neighborhoods are full, since their degree sum is the sum of the two residual counts, at least dt.
+
+Suppose a nonfull vertex exists. It sees exactly one endpoint of every full edge. In the graph H on full vertices, this bipartitions each component with an edge. Every nonfull vertex chooses one entire side in that component, since its choices alternate along paths. Vertices in opposite classes cannot have a common neighbor in H or among the nonfull vertices. Maximality makes each such component complete bipartite.
+
+Write p for the number of full vertices. The two neighborhoods of a full edge contain exactly its component among full vertices. Thus every component with an edge has the same size s = p−t ≥ 2. Isolates are allowed. Each component has at most s²/4 edges, so H has at most ps/4. The f = 28−p = 2d−s nonfull vertices therefore receive at least
+
+    p(d−s/2) = pf/2
+
+edges from H. Their capacity is (d−1)f. Thus p ≤ 2d−2. Equality makes all nonfull vertices independent. At degree eight we have p ≥ 12+2 = 14, forcing equality and fourteen independent vertices. At degree nine equality gives twelve independent vertices, excluded by the [independent-set construction](https://github.com/Digital-ZEL/open-math-agents/pull/104).
+
+**Only s from two to five remain at degree nine.** At s = 4 or 5 the graph H has fourteen or fifteen vertices, respectively. It has at most ⌊ps/4⌋ edges, giving fourteen or eighteen. This contradicts the whole-graph floors of sixteen and nineteen, the latter by averaging one-vertex deletions.
+
+## The two smallest component sizes
+
+It remains to exclude s = 2 or 3 at degree nine. Fix a full edge xy. Let A′ and B′ be the open neighborhoods of y and x, omitting x and y respectively. Each has eight vertices. The ten vertices Z outside both open neighborhoods are full. They induce a union of components of H, so their edge count e satisfies 4e ≤ 10s.
+
+Write E for the total number of edges and D = 126−E. The total degree shortfall from nine is 2D, at least the number 18−s of nonfull vertices. Each full endpoint has residual count exactly 45 by equality in the pair bound. The degree sum on the neighborhood of y is E−45, so the shortfall on A′ is D.
+
+Let C count the edges between A′ and B′. The residual of x consists of A′ and Z. There are 45−e edges between these two sets. Summing degrees on A′ gives
+
+    72−D = 8 + C + 45−e,       C = 19+e−D.
+
+Take all of A′ and the six vertices in B′ with fewest neighbors in A′. Their six crossing degrees must sum to at least sixteen. Each remaining crossing degree is at least three, so C ≥ 22. But e ≤ 7 and D ≥ 8 give C ≤ 18. This contradiction proves regularity at the degree-nine endpoint as well.
+
+**Effect on the search.** Eleven pairs remain possible for a nonregular graph. The two additional pairs are exactly the possible regular cases. In a d-regular triangle-free graph at order 28 the residual edge count at every vertex equals 14d−d². The half-ranges workflow records these two endpoints separately from the nonregular intervals.
+
+## Replay and interpretation
 
 **Replay.** Use Python 3.10 or later, nauty 2.8.8 and Lean 4.33.1 in this directory. Set GENG=geng when needed. The eleven-vertex check in eleven.py and the unit tests do not need nauty.
 
@@ -147,4 +173,4 @@ lean Incidence.lean
 
 The two row programs share the mathematical inequalities and catalogue dependency. The second eleven-vertex program uses only the independent-four argument. The Lean file checks arithmetic consequences of specified inequalities. It does not prove enumeration completeness or the graph reductions.
 
-**Math Harness.** Use neighbor-floors with neighbors.json to inspect the rejected degree cases at sixteen. Use light-extension with extension.json to test a seven-row graph against twelve further rows. A cutoff is inconclusive. A retained multiset leaves untested interactions. The half-ranges workflow preserves the previous 30 and 17 cases separately. Its new intervals leave 13 pairs for the next search.
+**Math Harness.** Use neighbor-floors with neighbors.json to inspect the rejected degree cases at sixteen. Use light-extension with extension.json to test a seven-row graph against twelve further rows. A cutoff is inconclusive. A retained multiset leaves untested interactions. The half-ranges workflow preserves the previous 30 and 17 cases separately. Its new intervals leave 13 pairs for the next search, including two possible regular cases. The nonregular intervals are 44–47 and 38–44.

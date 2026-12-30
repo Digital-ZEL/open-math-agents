@@ -43,9 +43,19 @@ theorem independentNine (p m w : Nat) (count : p ≤ 9) (lower : 45 ≤ m)
     (light : 62 ≤ w) (cap : 2*m+w+1 ≤ 8*18+p) :
     p = 9 ∧ m = 45 ∧ w = 62 ∧ 2*m+w+1 = 8*18+p := by omega
 
-theorem components (s : Nat) (sizes : s = 2 ∨ s = 3 ∨ s = 4 ∨ s = 6 ∨ s = 12)
-    (room : (12+s)*(16-s) ≤ 14*(16-s)) : s = 2 := by
-  rcases sizes with h | h | h | h | h <;> subst s <;> simp_all
+theorem componentBound (p f d : Nat) (pos : 0 < f)
+    (cross : p*f ≤ (2*d-2)*f) : p ≤ 2*d-2 := by
+  exact Nat.le_of_mul_le_mul_right cross pos
+
+theorem smallComponent (s e D C : Nat) (size : s ≤ 3)
+    (edges : 4*e ≤ 10*s) (loss : 18 ≤ 2*D+s)
+    (count : C+D = 19+e) (fees : 22 ≤ C) : False := by omega
+
+theorem largeComponent (s e : Nat) (size : 4 ≤ s ∧ s ≤ 5)
+    (edges : 4*e ≤ (10+s)*s) (four : s = 4 → 16 ≤ e)
+    (five : s = 5 → 19 ≤ e) : False := by
+  have cases : s = 4 ∨ s = 5 := by omega
+  rcases cases with h | h <;> subst s <;> omega
 
 #print axioms sixteen
 #print axioms twoFives
@@ -57,5 +67,7 @@ theorem components (s : Nat) (sizes : s = 2 ∨ s = 3 ∨ s = 4 ∨ s = 6 ∨ s 
 #print axioms triple
 #print axioms intervals
 #print axioms independentNine
-#print axioms components
+#print axioms componentBound
+#print axioms smallComponent
+#print axioms largeComponent
 end Incidence
