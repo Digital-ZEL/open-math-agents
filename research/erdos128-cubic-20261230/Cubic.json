@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Cubic",
+      "sha256": "97e7c5f5b925514bb3cec7f0fd574c5f1462bda03d13a4e83639200289f4c08e"
+    }
+  ],
+  "theorem": "SparseHalf.cubicTransfer",
+  "statement_sha256": "263905cff27a4f1bd2f749b826f2b1d7f0aaa56e09b2c8619c75399fbcb0c914"
+}
