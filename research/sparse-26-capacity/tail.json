@@ -1,0 +1,70 @@
+{
+  "search": {
+    "counts": {
+      "12": [
+        1376,
+        65605,
+        1368434355,
+        82568773,
+        81520517,
+        76278096,
+        48403766,
+        31946,
+        7234
+      ],
+      "13": [
+        585,
+        4041,
+        138418090,
+        3231787,
+        3229462,
+        2953491,
+        2043049,
+        2757,
+        619
+      ],
+      "14": [
+        47,
+        125,
+        10731490,
+        21492,
+        21492,
+        16765,
+        12115,
+        21,
+        7
+      ],
+      "15": [
+        4,
+        6,
+        888025,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "records": 34724
+  },
+  "sha256": "a7a23ae3d6b39110704c5e7ae53ed3323df8f97b79db9daabc4e29b0ad174f26",
+  "audit": {
+    "rejections": {
+      "compulsory columns exceed degree capacity": 15519,
+      "insufficient total column size": 9892,
+      "insufficient total size (0 rows)": 1872,
+      "insufficient total size (1 rows)": 4519,
+      "insufficient total size (2 rows)": 186,
+      "insufficient total size (3 rows)": 12,
+      "no available column (0 rows)": 307,
+      "no capacity-feasible multiset": 7,
+      "too many compulsory columns": 1453,
+      "too many required hits (1 rows)": 568,
+      "too many required hits (2 rows)": 385,
+      "too many required hits (3 rows)": 4
+    },
+    "last_multisets": 49233,
+    "direct_multisets": 50152334
+  }
+}

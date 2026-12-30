@@ -1,0 +1,16 @@
+{
+  "records": 1362,
+  "rejections": {
+    "compulsory columns exceed degree capacity": 404,
+    "insufficient total column size": 252,
+    "insufficient total size (0 rows)": 33,
+    "insufficient total size (1 rows)": 179,
+    "insufficient total size (2 rows)": 136,
+    "no available column (0 rows)": 3,
+    "too many compulsory columns": 135,
+    "too many required hits (1 rows)": 180,
+    "too many required hits (2 rows)": 23,
+    "too many required hits (3 rows)": 17
+  },
+  "extra_multisets": 404435
+}
