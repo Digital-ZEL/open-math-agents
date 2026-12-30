@@ -1,0 +1,25 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Square",
+      "sha256": "351ac2d8fc2c6128bc5395719a427bab775f4524209b15b0bb83dde507ca140c",
+      "replay": "replaying Square"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "0636d73251a134623e613285ea8d0e3f21ca6b346a2beb862d4e5f1db5ea97e0",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Square.certificate",
+  "statement": "Square.certificate :\n  Square.l0 =\n      [{ bits := 1, phase := 0, mode := 0 }, { bits := 1, phase := 1, mode := 0 }, { bits := 1, phase := 2, mode := 0 },\n        { bits := 1, phase := 3, mode := 0 }, { bits := 1, phase := 4, mode := 0 },\n        { bits := 1, phase := 5, mode := 0 }, { bits := 80784, phase := 0, mode := 2 },\n        { bits := 69136, phase := 0, mode := 2 }, { bits := 40736, phase := 0, mode := 2 },\n        { bits := 31680, phase := 0, mode := 2 }, { bits := 29120, phase := 0, mode := 2 },\n        { bits := 313744, phase := 0, mode := 2 }, { bits := 278032, phase := 0, mode := 2 },\n        { bits := 138272, phase := 0, mode := 2 }, { bits := 81472, phase := 0, mode := 2 },\n        { bits := 63360, phase := 0, mode := 2 }, { bits := 58240, phase := 0, mode := 2 },\n        { bits := 123840, phase := 0, mode := 2 }] ∧\n    Square.verify = true ∧ Square.l15 = []",
+  "statement_sha256": "97521f9665261466fbfa566fea1a95442c63703c8be7ed05b14d26216e6d7ac9",
+  "axioms": [
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
