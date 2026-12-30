@@ -1,0 +1,262 @@
+{
+  "eleven": {
+    "generated": 12994,
+    "graphs_and_critical_counts": [
+      [
+        "J?bFF`wN?{?",
+        11
+      ],
+      [
+        "J?`cn@w]?y?",
+        10
+      ]
+    ],
+    "possible_supports": 0
+  },
+  "counts": {
+    "8/5": {
+      "generated": 14,
+      "weighted": 16,
+      "capacity": 11,
+      "pairs": 5
+    },
+    "8/6": {
+      "generated": 37,
+      "weighted": 172,
+      "capacity": 103,
+      "pairs": 67,
+      "exception": 2
+    },
+    "8/7": {
+      "generated": 100,
+      "weighted": 412,
+      "capacity": 322,
+      "pairs": 90
+    },
+    "8/8": {
+      "generated": 357,
+      "weighted": 618,
+      "capacity": 428,
+      "single": 148,
+      "pairs": 42
+    },
+    "8/9": {
+      "generated": 1444,
+      "weighted": 45,
+      "capacity": 21,
+      "single": 24
+    },
+    "8/10": {
+      "generated": 6039,
+      "weighted": 1,
+      "single": 1
+    },
+    "8/11": {
+      "generated": 12994
+    },
+    "8/12": {
+      "generated": 4080
+    },
+    "9/4": {
+      "generated": 7,
+      "weighted": 4,
+      "single": 4
+    },
+    "9/5": {
+      "generated": 14
+    },
+    "9/6": {
+      "generated": 37,
+      "weighted": 137,
+      "capacity": 131,
+      "pairs": 6
+    },
+    "9/7": {
+      "generated": 100,
+      "weighted": 161,
+      "pairs": 7,
+      "capacity": 123,
+      "single": 30,
+      "exception": 1
+    },
+    "9/8": {
+      "generated": 357,
+      "weighted": 316,
+      "capacity": 71,
+      "single": 245
+    },
+    "9/9": {
+      "generated": 1444,
+      "weighted": 20,
+      "column": 20
+    },
+    "9/10": {
+      "generated": 6039,
+      "weighted": 62,
+      "column": 62
+    },
+    "9/11": {
+      "generated": 12994,
+      "weighted": 105,
+      "column": 105
+    },
+    "9/12": {
+      "generated": 4080,
+      "weighted": 12,
+      "column": 12
+    }
+  },
+  "exceptions": [
+    {
+      "degree": 8,
+      "weights": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "count": 13
+    },
+    {
+      "degree": 8,
+      "weights": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "count": 13
+    },
+    {
+      "degree": 9,
+      "weights": [
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "count": 11
+    }
+  ]
+}
