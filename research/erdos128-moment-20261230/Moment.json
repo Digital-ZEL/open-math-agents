@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Moment",
+      "sha256": "aeea4ce1b14366d01ccece03d0156b9c18d303aa87b401d00a4a3a4a868becac"
+    }
+  ],
+  "theorem": "SparseHalf.momentBudget",
+  "statement_sha256": "10e4dd7c90ee80b2bb556adcb03332a14bd545083adf1e8974b50c9fb64af45b"
+}
