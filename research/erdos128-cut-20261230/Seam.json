@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Seam",
+      "sha256": "aec34a5f570a07e66c5e31ac962b388429137ab290690d52abf80579d4b84bde"
+    }
+  ],
+  "theorem": "SparseHalf.sparseCut",
+  "statement_sha256": "eca4fd32315fd6a6156a228c92450183c5e14915cb8f9d95c02ff03db1a6a5fb"
+}
