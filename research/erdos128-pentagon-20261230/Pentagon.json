@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Pentagon",
+      "sha256": "52f87b3207c3d43fdfcb632b06eb97925fbb4b98a63b386b977774cbb338a026"
+    }
+  ],
+  "theorem": "SparseHalf.pentagon",
+  "statement_sha256": "eff047e7c3b81925624076364f744187f1c7ae8afd90135d8b714d161a5e426a"
+}
