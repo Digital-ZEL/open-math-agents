@@ -1,0 +1,25 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Bare",
+      "sha256": "e85603b387f23ba6c2473ff1410e03ed5e53d3aa6e3e913f5c1a6446a65ae69a",
+      "replay": "replaying Bare"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "5d8f49523ef2ed6ab5082c5f59cc19018d973034e48c42545debbebf4e93fc61",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Bare.certificate",
+  "statement": "Bare.certificate :\n  Bare.l0 =\n      [{ bits := 1, phase := 0 }, { bits := 1, phase := 1 }, { bits := 1, phase := 2 }, { bits := 1, phase := 3 },\n        { bits := 1, phase := 4 }, { bits := 1, phase := 5 }] ∧\n    Bare.verify = true ∧ Bare.l15 = []",
+  "statement_sha256": "c8f964b2b4c6fcd3a0291e9758879462c4631afad8deba737f3e1ddd8183ac59",
+  "axioms": [
+    "propext"
+  ],
+  "unexpected_axioms": []
+}

@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Bare",
+      "sha256": "e85603b387f23ba6c2473ff1410e03ed5e53d3aa6e3e913f5c1a6446a65ae69a"
+    }
+  ],
+  "theorem": "Bare.certificate",
+  "statement_sha256": "c8f964b2b4c6fcd3a0291e9758879462c4631afad8deba737f3e1ddd8183ac59"
+}
