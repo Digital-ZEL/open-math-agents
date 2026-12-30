@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Single",
+      "sha256": "60b69829d87696e52b2ce9c41655cc060c31362650329ece9a3a49273ee68637"
+    }
+  ],
+  "theorem": "Single.certificate",
+  "statement_sha256": "ab1bf1617aa1898e1891dc93d6e6644d8152dde90f180b8f98820de641f483f4"
+}
