@@ -1,0 +1,25 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Bridge",
+      "sha256": "25dabc1b0da947b2b96fe9a7339c7e892ba389a7245e8f7c43aa0e25c90de2de",
+      "replay": "replaying Bridge"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "a3e24104c8a299a24d4e7942a7e1b15a9b7a5b91626c5f0d81c971bd88ce5dd6",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Bridge.certificate",
+  "statement": "Bridge.certificate :\n  ((List.range 11).all fun i => Bridge.many (i + 9)) = true ∧\n    ((List.range 8).all fun i => Bridge.shortH (i + 1)) = true ∧ Bridge.one = true",
+  "statement_sha256": "9fac855b6e90760f9fb93c958e84ab5cd8fe4a32d62adb6430548bc13fe33874",
+  "axioms": [
+    "propext"
+  ],
+  "unexpected_axioms": []
+}

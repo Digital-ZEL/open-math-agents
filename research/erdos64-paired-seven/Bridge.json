@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Bridge",
+      "sha256": "25dabc1b0da947b2b96fe9a7339c7e892ba389a7245e8f7c43aa0e25c90de2de"
+    }
+  ],
+  "theorem": "Bridge.certificate",
+  "statement_sha256": "9fac855b6e90760f9fb93c958e84ab5cd8fe4a32d62adb6430548bc13fe33874"
+}
