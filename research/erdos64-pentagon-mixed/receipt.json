@@ -1,0 +1,25 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Pent",
+      "sha256": "54ef46294188eda5f550f8faa3e203d6aeff2c35e8a0a677835a46fc88226f99",
+      "replay": "replaying Pent"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "515abfbc21620d30cf1675b915d419ca41a678b1646f107f0956a22f6e17ac23",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Pent.certificate",
+  "statement": "Pent.certificate :\n  Pent.l0 =\n      [{ bits := 1, phase := 0, mode := 0 }, { bits := 1, phase := 1, mode := 0 }, { bits := 1, phase := 2, mode := 0 },\n        { bits := 1, phase := 3, mode := 0 }, { bits := 1, phase := 4, mode := 0 },\n        { bits := 1, phase := 5, mode := 0 }, { bits := 80784, phase := 0, mode := 2 },\n        { bits := 69136, phase := 0, mode := 2 }, { bits := 40736, phase := 0, mode := 2 },\n        { bits := 31680, phase := 0, mode := 2 }, { bits := 29120, phase := 0, mode := 2 },\n        { bits := 313744, phase := 0, mode := 2 }, { bits := 278032, phase := 0, mode := 2 },\n        { bits := 138272, phase := 0, mode := 2 }, { bits := 81472, phase := 0, mode := 2 },\n        { bits := 63360, phase := 0, mode := 2 }, { bits := 58240, phase := 0, mode := 2 },\n        { bits := 123840, phase := 0, mode := 2 }] ∧\n    Pent.verify = true ∧ Pent.l15 = []",
+  "statement_sha256": "785e80ae7c2c2b461b08438bf9c6c40dbce5ec471e182f371ac92011767361d6",
+  "axioms": [
+    "propext"
+  ],
+  "unexpected_axioms": []
+}

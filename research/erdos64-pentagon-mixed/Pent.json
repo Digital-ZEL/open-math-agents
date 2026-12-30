@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Pent",
+      "sha256": "54ef46294188eda5f550f8faa3e203d6aeff2c35e8a0a677835a46fc88226f99"
+    }
+  ],
+  "theorem": "Pent.certificate",
+  "statement_sha256": "785e80ae7c2c2b461b08438bf9c6c40dbce5ec471e182f371ac92011767361d6"
+}
