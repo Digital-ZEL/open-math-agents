@@ -1,0 +1,25 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Mixed",
+      "sha256": "c2f0e863947ac7c1fa8187c9c99d85e8251463318fb0df12cf4fb740fb809010",
+      "replay": "replaying Mixed"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "1baeca227912af9fc4a9fc8b80f6836aae9097f86684710be028f1165a74e458",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Mixed.certificate",
+  "statement": "Mixed.certificate :\n  Mixed.l0 =\n      [{ bits := 1, phase := 0, kind := 0, lastQ := false }, { bits := 1, phase := 1, kind := 0, lastQ := false },\n        { bits := 1, phase := 2, kind := 0, lastQ := false }] ∧\n    Mixed.verify = true ∧ Mixed.l14 = []",
+  "statement_sha256": "df780ea5f893ecdf892d57eaa219eb02d61e6ecea57f3553991c0a2e96390722",
+  "axioms": [
+    "propext"
+  ],
+  "unexpected_axioms": []
+}

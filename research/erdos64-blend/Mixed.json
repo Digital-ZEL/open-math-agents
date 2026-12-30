@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Mixed",
+      "sha256": "c2f0e863947ac7c1fa8187c9c99d85e8251463318fb0df12cf4fb740fb809010"
+    }
+  ],
+  "theorem": "Mixed.certificate",
+  "statement_sha256": "df780ea5f893ecdf892d57eaa219eb02d61e6ecea57f3553991c0a2e96390722"
+}
