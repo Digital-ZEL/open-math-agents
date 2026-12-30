@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Seven",
+      "sha256": "d3dafd0368a438053f5b04ace105a3dadececb1a70d970748e2d7035bd48bcf7"
+    }
+  ],
+  "theorem": "Seven.certificate",
+  "statement_sha256": "f12ba92d57a1997d6acdf8a869f538204870834f50621a0400716a7aa35cad62"
+}

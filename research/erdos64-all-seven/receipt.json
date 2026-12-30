@@ -1,0 +1,25 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Seven",
+      "sha256": "d3dafd0368a438053f5b04ace105a3dadececb1a70d970748e2d7035bd48bcf7",
+      "replay": "replaying Seven"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "e06edc872d1202f373a06bfa27efb4d52c705f7355babbd3dd7dabd5fb92122f",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Seven.certificate",
+  "statement": "Seven.certificate :\n  Seven.l0 =\n      [{ bits := 1, phase := 0, kind := 0 }, { bits := 1, phase := 1, kind := 0 },\n        { bits := 1, phase := 2, kind := 0 }] ∧\n    Seven.verify = true ∧ Seven.l14 = []",
+  "statement_sha256": "f12ba92d57a1997d6acdf8a869f538204870834f50621a0400716a7aa35cad62",
+  "axioms": [
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
