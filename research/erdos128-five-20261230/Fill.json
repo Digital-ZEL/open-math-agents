@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Fill",
+      "sha256": "f4a7413f6aa9533734253235e7fe176f20fcb074b0ff380ddd9495bb12a09c3d"
+    }
+  ],
+  "theorem": "SparseHalf.independentFill",
+  "statement_sha256": "0af920a9f4fc2dd72f37db64e0bdeb8d79b9a7587f63ae6133ba342293c12849"
+}
