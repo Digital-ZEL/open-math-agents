@@ -1,0 +1,26 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Gap",
+      "sha256": "138324253105c94e0ee6ce25ba4d1311260f75fe0bca72bfd20efd1202862abf",
+      "replay": "replaying Gap"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "2925085489ccac928402872a8f4a22d06324fe05a646edb2256d0a0a663c31cf",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Gap.certificate",
+  "statement": "Gap.certificate :\n  (∀ (m p l u l' : Nat), 96 * m < p → 4 * l ≤ 3 * u → u < p → l' ≤ l + 24 * m → l' ≤ p) ∧\n    (∀ (m u p r : Nat), p ≤ 96 * m → u < 2 * p → 2 * r ≤ u → r ≤ 96 * m) ∧\n      (∀ (m h v z a b c d : Nat),\n          a ≤ 96 * m →\n            b ≤ 96 * m → c ≤ 96 * m → d ≤ 96 * m → h + v + z ≤ a + b + c + d + 4 * m → h + v + 2 * z ≤ 776 * m) ∧\n        (∀ (m x y : Nat), y + m ≤ x → x ≤ 776 * m → 776 * y ≤ 775 * x) ∧\n          (∀ (n x y dx dy d B s t u cut : Nat),\n              x + y = n →\n                dx + dy = d + cut →\n                  x + 4 * t * B ≤ dx * B →\n                    y + 4 * u * B ≤ dy * B → 4 * s + cut ≤ 4 * t + 4 * u → n + 4 * s * B ≤ d * B) ∧\n            ∀ (B p h d n a : Nat),\n              n = 3 * h + d →\n                2 * h ≤ 2 * p + 5 * d → p ≤ B * a → a ≤ 10 * d → (3 * (20 * B + 5) + 2) * h ≤ (20 * B + 5) * n",
+  "statement_sha256": "99a30a72a5fd0871ea861397620453928e0549dad8dbf3ac75d65a612a7d545f",
+  "axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
