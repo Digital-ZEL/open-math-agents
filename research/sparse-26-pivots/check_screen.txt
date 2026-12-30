@@ -1,0 +1,1 @@
+3087 distinct residuals, 33416 admissible columns, 9261 independent-set union comparisons. All matched.

@@ -1,0 +1,4 @@
+degree limit width profiles packable low_graphs extensions survivors
+8 50 7 304 56 912 5 0
+9 58 8 11 7 47 0 0
+9 60 7 56 8 27 0 0
