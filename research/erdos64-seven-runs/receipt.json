@@ -1,0 +1,25 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Runs",
+      "sha256": "61522a0156fd37a7c0c3f5048b6cd03e1487e40f6ace95fe2ba815b7032696b8",
+      "replay": "replaying Runs"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "032ad379fdfc1e79c2837244514685bdfce8fa182322a9580f14caca5c0d518f",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Seven.ranges",
+  "statement": "Seven.ranges :\n  ((List.range 11).all fun i => Seven.many (i + 9)) = true ∧ ((List.range 8).all fun i => Seven.small (i + 1)) = true",
+  "statement_sha256": "d8075d9952da06cbe0a942974736a8653761ac592f7f281f108303094b1a7f0f",
+  "axioms": [
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
