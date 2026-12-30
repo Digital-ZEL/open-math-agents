@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Blocks",
+      "sha256": "f653d37750468f53753cc4e7a8a454d3d7a9eb5ca41a81c8deafa249ee2d37d9"
+    }
+  ],
+  "theorem": "SparseHalf.cyclic13",
+  "statement_sha256": "da29eedcfebcf650555e897209dde6fd95bc829309d347a5feef9215133b9374"
+}
