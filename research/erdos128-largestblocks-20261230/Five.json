@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Five",
+      "sha256": "7809a5d120730b54e00620bac031d07ca39bf9c03cc9178d8c3171dd99de6850"
+    }
+  ],
+  "theorem": "SparseHalf.fiveBudget",
+  "statement_sha256": "9c4cb9ad3652c47c7c6989a859df29d30380af4cd333fa5a6862d47dfaef518c"
+}
