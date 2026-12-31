@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ReverseArms",
+      "sha256": "f5271dc951b309525a0074c4ebbc28eb50342b3d9ef5b98884ec58421af0960c"
+    }
+  ],
+  "theorem": "ReverseArms.certificate",
+  "statement_sha256": "4d49027ecd14890cf94e6603f2465d33dacee5d7ab3a3a80d36915ed132ad6b0"
+}

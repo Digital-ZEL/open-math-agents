@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "ReverseArms",
+      "sha256": "f5271dc951b309525a0074c4ebbc28eb50342b3d9ef5b98884ec58421af0960c",
+      "replay": "replaying ReverseArms"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "af094bfa6eaf705e7cccedc571aaa71c09fd6861a2761f601ad784fe47d6eb6d",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "ReverseArms.certificate",
+  "statement": "ReverseArms.certificate :\n  (∀ (cost : List Nat) (d scale : Nat),\n      cost.length = 100 * d → 0 < d → cost.sum ≤ 3 * d * scale → ∃ x, x ∈ cost ∧ 20 * x ≤ scale) ∧\n    (∀ (mass loss kept n : Nat), n ≤ 8 * mass → 20 * loss ≤ 5 * mass → mass ≤ kept + loss → n ≤ 16 * kept) ∧\n      ∀ (p d l x y w : Nat),\n        2 * l + 20 * d = p →\n          p % 2 = 0 →\n            l ≤ x →\n              x ≤ l + 7 * d →\n                l ≤ y → y ≤ l + 7 * d → w ≤ 4 * d → (x + y + w) % 2 = 0 → ∃ i, i ≤ 10 * d ∧ x + y + w + 2 * i = p",
+  "statement_sha256": "4d49027ecd14890cf94e6603f2465d33dacee5d7ab3a3a80d36915ed132ad6b0",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
