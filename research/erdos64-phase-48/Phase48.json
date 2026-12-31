@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Phase48",
+      "sha256": "e11636452dcb78e3604fc1308dcbebf65262ad0292586a8b75c34686e571e1ed"
+    }
+  ],
+  "theorem": "Phase48.certificate",
+  "statement_sha256": "1a4c10b2f34bbfeb1b999577f52ba1dff6813030953c402dc8e8bd318d7ea24d"
+}

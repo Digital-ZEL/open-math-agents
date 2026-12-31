@@ -1,0 +1,23 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Phase48",
+      "sha256": "e11636452dcb78e3604fc1308dcbebf65262ad0292586a8b75c34686e571e1ed",
+      "replay": "replaying Phase48"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "5b8147836612ec21440db4700a9f89f48731513a1d2ca9722d8d7be51ecb112c",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Phase48.certificate",
+  "statement": "Phase48.certificate :\n  Phase48.pairs.length = 6 ∧\n    (Phase48.pairs.all fun s => (List.range 48).all (Phase48.covers s)) = true ∧ Phase48.covers ([1], [1]) 0 = false",
+  "statement_sha256": "1a4c10b2f34bbfeb1b999577f52ba1dff6813030953c402dc8e8bd318d7ea24d",
+  "axioms": [],
+  "unexpected_axioms": []
+}
