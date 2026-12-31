@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "HubFold",
+      "sha256": "0b7d2d7ab0f30c23c7ad18acc035087a6b773606ff5a61a6dca29561d0a85b00"
+    }
+  ],
+  "theorem": "HubFold.certificate",
+  "statement_sha256": "89ee934ca86d55f631971672b6e9a2da76eb92fd875b87e4a7271c2fb497372b"
+}

@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "HubFold",
+      "sha256": "0b7d2d7ab0f30c23c7ad18acc035087a6b773606ff5a61a6dca29561d0a85b00",
+      "replay": "replaying HubFold"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "869201d55df6ba16da73d897d4741e2fdd883d631b8e8bab463d415beff60cc4",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "HubFold.certificate",
+  "statement": "HubFold.certificate :\n  (∀ (a B : Nat) (xs : List Nat), (∀ (x : Nat), x ∈ xs → x ≤ B) → HubFold.mass a xs + B * a ≤ B * a * 2 ^ xs.length) ∧\n    (∀ (f t x : Nat), 1 ≤ t → f ≤ 4 * (4 * t + t) → x ≤ 5 * f + 4 * t + 1 → x ≤ 105 * t) ∧\n      (∀ (T d z : Nat), 9 * T ≤ d → d ≤ 10 * T → z ≤ 2 * T → 5 * T ≤ d - z ∧ d + z ≤ 12 * T) ∧\n        HubFold.cutNumbers = true ∧\n          (∀ (g a b x y : Int), x = a * g → y = b * g → 2 ∣ a + b → 2 * g ∣ x + y) ∧\n            (∀ (p g m : Nat), 500 * (g - 1) ≤ 191 * p → 3 * m ≤ g → 1500 * (m - 3) ≤ 191 * p ∧ (p ≤ 120 → g < 48)) ∧\n              (∀ (p l : Nat), p ≤ 120 → 46 ≤ l → ¬500 * l ≤ 191 * p) ∧\n                (∀ (j w : Nat),\n                    j ≤ w →\n                      w % 6 = 0 →\n                        j % 2 = 1 →\n                          2 * (j + 1) % 12 = 4 ∨\n                            2 * (j + 1) % 12 = 8 ∨ 2 * (w - j + 1) % 12 = 4 ∨ 2 * (w - j + 1) % 12 = 8) ∧\n                  (∀ (a b : Nat), 1 ≤ a → a ≤ 2 → 1 ≤ b → b ≤ 3 → (a + 3) % 6 ≠ b % 6) ∧\n                    (HubFold.pairs4.length = 10 ∧ HubFold.pairs4.all (HubFold.coverage 4) = true) ∧\n                      HubFold.pairs8.length = 16 ∧ HubFold.pairs8.all (HubFold.coverage 8) = true",
+  "statement_sha256": "89ee934ca86d55f631971672b6e9a2da76eb92fd875b87e4a7271c2fb497372b",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
