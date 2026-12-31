@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "EdgeCount",
+      "sha256": "d1a090dde11bf6499f47fdcfa8f5dbbc422a0b295b09111c3a50ef14d3db04e1"
+    }
+  ],
+  "theorem": "EdgeCount.certificate",
+  "statement_sha256": "b422383797b59bd9f9d9fa1be306582f3ddf357b8380bda0c09d0454b4283276"
+}
