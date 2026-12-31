@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ThreadGains",
+      "sha256": "925c05e5d77d94924d25ec4eae283d88f1a6d76f2b0f5929657f85e6dcd49d3f"
+    }
+  ],
+  "theorem": "ThreadGains.certificate",
+  "statement_sha256": "4d5fd4cb7d7f32ff9b8fb5b99b9aeddedce1d56b0112c8e3e165e42a7c6fa9b5"
+}
