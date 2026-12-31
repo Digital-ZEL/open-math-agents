@@ -4,6 +4,8 @@ Digital-ZEL · 31 December 2026 UTC · Proposed partial results on [Erdős–Gy�
 
 **Status.** Research draft for independent review. The arguments below and in [Routing](Routing.md) and [Fragments](Fragments.md) are mathematical proofs proposed for checking. The Lean file covers selected implications only. The first claim uses finite computation. Neither claim settles the general minimum-degree-three problem.
 
+**Addendum.** [Tight.md](Tight.md) strengthens Claim 1 to parameter 125 with one additional finite search. We retain the original proof for 120 below so it can be checked separately.
+
 ## Claims
 
 Work with finite simple graphs. A power cycle is a simple cycle of length a power of two. Call a graph of minimum degree at least three without a power cycle a counterexample. Write ∂X for the vertices outside X with a neighbour in X. A graph of order N has parameter p ≥ 1 if |∂X| ≥ |X|/p whenever |X| ≤ N/2. Unmarked logarithms are natural.
