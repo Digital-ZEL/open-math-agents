@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "DyadicLinks",
+      "sha256": "4cf67a0933789e2fdfce68ece336d276b4fdd0a6139ff4d274c0900081836bcf",
+      "replay": "replaying DyadicLinks"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "da0159a22f5af806f5069933801e37cdf97269ea6e2aaee2d9323570067f9be0",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "DyadicLinks.certificate",
+  "statement": "DyadicLinks.certificate :\n  (∀ (A : Int → Prop) (u : Int), A 0 → (∃ j, ¬A (↑j * u)) → ∃ x, A x ∧ ¬A (x + u)) ∧\n    ∀ (target base d r low high : Nat),\n      0 < d →\n        base + 2 * d * r = target → 2 * d * low ≤ target - base → target - base ≤ 2 * d * high → low ≤ r ∧ r ≤ high",
+  "statement_sha256": "9920f371632f2a57841057ab4d4f01b449a7d5958949a717b5325b3f7e7b24e2",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
