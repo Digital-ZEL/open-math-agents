@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "HubRoutes",
+      "sha256": "f30a416d8327b1477f7b7f0c65f0d042e0fbe99c7cd69cf31cc757c681e5590b"
+    }
+  ],
+  "theorem": "HubRoutes.certificate",
+  "statement_sha256": "77aad259dedccc4f63fa799ce41c3f9feda8a3f7ad6d5c627e7f390cf6779836"
+}
