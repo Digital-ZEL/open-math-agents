@@ -1,0 +1,65 @@
+{
+  "11": {
+    "sha256": "06a846d87a75ef3adba62a87b77ed1ed4b6f2799e60721c688f3aec936a8fe32",
+    "profiles": 30820332,
+    "rectangle_visits": 676028915,
+    "support_visits": 676028915,
+    "terminals": 4,
+    "cores_with_profiles": 6937,
+    "cores_with_terminals": 1
+  },
+  "20": {
+    "sha256": "f95b3a5091df9fc86af094923f7edd3010c0a5f7c12318ed33b402a6d764c005",
+    "profiles": 4695983,
+    "rectangle_visits": 183073413,
+    "support_visits": 183073413,
+    "terminals": 0,
+    "cores_with_profiles": 4756,
+    "cores_with_terminals": 0
+  },
+  "21": {
+    "sha256": "f5516c8206b6635708ce8d3bea406a8cd6f485ab810cc731db8161b940fc362a",
+    "profiles": 38809257,
+    "rectangle_visits": 839471703,
+    "support_visits": 839471703,
+    "terminals": 0,
+    "cores_with_profiles": 6944,
+    "cores_with_terminals": 0
+  },
+  "22": {
+    "sha256": "7ec756d6f6df9f58199c18e8fc26aefec8837223b6be0ea925f383698e7091de",
+    "profiles": 10645989,
+    "rectangle_visits": 469315644,
+    "support_visits": 469315644,
+    "terminals": 0,
+    "cores_with_profiles": 8880,
+    "cores_with_terminals": 0
+  },
+  "30": {
+    "sha256": "e65a2add009bf3abbf9593b31eac2481d695ef2b1d77656baf5219db1fa42397",
+    "profiles": 6566250,
+    "rectangle_visits": 166837471,
+    "support_visits": 166837471,
+    "terminals": 0,
+    "cores_with_profiles": 4723,
+    "cores_with_terminals": 0
+  },
+  "31": {
+    "sha256": "68ec70e8c6c70de4689fdb804e15120644df3f840d8c5e321d9bef57c5e2b15c",
+    "profiles": 3477488,
+    "rectangle_visits": 150140316,
+    "support_visits": 150140316,
+    "terminals": 0,
+    "cores_with_profiles": 6902,
+    "cores_with_terminals": 0
+  },
+  "40": {
+    "sha256": "29faf6c5f03122a1d18a48e9ffec74b06ec26a195a9bf2c078b547e895c18cdd",
+    "profiles": 827555,
+    "rectangle_visits": 30261212,
+    "support_visits": 30261212,
+    "terminals": 0,
+    "cores_with_profiles": 4713,
+    "cores_with_terminals": 0
+  }
+}
