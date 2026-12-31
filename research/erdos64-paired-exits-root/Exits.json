@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Exits",
+      "sha256": "27bb8c0d1e24dea7f03d449f861324f99bc0da6ac9dcfe97d3516d82860f63a9"
+    }
+  ],
+  "theorem": "Exits.certificate",
+  "statement_sha256": "1c0acada930baf1f9973cfb64b7e860d3f9d14e1f30fda64df62c19cd202a8a9"
+}
