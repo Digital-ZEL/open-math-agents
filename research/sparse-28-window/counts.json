@@ -1,0 +1,164 @@
+{
+  "19": {
+    "sha256": "60c1d9d1c9a5ab7bebc766e731d21b43f4fc53afe3824fa3e7aefc8c43328c20",
+    "by_edges": {
+      "19": {
+        "cores": 192321,
+        "passed": 35241,
+        "profiles": 815329,
+        "projected": 107603,
+        "terminals": 5,
+        "visits": 221557855
+      },
+      "20": {
+        "cores": 157719,
+        "passed": 1678,
+        "profiles": 6463,
+        "projected": 3820,
+        "terminals": 0,
+        "visits": 14906130
+      },
+      "21": {
+        "cores": 108981,
+        "passed": 3,
+        "profiles": 7,
+        "projected": 3,
+        "terminals": 0,
+        "visits": 25
+      },
+      "22": {
+        "cores": 64346,
+        "passed": 0,
+        "profiles": 0,
+        "projected": 0,
+        "terminals": 0,
+        "visits": 0
+      },
+      "23": {
+        "cores": 33177,
+        "passed": 0,
+        "profiles": 0,
+        "projected": 0,
+        "terminals": 0,
+        "visits": 0
+      },
+      "24": {
+        "cores": 15417,
+        "passed": 0,
+        "profiles": 0,
+        "projected": 0,
+        "terminals": 0,
+        "visits": 0
+      },
+      "25": {
+        "cores": 6608,
+        "passed": 0,
+        "profiles": 0,
+        "projected": 0,
+        "terminals": 0,
+        "visits": 0
+      },
+      "26": {
+        "cores": 2710,
+        "passed": 0,
+        "profiles": 0,
+        "projected": 0,
+        "terminals": 0,
+        "visits": 0
+      },
+      "27": {
+        "cores": 1068,
+        "passed": 0,
+        "profiles": 0,
+        "projected": 0,
+        "terminals": 0,
+        "visits": 0
+      },
+      "28": {
+        "cores": 420,
+        "passed": 0,
+        "profiles": 0,
+        "projected": 0,
+        "terminals": 0,
+        "visits": 0
+      },
+      "29": {
+        "cores": 158,
+        "passed": 0,
+        "profiles": 0,
+        "projected": 0,
+        "terminals": 0,
+        "visits": 0
+      },
+      "30": {
+        "cores": 67,
+        "passed": 0,
+        "profiles": 0,
+        "projected": 0,
+        "terminals": 0,
+        "visits": 0
+      },
+      "31": {
+        "cores": 24,
+        "passed": 0,
+        "profiles": 0,
+        "projected": 0,
+        "terminals": 0,
+        "visits": 0
+      },
+      "32": {
+        "cores": 10,
+        "passed": 0,
+        "profiles": 0,
+        "projected": 0,
+        "terminals": 0,
+        "visits": 0
+      },
+      "33": {
+        "cores": 4,
+        "passed": 0,
+        "profiles": 0,
+        "projected": 0,
+        "terminals": 0,
+        "visits": 0
+      },
+      "34": {
+        "cores": 2,
+        "passed": 0,
+        "profiles": 0,
+        "projected": 0,
+        "terminals": 0,
+        "visits": 0
+      },
+      "35": {
+        "cores": 1,
+        "passed": 0,
+        "profiles": 0,
+        "projected": 0,
+        "terminals": 0,
+        "visits": 0
+      },
+      "36": {
+        "cores": 1,
+        "passed": 0,
+        "profiles": 0,
+        "projected": 0,
+        "terminals": 0,
+        "visits": 0
+      }
+    }
+  },
+  "18": {
+    "sha256": "7bea1244c05778ac6934533516c2c195cf8b904d71348e9c0f91bf36eab32f97",
+    "by_edges": {
+      "18": {
+        "cores": 196996,
+        "passed": 116754,
+        "profiles": 23758769,
+        "projected": 13833508,
+        "terminals": 346,
+        "visits": 10797515313
+      }
+    }
+  }
+}
