@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "ThreadGains",
+      "sha256": "925c05e5d77d94924d25ec4eae283d88f1a6d76f2b0f5929657f85e6dcd49d3f",
+      "replay": "replaying ThreadGains"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "e38290cb06d9770175713d899096fcc4424023f980f447bf6d3a3ab434b885a6",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "ThreadGains.certificate",
+  "statement": "ThreadGains.certificate :\n  (∀ (l j w : Nat), w < j → j < l → j + (l - j + w) = l - j + (j - w) + 2 * w) ∧\n    (∀ (p h l x y t : Nat),\n        2 * l + 20 * h = p →\n          p % 2 = 0 →\n            l ≤ x →\n              x ≤ l + 7 * h →\n                l ≤ y →\n                  y ≤ l + 7 * h → t ≤ 4 * h → (x + y + t) % 2 = 0 → ∃ i, h ≤ i ∧ i ≤ 10 * h ∧ x + y + t + 2 * i = p) ∧\n      ∀ (i : Nat), 576 ≤ i → ∃ x y, x ≤ i ∧ y ≤ i ∧ 48 * x + 50 * y = 2 * i",
+  "statement_sha256": "4d5fd4cb7d7f32ff9b8fb5b99b9aeddedce1d56b0112c8e3e165e42a7c6fa9b5",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
