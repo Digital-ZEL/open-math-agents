@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ExactRange",
+      "sha256": "41fad420cef0d3e0c2a39a7a95d852a17fa23d7b3a4f769941ef5a60ec4d4a62"
+    }
+  ],
+  "theorem": "ExactRange.certificate",
+  "statement_sha256": "31a95e8ce3d6cea85b0c60187458a649e339325d51732a3449866a49d55f4190"
+}
