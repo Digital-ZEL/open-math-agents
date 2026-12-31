@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Near",
+      "sha256": "9d1ff7ea85f5fa89437a079144440a3e8452dbb4211edf80043daac8f77984b4"
+    }
+  ],
+  "theorem": "Near.certificate",
+  "statement_sha256": "260270e5e20a1042e282e21d7910f6ea8bb34e10687473f5181508113cf7d893"
+}

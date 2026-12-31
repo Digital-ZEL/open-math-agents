@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Near",
+      "sha256": "9d1ff7ea85f5fa89437a079144440a3e8452dbb4211edf80043daac8f77984b4",
+      "replay": "replaying Near"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "be96ae8b9ee1dc3fdd8384f680dd6e4ec01c3e65e3c1889c783c5ffc8013e60c",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Near.certificate",
+  "statement": "Near.certificate :\n  (∀ (x y z : Nat), (x + y + z) % 2 = 0 → x % 2 = 0 ∨ y % 2 = 0 ∨ z % 2 = 0) ∧\n    (∀ (p d l x y w : Nat),\n        2 * l + 20 * d = p →\n          l ≤ x → x ≤ l + 7 * d → l ≤ y → y ≤ l + 7 * d → w ≤ 4 * d → p ≤ x + y + w + 20 * d ∧ x + y + w + 2 * d ≤ p) ∧\n      ∀ (A u Z n : Nat), 100 * A ≤ n → u ≤ Z → 4 * Z ≤ 4 * A + u → u ≤ 2 * A ∧ 8 * u ≤ n",
+  "statement_sha256": "260270e5e20a1042e282e21d7910f6ea8bb34e10687473f5181508113cf7d893",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
