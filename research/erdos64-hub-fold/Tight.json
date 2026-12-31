@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Tight",
+      "sha256": "1338ef073e9ebccf670e4b3e5f943030b270cd818ec3fc39fdcef54036b8abd5"
+    }
+  ],
+  "theorem": "Tight.certificate",
+  "statement_sha256": "0a82557c304d2525f07c7415326b1a1862430544fc522ffd461fc5c9be9cc262"
+}

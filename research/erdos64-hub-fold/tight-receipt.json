@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Tight",
+      "sha256": "1338ef073e9ebccf670e4b3e5f943030b270cd818ec3fc39fdcef54036b8abd5",
+      "replay": "replaying Tight"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "58a8c19641d456fffba46ede172f989a63719a276474a12b65847262142985cc",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Tight.certificate",
+  "statement": "Tight.certificate :\n  (∀ (p g m : Nat), p ≤ 125 → 500 * (g - 1) ≤ 191 * p → 3 * m ≤ g → g ≤ 48 ∧ (m ≥ 16 → m = 16 ∧ g = 48)) ∧\n    (∀ (p l : Nat), p ≤ 125 → 48 ≤ l → ¬500 * l ≤ 191 * p) ∧\n      (∀ (a b w : Nat), 22 ≤ a → 22 ≤ b → 3 ≤ w → a + b + (w - 1) ≤ 47 → w ≤ 4 ∧ (a = 22 ∨ b = 22)) ∧\n        ∀ (j i : Nat),\n          1 ≤ i →\n            i ≤ 2 → 2 * (j + i) % 6 = 2 ∨ 2 * (j + i) % 6 = 4 ∨ 2 * (j + (3 - i)) % 6 = 2 ∨ 2 * (j + (3 - i)) % 6 = 4",
+  "statement_sha256": "0a82557c304d2525f07c7415326b1a1862430544fc522ffd461fc5c9be9cc262",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
