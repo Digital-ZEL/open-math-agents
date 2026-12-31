@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "LowPrefix",
+      "sha256": "4e399fe2eb239c41f7bb92c74d678b6edce8b0f502f17302229737a64a55599d"
+    }
+  ],
+  "theorem": "LowPrefix.certificate",
+  "statement_sha256": "2c010c0cb540bab0663ec473a5051afe22c2b7994f556e5d460cfdc4a88c2aba"
+}
