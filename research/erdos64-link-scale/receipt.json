@@ -1,0 +1,26 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "LinkScale",
+      "sha256": "b3abe160dd05fc626b5fbfeb2475fc9724d774ab5dd48880dc7df52683c8a9f7",
+      "replay": "replaying LinkScale"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "d0baca0e0a87b2d1f2601b08f45325f20444b8266b6637da8dbe503f6fff4f8c",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "LinkScale.certificate",
+  "statement": "LinkScale.certificate :\n  (∀ (w m v c : Nat), (w * m * (2 * v) + c) % (2 * w) = c % (2 * w)) ∧\n    (∀ (p q w : Nat), w > 0 → q = p / (2 * w) → 2 * w * q ≤ p ∧ p < 2 * w * q + 2 * w) ∧\n      (∀ (b u f s : Nat),\n          100 * f ≤ b →\n            2 * u ≤ 22 * (s + 2 * f) → 3 * (b - u - f) ≤ s → u + f ≤ b → 100 * (s + 2 * u + 2 * f) ≥ 202 * b) ∧\n        ∀ (x z n : Nat), x ≤ z + 180 * n → z ≤ 45 * n → x ≤ 225 * n",
+  "statement_sha256": "33933cb06c7b7b04e54d958f4e8682f8a34fe228517fb6f40a17d9f0948a351c",
+  "axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
