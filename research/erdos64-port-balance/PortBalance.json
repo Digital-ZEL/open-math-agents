@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "PortBalance",
+      "sha256": "07102de8134dfad71d9b1c4c6fa8752684eb9f604e51ca159d06443ddb6fa1af"
+    }
+  ],
+  "theorem": "PortBalance.certificate",
+  "statement_sha256": "592e787b6aa63bf4f03882bac1a342be12e8b12d1864a7fe8cbc33a6c63ebaf3"
+}
