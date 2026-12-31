@@ -1,0 +1,1405 @@
+{
+  "60": {
+    "weights": 13,
+    "admitted": 6,
+    "passing": 0,
+    "records": {
+      "2222233": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "222222": {
+        "labeled": 10,
+        "passing": 0,
+        "padded": 37,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "12233333": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 357,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "1222333": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "11333333": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 357,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "1123333": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      }
+    }
+  },
+  "61": {
+    "weights": 25,
+    "admitted": 15,
+    "passing": 1,
+    "records": {
+      "2222333": {
+        "labeled": 388,
+        "passing": 24,
+        "padded": 100,
+        "weighted": 1,
+        "least_edges": 9,
+        "check": {
+          "required": 8,
+          "types": 50,
+          "words": 57,
+          "local": 22,
+          "retained": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "signatures": 0,
+          "prefixes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete": 0
+        }
+      },
+      "222223": {
+        "labeled": 40,
+        "passing": 0,
+        "padded": 37,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "12333333": {
+        "labeled": 1080,
+        "passing": 0,
+        "padded": 357,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "1223333": {
+        "labeled": 158,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "122233": {
+        "labeled": 12,
+        "passing": 0,
+        "padded": 37,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "1133333": {
+        "labeled": 20,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "112333": {
+        "labeled": 1,
+        "passing": 0,
+        "padded": 37,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "22223333+5": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 357,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "2222233+5": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "222222+5": {
+        "labeled": 10,
+        "passing": 0,
+        "padded": 37,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "123333333+5": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 1444,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "12233333+5": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 357,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "1222333+5": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "11333333+5": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 357,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "1123333+5": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      }
+    }
+  },
+  "62": {
+    "weights": 52,
+    "admitted": 36,
+    "passing": 6,
+    "records": {
+      "2223333": {
+        "labeled": 4945,
+        "passing": 1122,
+        "padded": 100,
+        "weighted": 31,
+        "least_edges": 8,
+        "check": {
+          "required": 8,
+          "types": 52,
+          "words": 111,
+          "local": 35,
+          "retained": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "signatures": 0,
+          "prefixes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete": 0
+        }
+      },
+      "222233": {
+        "labeled": 268,
+        "passing": 64,
+        "padded": 37,
+        "weighted": 22,
+        "least_edges": 7,
+        "check": {
+          "required": 12,
+          "types": 46,
+          "words": 427,
+          "local": 256,
+          "retained": 11,
+          "sha256": "351c83dc76eb96da2fd2ad66ef902ef5b6fe4ba368c00e4b91cc5b087dee1789",
+          "signatures": 9,
+          "prefixes": [
+            11,
+            11,
+            23,
+            53,
+            238,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete": 0
+        }
+      },
+      "22222": {
+        "labeled": 10,
+        "passing": 10,
+        "padded": 14,
+        "weighted": 1,
+        "least_edges": 6,
+        "check": {
+          "required": 16,
+          "types": 22,
+          "words": 102,
+          "local": 83,
+          "retained": 19,
+          "sha256": "7921834bbd3066143cc664d3a4322aac9512d20b80054a95fbaafa45303a2145",
+          "signatures": 19,
+          "prefixes": [
+            19,
+            19,
+            57,
+            141,
+            2165,
+            4252,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete": 0
+        }
+      },
+      "13333333": {
+        "labeled": 58590,
+        "passing": 14490,
+        "padded": 357,
+        "weighted": 10,
+        "least_edges": 10,
+        "check": {
+          "required": 4,
+          "types": 40,
+          "words": 5,
+          "local": 4,
+          "retained": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "signatures": 0,
+          "prefixes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete": 0
+        }
+      },
+      "1233333": {
+        "labeled": 2815,
+        "passing": 130,
+        "padded": 100,
+        "weighted": 7,
+        "least_edges": 8,
+        "check": {
+          "required": 8,
+          "types": 60,
+          "words": 601,
+          "local": 286,
+          "retained": 23,
+          "sha256": "305d466d514950177ce3153d1e1d85318904b4c1bf11445a650abc5a785bbc56",
+          "signatures": 15,
+          "prefixes": [
+            23,
+            23,
+            58,
+            235,
+            1700,
+            778,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete": 0
+        }
+      },
+      "122333": {
+        "labeled": 154,
+        "passing": 0,
+        "padded": 37,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "12223": {
+        "labeled": 6,
+        "passing": 0,
+        "padded": 14,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "113333": {
+        "labeled": 63,
+        "passing": 0,
+        "padded": 37,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "11233": {
+        "labeled": 3,
+        "passing": 0,
+        "padded": 14,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "1122": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 7,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "1113": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 7,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "22233333+5": {
+        "labeled": 1260,
+        "passing": 0,
+        "padded": 357,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "2222333+5": {
+        "labeled": 388,
+        "passing": 24,
+        "padded": 100,
+        "weighted": 1,
+        "least_edges": 9,
+        "check": {
+          "required": 8,
+          "types": 94,
+          "words": 2510,
+          "local": 416,
+          "retained": 12,
+          "sha256": "9bbb76c49d90ac1286e1117ee5154f7681a5bd412e8adabae048a69adbc6d603",
+          "signatures": 12,
+          "prefixes": [
+            12,
+            12,
+            18,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete": 0
+        }
+      },
+      "222223+5": {
+        "labeled": 40,
+        "passing": 0,
+        "padded": 37,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "12333333+5": {
+        "labeled": 1080,
+        "passing": 0,
+        "padded": 357,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "1223333+5": {
+        "labeled": 158,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "122233+5": {
+        "labeled": 12,
+        "passing": 0,
+        "padded": 37,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "1133333+5": {
+        "labeled": 20,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "112333+5": {
+        "labeled": 1,
+        "passing": 0,
+        "padded": 37,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "222333333+55": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 1444,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "22223333+6": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 357,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "22223333+55": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 357,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "2222233+6": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "2222233+55": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "222222+6": {
+        "labeled": 10,
+        "passing": 0,
+        "padded": 37,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "222222+55": {
+        "labeled": 10,
+        "passing": 0,
+        "padded": 37,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "123333333+6": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 1444,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "123333333+55": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 1444,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "12233333+6": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 357,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "12233333+55": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 357,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "1222333+6": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "1222333+55": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "11333333+6": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 357,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "11333333+55": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 357,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "1123333+6": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "1123333+55": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      }
+    }
+  },
+  "63": {
+    "weights": 89,
+    "admitted": 64,
+    "passing": 17,
+    "records": {
+      "2233333": {
+        "labeled": 25585,
+        "passing": 21590,
+        "padded": 100,
+        "weighted": 308,
+        "least_edges": 7,
+        "check": {
+          "required": 8,
+          "types": 51,
+          "words": 77,
+          "local": 37,
+          "retained": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "signatures": 0,
+          "prefixes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete": 0
+        }
+      },
+      "222333": {
+        "labeled": 1135,
+        "passing": 685,
+        "padded": 37,
+        "weighted": 103,
+        "least_edges": 6,
+        "check": {
+          "required": 12,
+          "types": 50,
+          "words": 614,
+          "local": 391,
+          "retained": 28,
+          "sha256": "fc6420342c1350038ca83f7c3595e28e9f5af487f67f6ab5c46e49c48a931764",
+          "signatures": 25,
+          "prefixes": [
+            28,
+            28,
+            66,
+            240,
+            3544,
+            3770,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete": 0
+        }
+      },
+      "22223": {
+        "labeled": 70,
+        "passing": 46,
+        "padded": 14,
+        "weighted": 12,
+        "least_edges": 5,
+        "check": {
+          "required": 16,
+          "types": 36,
+          "words": 179,
+          "local": 156,
+          "retained": 24,
+          "sha256": "d7dad0cde019cd45f16dc21ce3308388ef4df07bfb3a3738d6af6a365b66d5b9",
+          "signatures": 24,
+          "prefixes": [
+            24,
+            24,
+            72,
+            150,
+            178,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete": 0
+        }
+      },
+      "1333333": {
+        "labeled": 18105,
+        "passing": 10260,
+        "padded": 100,
+        "weighted": 56,
+        "least_edges": 7,
+        "check": {
+          "required": 8,
+          "types": 40,
+          "words": 95,
+          "local": 71,
+          "retained": 7,
+          "sha256": "889388b1b501d15e8e0174b142e2ff4d08c54a873248d453493b1011791d625e",
+          "signatures": 6,
+          "prefixes": [
+            7,
+            7,
+            20,
+            95,
+            1194,
+            11498,
+            6642,
+            0,
+            0,
+            0
+          ],
+          "complete": 0
+        }
+      },
+      "123333": {
+        "labeled": 895,
+        "passing": 369,
+        "padded": 37,
+        "weighted": 103,
+        "least_edges": 6,
+        "check": {
+          "required": 12,
+          "types": 60,
+          "words": 2030,
+          "local": 1329,
+          "retained": 336,
+          "sha256": "80f8aa8d6e9e065aac7afdd9bd58f9ec182ff930e0282865837ad423b1eb0f51",
+          "signatures": 242,
+          "prefixes": [
+            336,
+            336,
+            935,
+            5041,
+            81400,
+            150284,
+            35580,
+            0,
+            0,
+            0
+          ],
+          "complete": 0
+        }
+      },
+      "12233": {
+        "labeled": 57,
+        "passing": 13,
+        "padded": 14,
+        "weighted": 19,
+        "least_edges": 5,
+        "check": {
+          "required": 16,
+          "types": 60,
+          "words": 3709,
+          "local": 3252,
+          "retained": 1068,
+          "sha256": "eb9762208082973970c8d9550b9044efeb91eef060eb709595631a6e727ff4f8",
+          "signatures": 732,
+          "prefixes": [
+            1068,
+            1068,
+            3071,
+            11291,
+            93219,
+            74711,
+            180,
+            0,
+            0,
+            0
+          ],
+          "complete": 0
+        }
+      },
+      "1222": {
+        "labeled": 3,
+        "passing": 3,
+        "padded": 7,
+        "weighted": 4,
+        "least_edges": 4,
+        "check": {
+          "required": 19,
+          "types": 30,
+          "words": 215,
+          "local": 210,
+          "retained": 117,
+          "sha256": "997d805db44f93a453930f7a16274f8cef6434bdf48ed1cf210a307d2f3b840d",
+          "signatures": 108,
+          "prefixes": [
+            117,
+            117,
+            452,
+            3593,
+            11231,
+            1438,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete": 0
+        }
+      },
+      "11333": {
+        "labeled": 43,
+        "passing": 6,
+        "padded": 14,
+        "weighted": 6,
+        "least_edges": 6,
+        "check": {
+          "required": 16,
+          "types": 40,
+          "words": 686,
+          "local": 628,
+          "retained": 508,
+          "sha256": "4eeb7d551fdab073682765048fe930d91162563719348c34ca29c638c41360ff",
+          "signatures": 400,
+          "prefixes": [
+            508,
+            508,
+            1692,
+            17012,
+            153990,
+            17235,
+            590,
+            0,
+            0,
+            0
+          ],
+          "complete": 0
+        }
+      },
+      "1123": {
+        "labeled": 3,
+        "passing": 0,
+        "padded": 7,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "111": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 3,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "22333333+5": {
+        "labeled": 126910,
+        "passing": 88890,
+        "padded": 357,
+        "weighted": 231,
+        "least_edges": 9,
+        "check": {
+          "required": 4,
+          "types": 95,
+          "words": 26,
+          "local": 7,
+          "retained": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "signatures": 0,
+          "prefixes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete": 0
+        }
+      },
+      "2223333+5": {
+        "labeled": 4945,
+        "passing": 1278,
+        "padded": 100,
+        "weighted": 35,
+        "least_edges": 8,
+        "check": {
+          "required": 8,
+          "types": 97,
+          "words": 2571,
+          "local": 654,
+          "retained": 52,
+          "sha256": "0307630849b9400a133402e7272e6c59efbf588e4dc0760081502faab4961c48",
+          "signatures": 52,
+          "prefixes": [
+            52,
+            52,
+            90,
+            203,
+            1138,
+            4366,
+            420,
+            900,
+            1560,
+            1560
+          ],
+          "complete": 0
+        }
+      },
+      "222233+5": {
+        "labeled": 268,
+        "passing": 64,
+        "padded": 37,
+        "weighted": 22,
+        "least_edges": 7,
+        "check": {
+          "required": 12,
+          "types": 86,
+          "words": 9322,
+          "local": 5597,
+          "retained": 1618,
+          "sha256": "aa28927339dc8e4750e6f0af3f326a360f0d9f40f5b68dc3529f85b5aeb73996",
+          "signatures": 1051,
+          "prefixes": [
+            1618,
+            1618,
+            3422,
+            14132,
+            810,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete": 0
+        }
+      },
+      "22222+5": {
+        "labeled": 10,
+        "passing": 10,
+        "padded": 14,
+        "weighted": 1,
+        "least_edges": 6,
+        "check": {
+          "required": 16,
+          "types": 41,
+          "words": 795,
+          "local": 739,
+          "retained": 493,
+          "sha256": "f68036e14061988632aa2de3dc285b5a0668ed02f9cc1714bddd8f7fc2e1c18d",
+          "signatures": 468,
+          "prefixes": [
+            493,
+            493,
+            1161,
+            4591,
+            22712,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete": 0
+        }
+      },
+      "13333333+5": {
+        "labeled": 58590,
+        "passing": 15750,
+        "padded": 357,
+        "weighted": 13,
+        "least_edges": 10,
+        "check": {
+          "required": 4,
+          "types": 75,
+          "words": 26,
+          "local": 24,
+          "retained": 1,
+          "sha256": "849207e5a60ebffb0ee670a009d538c7bd712af7b1c221878e1fd70e6c58e34a",
+          "signatures": 1,
+          "prefixes": [
+            1,
+            1,
+            2,
+            10,
+            81,
+            196,
+            120,
+            60,
+            60,
+            60
+          ],
+          "complete": 0
+        }
+      },
+      "1233333+5": {
+        "labeled": 2815,
+        "passing": 300,
+        "padded": 100,
+        "weighted": 13,
+        "least_edges": 8,
+        "check": {
+          "required": 8,
+          "types": 113,
+          "words": 12950,
+          "local": 7622,
+          "retained": 2980,
+          "sha256": "32fe434d8613dfba71c1658cae11b8f8650b5f8cf7a560f8e196234b833805af",
+          "signatures": 1311,
+          "prefixes": [
+            2980,
+            2980,
+            5420,
+            21722,
+            294657,
+            1051126,
+            327415,
+            14436,
+            17726,
+            17726
+          ],
+          "complete": 0
+        }
+      },
+      "122333+5": {
+        "labeled": 154,
+        "passing": 6,
+        "padded": 37,
+        "weighted": 4,
+        "least_edges": 8,
+        "check": {
+          "required": 12,
+          "types": 121,
+          "words": 143142,
+          "local": 106401,
+          "retained": 58105,
+          "sha256": "ace07ceb247c4c880b5741c20c3d9220b7452d572cae4524c536f554b0f69f4a",
+          "signatures": 19381,
+          "prefixes": [
+            58105,
+            58105,
+            124643,
+            566552,
+            1728034,
+            2600879,
+            644931,
+            245331,
+            88198,
+            88198
+          ],
+          "complete": 0
+        }
+      },
+      "12223+5": {
+        "labeled": 6,
+        "passing": 0,
+        "padded": 14,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "113333+5": {
+        "labeled": 63,
+        "passing": 0,
+        "padded": 37,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "11233+5": {
+        "labeled": 3,
+        "passing": 0,
+        "padded": 14,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "1122+5": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 7,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "1113+5": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 7,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "22233333+6": {
+        "labeled": 1260,
+        "passing": 0,
+        "padded": 357,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "22233333+55": {
+        "labeled": 1260,
+        "passing": 0,
+        "padded": 357,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "2222333+6": {
+        "labeled": 388,
+        "passing": 24,
+        "padded": 100,
+        "weighted": 1,
+        "least_edges": 9,
+        "check": {
+          "required": 8,
+          "types": 96,
+          "words": 1807,
+          "local": 1024,
+          "retained": 46,
+          "sha256": "a02ee0a14f3062f9ae15a1bcda097b5b4a03ebc1d5682e0998b6ac7d1cfd7d7b",
+          "signatures": 46,
+          "prefixes": [
+            46,
+            46,
+            71,
+            50,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "complete": 0
+        }
+      },
+      "2222333+55": {
+        "labeled": 388,
+        "passing": 24,
+        "padded": 100,
+        "weighted": 1,
+        "least_edges": 9,
+        "check": {
+          "required": 8,
+          "types": 132,
+          "words": 71433,
+          "local": 13958,
+          "retained": 5371,
+          "sha256": "d1046882bf43018a7d1125b08bfc4c630dbe5991f2b557146cebdd4c31634f5e",
+          "signatures": 3550,
+          "prefixes": [
+            5371,
+            5371,
+            12545,
+            25820,
+            83067,
+            43054,
+            12463,
+            3765,
+            4314,
+            4314
+          ],
+          "complete": 0
+        }
+      },
+      "222223+6": {
+        "labeled": 40,
+        "passing": 0,
+        "padded": 37,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "222223+55": {
+        "labeled": 40,
+        "passing": 0,
+        "padded": 37,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "133333333+6": {
+        "labeled": 10080,
+        "passing": 0,
+        "padded": 1444,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "133333333+55": {
+        "labeled": 10080,
+        "passing": 0,
+        "padded": 1444,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "12333333+6": {
+        "labeled": 1080,
+        "passing": 0,
+        "padded": 357,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "12333333+55": {
+        "labeled": 1080,
+        "passing": 0,
+        "padded": 357,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "1223333+6": {
+        "labeled": 158,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "1223333+55": {
+        "labeled": 158,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "122233+6": {
+        "labeled": 12,
+        "passing": 0,
+        "padded": 37,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "122233+55": {
+        "labeled": 12,
+        "passing": 0,
+        "padded": 37,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "1133333+6": {
+        "labeled": 20,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "1133333+55": {
+        "labeled": 20,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "112333+6": {
+        "labeled": 1,
+        "passing": 0,
+        "padded": 37,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "112333+55": {
+        "labeled": 1,
+        "passing": 0,
+        "padded": 37,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "222333333+56": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 1444,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "222333333+555": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 1444,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "22223333+56": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 357,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "22223333+555": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 357,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "2222233+7": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "2222233+56": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "2222233+555": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "222222+7": {
+        "labeled": 10,
+        "passing": 0,
+        "padded": 37,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "222222+56": {
+        "labeled": 10,
+        "passing": 0,
+        "padded": 37,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "222222+555": {
+        "labeled": 10,
+        "passing": 0,
+        "padded": 37,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "123333333+56": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 1444,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "123333333+555": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 1444,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "12233333+7": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 357,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "12233333+56": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 357,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "12233333+555": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 357,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "1222333+7": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "1222333+56": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "1222333+555": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "11333333+7": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 357,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "11333333+56": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 357,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "11333333+555": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 357,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "1123333+7": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "1123333+56": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      },
+      "1123333+555": {
+        "labeled": 0,
+        "passing": 0,
+        "padded": 100,
+        "weighted": 0,
+        "least_edges": null
+      }
+    }
+  }
+}
