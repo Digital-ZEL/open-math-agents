@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "StarCut",
+      "sha256": "53362e811986dd6b75828ed807e0c44e8a10eb3459b299d984646df64c33dd97",
+      "replay": "replaying StarCut"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "616a84f1cb396055419a8e7f3c371aee8daef13b16d75b6d959c69f8713f5a90",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "StarCut.certificate",
+  "statement": "StarCut.certificate :\n  (∀ (d : Nat), 3 ≤ d → 1029 * (7 ^ d - 5 ^ d) ≤ 218 * (d * 7 ^ d)) ∧\n    ∀ (k m g : Nat),\n      1 ≤ m → 3 * m ≤ g → 3528 * (g - 1) ≤ 2180 * k + 1 → 4 * m ≤ k ∧ (k ≤ 17 → m < 4) ∧ 97 * (m - 3) ≤ 20 * k",
+  "statement_sha256": "98cc5b033501178f126ee003f060cb3cca61b887c10bb6fd961b5952a8b40dcc",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
