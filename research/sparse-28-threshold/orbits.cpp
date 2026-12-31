@@ -43,7 +43,7 @@ struct Rule {
 struct Counts {
     Count total = 0, fixed = 0;
     int r, k, m, goal;
-    int neighbors[10] = {}, prev[10], best[10] = {}, d[10], q[10], prior[10], mirror[10];
+    int neighbors[10] = {}, prev[10], best[10] = {}, d[10], q[10] = {}, prior[10], mirror[10];
     int lower[1024] = {}, available[1024] = {}, minSum[1024] = {}, maxSum[1024] = {};
     int val[10], lo[10], hi[10], choices[10], prefix[1024] = {};
     vector<Rule> rules[10];
@@ -221,7 +221,7 @@ int main(int argc, char **argv) {
             throw runtime_error("truncated core list");
         if (i < lo)
             continue;
-        Counts job;
+        Counts job{};
         job.run(g, key);
         if ((eight ? key / 10 == key % 10 : key == 22) && (job.total - job.fixed) % 2)
             throw logic_error("odd orbit remainder");
