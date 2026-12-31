@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "HubRoutes",
+      "sha256": "f30a416d8327b1477f7b7f0c65f0d042e0fbe99c7cd69cf31cc757c681e5590b",
+      "replay": "replaying HubRoutes"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "cc598438fa6cbb4d37b78687a75833fa45057e8ecb8d6379ddc4bba2382f7c56",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "HubRoutes.certificate",
+  "statement": "HubRoutes.certificate :\n  (∀ (p x y z : Fin 6), HubRoutes.good ↑p ↑x ↑y ↑z) ∧\n    (∀ (e a b h : Nat),\n        a % 2 = 0 →\n          b % 2 = 0 →\n            (4 * e + 2 * a + 2 * b) % 4 = 0 ∧\n              (2 * h + 2 * e + b) % 2 = 0 ∧\n                (2 * h + 4 * e + 2 * b + a) % 2 = 0 ∧\n                  4 * e + 2 * a + 2 * b + 2 * (2 * h + 2 * e + b) = 2 * (2 * h + 4 * e + 2 * b + a)) ∧\n      (∀ (p x q : Nat), x ≤ p → p ≤ x + q → x % 6 = p % 6 → ∃ i, i ≤ q ∧ x + 6 * i = p) ∧\n        (∀ (p x q : Nat), x ≤ p → p ≤ x + q → x % 4 = p % 4 → ∃ i, i ≤ q ∧ x + 4 * i = p) ∧\n          ∀ (p x q : Nat), x ≤ p → p ≤ x + q → x % 2 = p % 2 → ∃ i, i ≤ q ∧ x + 2 * i = p",
+  "statement_sha256": "77aad259dedccc4f63fa799ce41c3f9feda8a3f7ad6d5c627e7f390cf6779836",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
