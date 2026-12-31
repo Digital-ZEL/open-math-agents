@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Peel",
+      "sha256": "413fc9fa09c857b3eba9c0fb39c93e8c106dc38e7a36984f57d5c15d0f676d5c",
+      "replay": "replaying Peel"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "5af03d8167c0cd764a1990c2006614881f76566190c2781c687fd2edbedef70b",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Peel.certificate",
+  "statement": "Peel.certificate :\n  Peel.margins = true ∧\n    (∀ (n a t : Nat), 2 * a ≤ n → t ≤ n → t ≤ n - a ∨ a ≤ t ∧ t - a ≤ n - a) ∧\n      (∀ (V M F E : Nat), 3 * V ≤ 2 * M → M ≤ F + E → 3 * V ≤ 2 * (F + E)) ∧\n        (∀ (A F E V X b d : Nat), A ≤ b → F ≤ 2 * d → E ≤ b → 3 * V ≤ 2 * (F + E) → X ≤ A + V → X ≤ 2 * b + 2 * d) ∧\n          (∀ (w p : Nat), w ≤ 2 * p → 3 * w + 2 ≤ 6 * p + 2) ∧ ∀ (a b u : Nat), 2 ≤ u → u ∣ a → u ∣ b → u ∣ a + b",
+  "statement_sha256": "f7ff7bc595ebe59513f14d8de29e7e31e1bc9ebbbc81abcfcc7c88b6dac634f0",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}

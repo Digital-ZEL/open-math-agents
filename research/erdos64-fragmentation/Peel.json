@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Peel",
+      "sha256": "413fc9fa09c857b3eba9c0fb39c93e8c106dc38e7a36984f57d5c15d0f676d5c"
+    }
+  ],
+  "theorem": "Peel.certificate",
+  "statement_sha256": "f7ff7bc595ebe59513f14d8de29e7e31e1bc9ebbbc81abcfcc7c88b6dac634f0"
+}
