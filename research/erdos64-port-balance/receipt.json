@@ -1,0 +1,26 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "PortBalance",
+      "sha256": "07102de8134dfad71d9b1c4c6fa8752684eb9f604e51ca159d06443ddb6fa1af",
+      "replay": "replaying PortBalance"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "a2d2312c719e4e6abbb77c35b54b8305625059734bdeebef6b2ec2f230d68793",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "PortBalance.certificate",
+  "statement": "PortBalance.certificate :\n  (∀ (num den cap err total : Nat), den ≤ cap → num * total ≤ err * den → err * cap < total → num = 0) ∧\n    (∀ (base arc other target : Nat),\n        (arc + other) % 2 = 1 → (base + arc) % 2 = target % 2 ∨ (base + other) % 2 = target % 2) ∧\n      ∀ (a b c x y : Nat), x % 2 = (a + b) % 2 → y % 2 = (b + c) % 2 → (x + y) % 2 = (a + c) % 2",
+  "statement_sha256": "592e787b6aa63bf4f03882bac1a342be12e8b12d1864a7fe8cbc33a6c63ebaf3",
+  "axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
