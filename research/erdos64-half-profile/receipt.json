@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Profile",
+      "sha256": "c29a3f270e7cc59fb1d757f8e01c131175dd60a47a6954dc58e3f649df3060f0",
+      "replay": "replaying Profile"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "7e5c24766f23c8aab86b8bbc43b76f25ae7602ddbe784dbd755990fc5feef963",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Profile.certificate",
+  "statement": "Profile.certificate :\n  Profile.peaks = true ∧\n    (∀ (c : Nat), 11 ≤ c → 252 < 24 * c + 49) ∧\n      (∀ (n a t : Nat), 2 * a ≤ n → t ≤ n → t ≤ n - a ∨ a ≤ t ∧ t - a ≤ n - a) ∧\n        (∀ (r v m d : Nat), 48 * m + v ≤ r → d + 2 * v ≤ 2 * m → 24 * d + 49 * v ≤ r) ∧\n          ∀ (n x y t : Nat), x ≤ y → t ≤ n → 252 * (t + y - x) < n → 252 * t < n",
+  "statement_sha256": "c65a34ed36fe5b7339ade6b60f5f3d602c593d8453e17f0198868f42551567ea",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
