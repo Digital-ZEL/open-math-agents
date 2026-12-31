@@ -1,0 +1,26 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "EdgeCount",
+      "sha256": "d1a090dde11bf6499f47fdcfa8f5dbbc422a0b295b09111c3a50ef14d3db04e1",
+      "replay": "replaying EdgeCount"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "800e9a3606bceb299a866f3c513d4eb0532fae68c1e5a03c4f9408ce49a9686d",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "EdgeCount.certificate",
+  "statement": "EdgeCount.certificate :\n  (∀ (x : Nat) (ys : List Nat), EdgeCount.Step x ys → x * 2 ^ ys.length ≤ ys.getLastD x) ∧\n    (∀ (u f h b : Nat), u ≤ h * b → 4 * (h * b) ≤ 4 * (h * f) + u → u ≤ 2 * (h * f)) ∧\n      ∀ (n u b z : Nat), 100 * u ≤ 52 * n → 100 * b ≤ 14 * n → u + b + z = n → 34 * n ≤ 100 * z",
+  "statement_sha256": "b422383797b59bd9f9d9fa1be306582f3ddf357b8380bda0c09d0454b4283276",
+  "axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
