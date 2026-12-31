@@ -1,0 +1,44 @@
+{
+  "1": {
+    "search": {
+      "sha256": "fa7892c99d5ce4c8555f4abf1dafa0670b95362f9f169e736572e68b8a30beb9",
+      "profiles": 10823327,
+      "rectangle_visits": 392535367,
+      "support_visits": 392542914,
+      "terminals": 33740,
+      "cores_with_profiles": 8889,
+      "cores_with_terminals": 224
+    },
+    "costs": {
+      "10": 539,
+      "11": 2186,
+      "12": 4799,
+      "13": 8119,
+      "14": 8370,
+      "15": 9269,
+      "8": 25,
+      "9": 433
+    }
+  },
+  "2": {
+    "search": {
+      "sha256": "68ff5afff144179579ebd10c1bed9828c382ea6bb174cfebf76f29590f906ddb",
+      "profiles": 3524413,
+      "rectangle_visits": 175118562,
+      "support_visits": 175122115,
+      "terminals": 12319,
+      "cores_with_profiles": 6911,
+      "cores_with_terminals": 187
+    },
+    "costs": {
+      "10": 304,
+      "11": 935,
+      "12": 2185,
+      "13": 2586,
+      "14": 2850,
+      "15": 3098,
+      "8": 9,
+      "9": 352
+    }
+  }
+}
