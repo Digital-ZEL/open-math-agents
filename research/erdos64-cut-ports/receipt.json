@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "CutPorts",
+      "sha256": "04ea5de24469c348285cc0b96e489cf906280d0891786faa2384f9497f1e8436",
+      "replay": "replaying CutPorts"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "a8d7bdb1beedef5cd2a82bf83d817783b0797221e78c1f48c13fe7bc7a666dc6",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "CutPorts.certificate",
+  "statement": "CutPorts.certificate :\n  (∀ (p x y z : Fin 6), CutPorts.good (↑p) (↑x) (↑y) (↑z) 2 ∧ CutPorts.good (↑p) (↑x) (↑y) (↑z) 4) ∧\n    (∀ (e a b h : Nat),\n        a % 2 = 0 →\n          b % 2 = 0 →\n            (4 * e + 2 * a + 2 * b) % 4 = 0 ∧\n              (2 * h + 2 * e + b) % 2 = 0 ∧\n                (2 * h + 4 * e + 2 * b + a) % 2 = 0 ∧\n                  4 * e + 2 * a + 2 * b + 2 * (2 * h + 2 * e + b) = 2 * (2 * h + 4 * e + 2 * b + a)) ∧\n      (∀ (e a b : Nat), a % 2 = 0 → b % 2 = 0 → (8 * e + 4 * a + 4 * b) % 8 = 0) ∧\n        (∀ (b u f s : Nat),\n            100 * f ≤ b →\n              2 * u ≤ 3 * (s + 2 * f) → 3 * (b - u - f) ≤ s → u + f ≤ b → 10 * (s + 2 * u + 2 * f) ≥ 21 * b) ∧\n          (∀ (p x q : Nat), x ≤ p → p ≤ x + q → x % 8 = p % 8 → ∃ i, i ≤ q ∧ x + 8 * i = p) ∧\n            (∀ (p x q : Nat), x ≤ p → p ≤ x + q → x % 6 = p % 6 → ∃ i, i ≤ q ∧ x + 6 * i = p) ∧\n              (∀ (p x q : Nat), x ≤ p → p ≤ x + q → x % 4 = p % 4 → ∃ i, i ≤ q ∧ x + 4 * i = p) ∧\n                ∀ (p x q : Nat), x ≤ p → p ≤ x + q → x % 2 = p % 2 → ∃ i, i ≤ q ∧ x + 2 * i = p",
+  "statement_sha256": "8b7b1f9edbba2da4ac9d376c3f40bd909c32dace86abddbc6b30e60e5dac5d73",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}

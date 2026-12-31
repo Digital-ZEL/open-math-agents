@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "CutPorts",
+      "sha256": "04ea5de24469c348285cc0b96e489cf906280d0891786faa2384f9497f1e8436"
+    }
+  ],
+  "theorem": "CutPorts.certificate",
+  "statement_sha256": "8b7b1f9edbba2da4ac9d376c3f40bd909c32dace86abddbc6b30e60e5dac5d73"
+}
