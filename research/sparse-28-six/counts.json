@@ -1,0 +1,74 @@
+{
+  "60": {
+    "profiles": 125281,
+    "rectangle_visits": 10695839,
+    "support_visits": 10695839,
+    "terminals": 0,
+    "cores_with_profiles": 2742,
+    "sha256": "c3d913abdf771cf7ff92eaf6d9835cf7e593e1ee1a9a141c7a7730eed90852dc"
+  },
+  "51": {
+    "profiles": 792053,
+    "rectangle_visits": 114800005,
+    "support_visits": 114800005,
+    "terminals": 0,
+    "cores_with_profiles": 4695,
+    "sha256": "b3c8dac5fb577ad293dd778991447c1fe81b46517fb943aaeb225107969574e5"
+  },
+  "50": {
+    "profiles": 1748789,
+    "rectangle_visits": 87492309,
+    "support_visits": 87492309,
+    "terminals": 0,
+    "cores_with_profiles": 2766,
+    "sha256": "b8d023a4028f0c486aa91cadbfad451eec4c70120899ad027a49aea6febc36db"
+  },
+  "42": {
+    "profiles": 3426873,
+    "rectangle_visits": 648012916,
+    "support_visits": 648012916,
+    "terminals": 0,
+    "cores_with_profiles": 6884,
+    "sha256": "b45c3a0ec226cf44932a0e27d2a54e336515e14a3482fb1359f9dd9883bbd58b"
+  },
+  "41": {
+    "profiles": 9728344,
+    "rectangle_visits": 761197771,
+    "support_visits": 761197771,
+    "terminals": 0,
+    "cores_with_profiles": 4714,
+    "sha256": "fc2ad3f1885a51efce1aa1cd3281ca5eb51b2b6e1bf90e65233c7e4a4ed9121d"
+  },
+  "40": {
+    "profiles": 11303210,
+    "rectangle_visits": 421412331,
+    "support_visits": 421412331,
+    "terminals": 0,
+    "cores_with_profiles": 2776,
+    "sha256": "28322f36b2d1662b7c971360f70a70a7c11641bb03f8131bebccd561453824eb"
+  },
+  "33": {
+    "profiles": 10645354,
+    "rectangle_visits": 1675246333,
+    "support_visits": 1675246333,
+    "terminals": 0,
+    "cores_with_profiles": 8861,
+    "sha256": "e388741f32757dce6ad00318303db6d2be8bc8773303fa5c084278dc8a012711"
+  },
+  "32": {
+    "profiles": 38870018,
+    "rectangle_visits": 3484776409,
+    "support_visits": 3484776409,
+    "terminals": 0,
+    "cores_with_profiles": 6935,
+    "sha256": "654f883421c7b30cf75ccd54d904337cb71b420a109a0573bde16e11bab29fc7"
+  },
+  "30": {
+    "profiles": 18478734,
+    "rectangle_visits": 179239181,
+    "support_visits": 179239181,
+    "terminals": 0,
+    "cores_with_profiles": 2781,
+    "sha256": "8ae417cb32e1c9c236d1eeedbbf229ee66fe82cd52b77d6badca1b5f32094a7e"
+  }
+}
