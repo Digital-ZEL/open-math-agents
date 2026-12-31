@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "HubLegs",
+      "sha256": "c383f8227efb5b6056ff078bd6cc4f8bee8c3ef77caf04d10067149f111ca95e",
+      "replay": "replaying HubLegs"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "c2f2ff94869d494e7913e3a95605ddaf9bfbddb5495868c6fc314cc298f09c4f",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "HubLegs.certificate",
+  "statement": "HubLegs.certificate :\n  (∀ (q : Int) (xs : List (Int × Int)), (∀ (x : Int × Int), x ∈ xs → q ∣ x.snd - x.fst) → q ∣ HubLegs.delta xs) ∧\n    ∀ (p f m h x y z : Int),\n      2 * m + 40 * h ≤ p - f →\n        p - f ≤ 2 * m + 40 * h + 1 →\n          m ≤ x →\n            m ≤ y →\n              x ≤ m + 7 * h →\n                y ≤ m + 7 * h → -h ≤ z → z ≤ 8 * h → 18 * h ≤ p - (f + x + y + z) ∧ p - (f + x + y + z) ≤ 41 * h + 1",
+  "statement_sha256": "9cdb6dbbd8ecb7658c566cd2af25b08f51e4e079d490bae4c03e68e40654a825",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}

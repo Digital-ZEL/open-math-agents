@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "HubLegs",
+      "sha256": "c383f8227efb5b6056ff078bd6cc4f8bee8c3ef77caf04d10067149f111ca95e"
+    }
+  ],
+  "theorem": "HubLegs.certificate",
+  "statement_sha256": "9cdb6dbbd8ecb7658c566cd2af25b08f51e4e079d490bae4c03e68e40654a825"
+}
