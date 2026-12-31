@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Sparse",
+      "sha256": "8ae1b542541167813bbe823ce555da08a6b50c688844d1b9676f7b28ddc30a19"
+    }
+  ],
+  "theorem": "Sparse.certificate",
+  "statement_sha256": "45d64f764bcf052115111e34babb2f2f1d261940ffe500692043c7e0368cda93"
+}

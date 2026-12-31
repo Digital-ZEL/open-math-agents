@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Sparse",
+      "sha256": "8ae1b542541167813bbe823ce555da08a6b50c688844d1b9676f7b28ddc30a19",
+      "replay": "replaying Sparse"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "c6a9fd96c29c600602cd2c9aa740267a77c7ceb9feedcf1b37d8172e944636ad",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Sparse.certificate",
+  "statement": "Sparse.certificate :\n  7 * 200 < 39 * 36 ∧\n    (∀ (d : Nat), 2 * (24 * d + 49) ≤ 49 * (d + 2)) ∧\n      (∀ (n B M : Nat), 200 * n ≤ 39 * (B * M) → 5 * n ≤ B * M) ∧\n        (∀ (B g m : Nat), 200 * (g - 1) ≤ 39 * B + 200 → 3 * m ≤ g → m - 3 ≤ 13 * B / 200) ∧\n          (∀ (n C bC : Nat), 252 * C ≤ bC → 5 * n ≤ 2 * bC → 2 * (n + C) ≤ bC) ∧\n            (∀ (B Q D s cost : Nat), Q ≤ D → B * D * s ≤ cost → cost < B * Q → s = 0 ∧ 6 * cost + 1 ≤ 6 * (B * D) + 1) ∧\n              ∀ (B w : Nat), 4 * w ≤ B → 4 * (3 * w + 2) ≤ 3 * B + 8",
+  "statement_sha256": "45d64f764bcf052115111e34babb2f2f1d261940ffe500692043c7e0368cda93",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
