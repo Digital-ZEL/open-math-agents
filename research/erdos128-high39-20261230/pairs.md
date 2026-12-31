@@ -15,7 +15,9 @@ For full columns C,D of different owners and any seven-set R in C, deleting R le
 
     39 − d(R) + 2 + 1 + 8 − |R ∩ D| ≥ 16.
 
-Thus the **seven largest entries** among d(i)+1[i in D] for i in C must sum to at most 33. Test both directions. In particular identical full columns are impossible, since even the seven largest degrees alone sum to at least 27.
+Thus the **seven largest entries** among d(i)+1[i in D] for i in C must sum to at most 34. Test both directions.
+
+If two full columns coincide, the seven largest degrees in that column sum to at most 27. This is possible only with two threes and no high row. In that case the other seven columns must supply all 17 high hits. Each can have at most three high rows (four fives already violate the size-dependent caps after filling the remaining places with the smallest available degrees). Each column with three high rows has size at most five and costs at least three missing places. Thus at most two such columns are available, giving at most 2·3 + 5·2 = 16 hits. This excludes repetition.
 
 ## Finite check
 
@@ -40,7 +42,9 @@ For the counts below use these additional pruning rules. A potential new B-edge 
 | Mask multisets | 5,188 | 79,776 |
 | After forced edges, triangle and degree tests | 524 | 14,875 |
 | With at least three individually eligible columns | 281 | 5,976 |
-| Families of the required size passing all pair and capacity tests | 0 | 736 |
+| Families of the required size passing all pair and capacity tests | 0 | 7,418 |
 | Families admitting a completion | 0 | 0 |
 
-As a cross-check, a graph-first enumeration with the earlier additional mask screens and symmetry reduction on the marked H also found no qualifying families. The computation is a finite necessary-condition search, without a formal proof. The all-five high pattern with W ≥ 65 and the cases with fewer high rows are separate.
+The computation is a finite necessary-condition search, without a formal proof. The all-five high pattern with W ≥ 65 and the cases with fewer high rows are separate.
+
+**Correction.** The initial revision subtracted one too many in the two-owner inequality. The corrected cap of 34 requires the separate repetition argument above and increases the final family count from 736 to 7,418. The corrected search still has zero completions.
