@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ThreeCopies",
+      "sha256": "2a3984ed787bd7aa82a8a3c779dda097c7d36feb75d51c30f0f044d49125e6ee"
+    }
+  ],
+  "theorem": "ThreeCopies.certificate",
+  "statement_sha256": "722f79a06ce665e645c58f60712dc66b549c584da33b2e389f29c0594b744254"
+}

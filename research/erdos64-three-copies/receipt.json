@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "ThreeCopies",
+      "sha256": "2a3984ed787bd7aa82a8a3c779dda097c7d36feb75d51c30f0f044d49125e6ee",
+      "replay": "replaying ThreeCopies"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "130f89610d1a183d2dbba80d90516e16b8ea0a08991362f4b9717e40a948ab10",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "ThreeCopies.certificate",
+  "statement": "ThreeCopies.certificate :\n  (∀ (a b l j w c : Nat),\n      w ≤ j →\n        j ≤ l →\n          ↑a + (↑l - ↑j) + ↑c + (↑j - ↑w) + ↑b + 2 * ↑w = ↑a + ↑b + ↑w + ↑l + ↑c ∧\n            ↑a + (↑l - ↑j) + ↑c + (↑j - ↑w) + ↑b + 2 * ↑w + (2 * ↑j - ↑l) = ↑a + ↑b + ↑w + 2 * ↑j + ↑c) ∧\n    ∀ (p m h x y z : Int),\n      2 * m + 40 * h = p →\n        m ≤ x →\n          m ≤ y →\n            x ≤ m + 7 * h → y ≤ m + 7 * h → -h ≤ z → z ≤ 8 * h → 18 * h ≤ p - (x + y + z) ∧ p - (x + y + z) ≤ 41 * h",
+  "statement_sha256": "722f79a06ce665e645c58f60712dc66b549c584da33b2e389f29c0594b744254",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
