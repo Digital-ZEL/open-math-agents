@@ -1,0 +1,56 @@
+{
+  "53": {
+    "oriented": 3306169,
+    "fixed": 0,
+    "profiles": 3306169,
+    "visits_per_program": 1958883688,
+    "terminals": 0,
+    "cores_with_profiles": 6841,
+    "sha256": "bee71dfa5eec2f84feab6a35c93617b21b5094df6fef884d9ff2579ebd6203eb"
+  },
+  "44": {
+    "oriented": 10424520,
+    "fixed": 1590,
+    "profiles": 5213055,
+    "visits_per_program": 2603506277,
+    "terminals": 0,
+    "cores_with_profiles": 8818,
+    "sha256": "fdb643c97489500ee9453582cbf1e318b89609d53d5d03d8a41e3981f52a9da2"
+  },
+  "52": {
+    "oriented": 9376615,
+    "fixed": 0,
+    "profiles": 9376615,
+    "visits_per_program": 2976352707,
+    "terminals": 0,
+    "cores_with_profiles": 4696,
+    "sha256": "4eaee0627f08c796fee412ebf151b95f867f41c3cff5450f58dda1d406472224"
+  },
+  "82": {
+    "oriented": 94971,
+    "fixed": 0,
+    "profiles": 94971,
+    "visits_per_program": 96694738,
+    "terminals": 0,
+    "cores_with_profiles": 2611,
+    "sha256": "bcfc28ea3fc9b7cb3631e155dff9797a20082629163ed9d5cc3ce51bcbb6fc53"
+  },
+  "81": {
+    "oriented": 155313,
+    "fixed": 0,
+    "profiles": 155313,
+    "visits_per_program": 46937208,
+    "terminals": 0,
+    "cores_with_profiles": 1323,
+    "sha256": "3f6a72e09b7bbd6cbd2661932b194f8e7f42b966eaa47b84e343eee0defc348e"
+  },
+  "80": {
+    "oriented": 122075,
+    "fixed": 0,
+    "profiles": 122075,
+    "visits_per_program": 9233521,
+    "terminals": 0,
+    "cores_with_profiles": 436,
+    "sha256": "a5fb684c46c9828b864f59931388d87fbfc4bd530050b6a0b0ae49a952eb18d7"
+  }
+}

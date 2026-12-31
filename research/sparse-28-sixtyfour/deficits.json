@@ -1,0 +1,30 @@
+{
+  "7": {
+    "visited": 100,
+    "no_independent_five": 71
+  },
+  "8": {
+    "visited": 357,
+    "no_independent_five": 179
+  },
+  "9": {
+    "visited": 1444,
+    "no_independent_five": 290
+  },
+  "10": {
+    "visited": 7483,
+    "no_independent_five": 313
+  },
+  "11": {
+    "visited": 16656,
+    "no_independent_five": 1045
+  },
+  "12": {
+    "visited": 38639,
+    "no_independent_five": 692
+  },
+  "13": {
+    "visited": 9038,
+    "no_independent_five": 42
+  }
+}
