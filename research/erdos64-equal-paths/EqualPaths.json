@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "EqualPaths",
+      "sha256": "7c61f414b347f52d710771f1935285703b980517ca0bdb35b54679a6f3029d29"
+    }
+  ],
+  "theorem": "EqualPaths.certificate",
+  "statement_sha256": "0bf974f58a652e16193190317741689279a8adeaf88ab688f99902bb8dc72826"
+}
