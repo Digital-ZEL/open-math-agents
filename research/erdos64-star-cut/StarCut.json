@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "StarCut",
+      "sha256": "53362e811986dd6b75828ed807e0c44e8a10eb3459b299d984646df64c33dd97"
+    }
+  ],
+  "theorem": "StarCut.certificate",
+  "statement_sha256": "98cc5b033501178f126ee003f060cb3cca61b887c10bb6fd961b5952a8b40dcc"
+}
