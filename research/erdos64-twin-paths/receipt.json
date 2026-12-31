@@ -1,0 +1,25 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "TwinPaths",
+      "sha256": "69139e80490cc95de5ed0b7021e6683cd9e900c6f9fbfaa331c27ddd66751aeb",
+      "replay": "replaying TwinPaths"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "40b4fcaa5fe54047934b2fe3a91752b3424e35c5755e8d9058a5ab152907f5d4",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "TwinPaths.certificate",
+  "statement": "TwinPaths.certificate :\n  TwinPaths.counts TwinPaths.small 10 = [0, 1, 2, 3, 3, 2, 0, 0, 0, 0, 0] ∧\n    TwinPaths.counts TwinPaths.medium 22 = [0, 1, 4, 16, 25, 29, 22, 17, 13, 10, 4, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]",
+  "statement_sha256": "67bc3c64fa3ef64cc412a79df368a164cf088a1797b67f512976e307aee04991",
+  "axioms": [
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
