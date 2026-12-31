@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "SiteDensity",
+      "sha256": "d0b364d6f3b42e9d3577ebf3c902514fa9287eb886f3d6f600ea64755f721a28"
+    }
+  ],
+  "theorem": "SiteDensity.certificate",
+  "statement_sha256": "a247fc8ce1dd63ce30f36f7fd4e5b9648e11a20002717e4c7cda6e03545a6538"
+}

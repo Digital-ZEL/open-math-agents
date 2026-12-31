@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "SiteDensity",
+      "sha256": "d0b364d6f3b42e9d3577ebf3c902514fa9287eb886f3d6f600ea64755f721a28",
+      "replay": "replaying SiteDensity"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "6df72fb156229eb280f885339cb4f16a92f259fc5fb4df5117ca08811ca3950c",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "SiteDensity.certificate",
+  "statement": "SiteDensity.certificate (m c : Nat) (s : List Nat) (b : Nat → Nat) (size : 2 * m ≤ c) (unique : s.Nodup)\n  (bounds : ∀ (i : Nat), i ∈ s → i < c ∧ 1 ≤ b i ∧ 2 * b i ≤ m)\n  (avoid :\n    ∀ (i : Nat),\n      i ∈ s →\n        ∀ (j : Nat),\n          j ∈ s → ∀ (d : Nat), SiteDensity.arc c i j d → b i ≠ d + b j ∧ b j ≠ d + b i ∧ b i + d + b j ≠ 2 * m) :\n  2 * s.length ≤ c",
+  "statement_sha256": "a247fc8ce1dd63ce30f36f7fd4e5b9648e11a20002717e4c7cda6e03545a6538",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
