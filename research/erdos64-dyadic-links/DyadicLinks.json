@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "DyadicLinks",
+      "sha256": "4cf67a0933789e2fdfce68ece336d276b4fdd0a6139ff4d274c0900081836bcf"
+    }
+  ],
+  "theorem": "DyadicLinks.certificate",
+  "statement_sha256": "9920f371632f2a57841057ab4d4f01b449a7d5958949a717b5325b3f7e7b24e2"
+}
