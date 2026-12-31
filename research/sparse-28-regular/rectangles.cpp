@@ -1,0 +1,360 @@
+// Order 28, regular degree nine. Adapted from the degree-ten edge search.
+// Run on the specified half-open interval of the supplied graph6 catalogue.
+#include <algorithm>
+#include <climits>
+#include <iostream>
+#include <stdexcept>
+#include <string>
+#include <vector>
+using namespace std;
+
+int pc(int m) { return __builtin_popcount(unsigned(m)); }
+int bit(int i) { return 1 << i; }
+int fst(int m) { return __builtin_ctz(unsigned(m)); }
+// A is the side retained after deleting x and N(x), B after deleting y and N(y).
+// Thus x sees B and y, y sees A and x.
+constexpr int n = 10, all = 1023, am = 255, bm = 255, m = 45, na = 8, nb = 8;
+int e;
+int z[10], deg[10], a[10], b[10], A[10], B[10], same[10], closed[10], needs[10];
+int cost[1024], cap[1024], sa[1024], lowA[1024], lowB[1024], upA[1024];
+int orderZ[10];
+long long visits, terminals;
+int F[11][9], G[11][9];
+vector<int> pool[128][9];
+// Lower bound from the cheapest size+h-s owners.
+int minsum(int s, int size, int h, int target) {
+    if (target <= 0)
+        return 0;
+    if (s < h)
+        return 0;
+    int take = size + h - s;
+    if (take <= 0)
+        return 999;
+    return ((target - 1) / take) * size + (size - take) + 1 + (target - 1) % take;
+}
+// eq marks consecutive owners still interchangeable after earlier rows.
+// The least mask within each block puts its ones at the low end.
+void init() {
+    constexpr int side = 8;
+    for (int eq = 0; eq < bit(side - 1); eq++)
+        for (int t = 0; t < bit(side); t++) {
+            int x = t;
+            while (int pairs = (~x) & (x >> 1) & eq)
+                x ^= pairs | (pairs << 1);
+            if (x == t)
+                pool[eq][pc(t)].push_back(t);
+        }
+}
+bool readcore(string g) {
+    int raw[10] = {}, j0 = 0;
+    for (unsigned char c : g)
+        if (c < 63 || c > 126)
+            throw invalid_argument("graph6 alphabet");
+    if (g.size() != 1 + size_t((n * (n - 1) / 2 + 5) / 6) || g[0] != 63 + n)
+        throw logic_error("bad graph6");
+    for (int i = 0; i < n; i++)
+        for (int j = 0; j < i; j++, j0++)
+            if (((g[1 + j0 / 6] - 63) >> (5 - j0 % 6)) & 1)
+                raw[i] |= bit(j), raw[j] |= bit(i);
+    int used = 0, inv[10];
+    for (int i = 0; i < n; i++) {
+        int best = -1;
+        for (int j = 0; j < n; j++)
+            if (!(used & bit(j))) {
+                int score = 10 * pc(used & raw[j]) + pc(raw[j]);
+                if (score > best)
+                    best = score, orderZ[i] = j;
+            }
+        used |= bit(orderZ[i]);
+        inv[orderZ[i]] = i;
+    }
+    for (int i = 0; i < n; i++) {
+        z[i] = 0;
+        for (int s = raw[orderZ[i]]; s; s &= s - 1)
+            z[i] |= bit(inv[fst(s)]);
+        deg[i] = pc(z[i]);
+        if (deg[i] > 7)
+            return false;
+        same[i] = -1;
+        needs[i] = 0;
+        closed[i] = 0;
+        for (int j = 0; j < i; j++) {
+            if (z[i] & bit(j)) {
+                if (z[i] & z[j])
+                    throw logic_error("triangle");
+            } else if (!(z[i] & z[j]))
+                needs[i] |= bit(j);
+            if (((z[i] ^ z[j]) & ~(bit(i) | bit(j))) == 0)
+                same[i] = j;
+        }
+        for (int j = 0; j <= i; j++)
+            if (z[j] < bit(i + 1))
+                closed[i] |= bit(j);
+    }
+    for (int u = 1; u <= all; u++) {
+        int t = u & (u - 1), i = fst(u), s = pc(u);
+        cost[u] = cost[t] + pc(z[i] & t);
+        cap[u] = cap[t] + 9 - deg[i];
+        lowA[u] = lowB[u] = max(s, minsum(s, 8, 5, 16 - cost[u]));
+        if (lowA[u] + lowB[u] > cap[u])
+            return false;
+    }
+    e = cost[all];
+
+    return true;
+}
+bool bounds() {
+    if (m - e < lowA[all])
+        return false;
+    for (int u = 0; u <= all; u++) {
+        int c = all ^ u;
+        upA[u] = min(cap[u] - lowB[u], m - e - lowA[c]);
+
+        lowA[u] = max(lowA[u], m - e - cap[c] + lowB[c]);
+        if (upA[u] < lowA[u])
+            return false;
+    }
+    return true;
+}
+using profile_t = unsigned long long;
+vector<profile_t> profiles;
+int alpha[1024];
+// A column must end with as many row hits as forbidden cross pairs.
+// The support can only grow by an independent set of eligible future rows.
+int blockedA[11][8], blockedB[11][8], hitsA[11][8], hitsB[11][8];
+bool extend(int i, int mask, int opposite, int forbidden[11][9], int blocked[11][8],
+            int hits[11][8]) {
+    int left = all ^ (bit(i + 1) - 1), total = 0;
+    for (int j = 0; j < 8; j++) {
+        bool use = (mask >> j) & 1;
+        int ban = blocked[i + 1][j] = blocked[i][j] | (use ? z[i] : 0);
+        int h = hits[i + 1][j] = hits[i][j] + use;
+        int avoid = forbidden[i + 1][j] = forbidden[i][j] | (use ? opposite : 0);
+        int miss = pc(avoid);
+        if (miss > h + alpha[left & ~ban] || h > 8)
+            return false;
+        total += miss;
+    }
+    return total <= m - e;
+}
+// Once all core neighbors of a row are known, each uncovered
+// nonedge to an owner must have a possible common neighbor opposite.
+bool fine(int i, int *L, int *R, int *f, int full) {
+    for (int t = closed[i]; t; t &= t - 1) {
+        int j = fst(t), covered = L[j];
+        for (int s = z[j]; s; s &= s - 1)
+            covered |= L[fst(s)];
+        for (int s = full ^ covered; s; s &= s - 1)
+            if (!(R[j] & ~f[fst(s)]))
+                return false;
+    }
+    return true;
+}
+// Vertices in Z, A, B, x, y in that order.
+int id;
+void complete() {
+    int g[28] = {};
+    int p = n + na;
+    for (int i = 0; i < n; i++)
+        g[i] = z[i] | (A[i] << n) | (B[i] << p);
+    for (int j = 0; j < na; j++)
+        g[n + j] = bit(27) | ((bm ^ F[n][j]) << p);
+    for (int j = 0; j < nb; j++)
+        g[p + j] = bit(26) | ((am ^ G[n][j]) << n);
+    for (int i = 0; i < n; i++) {
+        for (int t = A[i]; t; t &= t - 1)
+            g[n + fst(t)] |= bit(i);
+        for (int t = B[i]; t; t &= t - 1)
+            g[p + fst(t)] |= bit(i);
+    }
+    g[26] = bit(27) | (bm << p);
+    g[27] = bit(26) | (am << n);
+    for (int i = 0; i < 28; i++)
+        if (pc(g[i]) != 9)
+            return;
+    terminals++;
+    cout << "R " << id;
+    for (int i = 0; i < 28; i++)
+        cout << " " << g[i];
+    cout << "\n";
+}
+
+// Profiles with a common assigned prefix occupy one contiguous interval.
+void attach_rows(int i, int la, int lb, int from, int to) {
+    visits++;
+    if (i == n) {
+        complete();
+        return;
+    }
+    int ma = 0, mb = 0;
+    for (int t = z[i] & (bit(i) - 1); t; t &= t - 1)
+        ma |= A[fst(t)], mb |= B[fst(t)];
+    int shift = 6 * (n - 1 - i);
+    for (int l = from, r; l < to; l = r) {
+        unsigned num = (profiles[l] >> shift) & 63;
+        r = l + 1;
+        if (r < to && ((profiles[r] >> shift) & 63) == num) {
+            profile_t next = ((profiles[l] >> shift) + 1) << shift;
+            r = lower_bound(profiles.begin() + r, profiles.begin() + to, next) - profiles.begin();
+        }
+        a[i] = num / 8 + 1;
+        b[i] = num % 8 + 1;
+
+        if (pc(ma) + a[i] > na || pc(mb) + b[i] > nb)
+            continue;
+        int choices[70], nc = 0;
+        for (int y : pool[lb][b[i]])
+            if (!(y & mb))
+                choices[nc++] = y;
+        if (!nc)
+            continue;
+        int mustA = 0;
+        if (closed[i] & bit(i)) {
+            // At least one cross edge to an owner in the new B mask must remain possible.
+            for (int t = am ^ ma; t; t &= t - 1)
+                if (!(bm & ~(F[i][fst(t)] | mb)))
+                    mustA |= t & -t;
+            if (pc(mustA) > a[i])
+                continue;
+        }
+        for (int x : pool[la][a[i]])
+            if (!(x & ma) && !(mustA & ~x)) {
+                A[i] = x;
+
+                int req = 0;
+                if (closed[i] & bit(i)) {
+                    req = bm ^ mb;
+                    for (int t = x; t; t &= t - 1)
+                        req &= F[i][fst(t)];
+                    if (pc(req) > b[i])
+                        continue;
+                }
+                int mustshare = 0;
+                for (int t = needs[i]; t; t &= t - 1)
+                    if (!(x & A[fst(t)]))
+                        mustshare |= bit(fst(t));
+                // An earlier row not adjacent to i could lose the last
+                // cross edge witnessing its nonedge to a B owner.
+                int banned = mb;
+                for (int old = closed[i] & ~bit(i); old; old &= old - 1) {
+                    int j = fst(old);
+                    int covered = B[j];
+                    for (int t = z[j] & ~bit(i); t; t &= t - 1)
+                        covered |= B[fst(t)];
+                    for (int t = bm ^ covered; t; t &= t - 1) {
+                        int h = fst(t);
+                        if (!(A[j] & ~(G[i][h] | x))) {
+                            if (z[j] & bit(i))
+                                continue;
+                            banned |= bit(h);
+                        }
+                    }
+                }
+                if ((req & banned) || pc(banned) + b[i] > nb)
+                    continue;
+                for (int k = 0; k < nc; k++) {
+                    int y = choices[k];
+                    if ((y & banned) || (req & ~y))
+                        continue;
+                    B[i] = y;
+
+                    bool ok = true;
+                    for (int t = mustshare; t; t &= t - 1)
+                        if (!(y & B[fst(t)])) {
+                            ok = false;
+                            break;
+                        }
+                    if (!ok)
+                        continue;
+                    if (!extend(i, x, y, F, blockedA, hitsA) ||
+                        !extend(i, y, x, G, blockedB, hitsB))
+                        continue;
+                    if (!fine(i, A, B, F[i + 1], am) || !fine(i, B, A, G[i + 1], bm))
+                        continue;
+                    attach_rows(i + 1, la & ~(x ^ (x >> 1)), lb & ~(y ^ (y >> 1)), l, r);
+                }
+            }
+    }
+}
+// For a row i, every opposite column meeting i has to be large
+// enough to forbid all a[i] cross pairs. Similarly for b[i].
+int maxt[10];
+void gena(int i, int w) {
+    if (i == n) {
+        if (w != m - e)
+            throw logic_error("residual total");
+        profile_t code = 0;
+        for (int j = 0; j < n; j++) {
+            int other = 9 - deg[j] - a[j];
+            code = code * 64 + ((a[j] - 1) * 8 + other - 1);
+        }
+        profiles.push_back(code);
+        return;
+    }
+    int done = bit(i) - 1;
+    int mx = min(maxt[i], 8 - deg[i]), mn = max(1, 9 - deg[i] - maxt[i]);
+    if (same[i] >= 0)
+        mn = max(mn, a[same[i]]);
+    for (int t = z[i] & done; t; t &= t - 1) {
+        int j = fst(t);
+        mx = min(mx, 8 - a[j]);
+        mn = max(mn, 10 - deg[i] - deg[j] - a[j]);
+    }
+    for (int sub = 0; sub <= done; sub++) {
+        int u = sub | bit(i);
+        mn = max(mn, lowA[u] - sa[sub]);
+        mx = min(mx, upA[u] - sa[sub]);
+        if (mn > mx)
+            return;
+    }
+    for (int x = mn; x <= mx; x++) {
+        a[i] = x;
+        for (int sub = 0; sub <= done; sub++)
+            sa[bit(i) | sub] = sa[sub] + x;
+        gena(i + 1, w + x);
+    }
+}
+int main(int argc, char **argv) {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+    if (argc != 3)
+        return 1;
+    int lo = stoi(argv[1]), hi = stoi(argv[2]);
+    if (lo < 0 || lo >= hi || hi > 12172)
+        return 1;
+    init();
+    string g;
+    int no = 0;
+    while (cin >> g) {
+        if (no++ < lo)
+            continue;
+        if (no > hi)
+            break;
+        visits = terminals = 0;
+        fill(lowA, lowA + 1024, 0);
+        fill(lowB, lowB + 1024, 0);
+        if (!readcore(g) || !bounds()) {
+            cout << "C " << no - 1 << " 0 0 0\n";
+            continue;
+        }
+        id = no - 1;
+        profiles.clear();
+        for (int t = 1; t <= all; t++) {
+            int v = fst(t);
+            alpha[t] = max(alpha[t ^ bit(v)], 1 + alpha[t & ~(z[v] | bit(v))]);
+        }
+        for (int j = 0; j < n; j++)
+            maxt[j] = min(8, 1 + alpha[all ^ (z[j] | bit(j))]);
+        if (alpha[all] * 8 >= 45 - e)
+            gena(0, 0);
+        sort(profiles.begin(), profiles.end());
+        if (profiles.size() > INT_MAX)
+            throw overflow_error("profile index");
+        if (!profiles.empty())
+            attach_rows(0, am >> 1, bm >> 1, 0, int(profiles.size()));
+        cout << "C " << id << " " << profiles.size() << " " << visits << " " << terminals << "\n";
+    }
+    if (no < hi || !cout.flush())
+        throw runtime_error("incomplete stream");
+    return 0;
+}
