@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "TwinPaths",
+      "sha256": "69139e80490cc95de5ed0b7021e6683cd9e900c6f9fbfaa331c27ddd66751aeb"
+    }
+  ],
+  "theorem": "TwinPaths.certificate",
+  "statement_sha256": "67bc3c64fa3ef64cc412a79df368a164cf088a1797b67f512976e307aee04991"
+}
