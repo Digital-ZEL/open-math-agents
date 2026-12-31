@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "ExactRange",
+      "sha256": "41fad420cef0d3e0c2a39a7a95d852a17fa23d7b3a4f769941ef5a60ec4d4a62",
+      "replay": "replaying ExactRange"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "6e757d4d0da07371921a9dbc6ad60bc2b226d2c93e5b49fea28df261fc789559",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "ExactRange.certificate",
+  "statement": "ExactRange.certificate :\n  (∀ (x y z : Nat), (x + y + z) % 2 = 0 → x % 2 = 0 ∨ y % 2 = 0 ∨ z % 2 = 0) ∧\n    (∀ (p d l x y w : Nat),\n        2 * l + 20 * d = p →\n          p % 2 = 0 →\n            l ≤ x →\n              x ≤ l + 7 * d →\n                l ≤ y → y ≤ l + 7 * d → w ≤ 4 * d → (x + y + w) % 2 = 0 → ∃ i, i ≤ 10 * d ∧ x + y + w + 2 * i = p) ∧\n      (∀ (m d : Nat), 1 < d → d < m → d + (m - d + 1) = m - d + (d - 1) + 2) ∧\n        ∀ (p q r s : Nat), p + 1 + s + (q + 1 + r) = p + r + (q + s) + 2",
+  "statement_sha256": "31a95e8ce3d6cea85b0c60187458a649e339325d51732a3449866a49d55f4190",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
