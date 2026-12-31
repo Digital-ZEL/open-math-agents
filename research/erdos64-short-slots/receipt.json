@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "ShortSlots",
+      "sha256": "7fa0ca601e59daea4a58cff1317a8aef236eb28b2b34703f0fb2bb7a84c325dd",
+      "replay": "replaying ShortSlots"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "6f0ebd911ccb8480756c1887079eb5bafdeadd735fb5a88e7a1741ae04da25dd",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "ShortSlots.certificate",
+  "statement": "ShortSlots.certificate :\n  (∀ (k g : Nat), 3528 * (g - 1) ≤ 2180 * k + 1 → (k ≤ 37 → g < 24) ∧ (k ≤ 76 → g < 48)) ∧\n    ∀ (S T U V D : Nat → Nat → Prop) (h i j a b : Nat),\n      ShortSlots.SafePair S T →\n        ShortSlots.SameMask S U →\n          ShortSlots.SameMask T V →\n            (U 2 a → a = h) →\n              ShortSlots.Guard V D h →\n                U i a →\n                  V j b →\n                    2 ≤ i →\n                      i ≤ j → i + j ≤ 8 → i + j ≠ 4 ∧ i + j ≠ 8 ∧ ∀ (r : Nat), 3 ≤ r → i + j + r = 8 → r = 3 ∧ ¬D a b",
+  "statement_sha256": "e989d81551e7005cd2846b45ca698f8fa8c89bc8438106836ee1bc41a3f66457",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}

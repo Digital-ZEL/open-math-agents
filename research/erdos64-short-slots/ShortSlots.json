@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ShortSlots",
+      "sha256": "7fa0ca601e59daea4a58cff1317a8aef236eb28b2b34703f0fb2bb7a84c325dd"
+    }
+  ],
+  "theorem": "ShortSlots.certificate",
+  "statement_sha256": "e989d81551e7005cd2846b45ca698f8fa8c89bc8438106836ee1bc41a3f66457"
+}
