@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "ChainSpectrum",
+      "sha256": "681e8c7aa75d2f261453569fdc3e81777d32e2f953f39f4b1df564766697a856"
+    }
+  ],
+  "theorem": "ChainSpectrum.certificate",
+  "statement_sha256": "85751eb713d5fce071c8c9a2ae9acc00ad1073cdd3e1d193c132726b0345772d"
+}

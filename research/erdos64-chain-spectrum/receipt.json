@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "ChainSpectrum",
+      "sha256": "681e8c7aa75d2f261453569fdc3e81777d32e2f953f39f4b1df564766697a856",
+      "replay": "replaying ChainSpectrum"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "0e1fde11ad30c6e03bcbfdfd7439201f5553a602ed906509961dc4524a06b06f",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "ChainSpectrum.certificate",
+  "statement": "ChainSpectrum.certificate :\n  (∀ (b u f s : Nat),\n      100 * f ≤ b → 2 * u ≤ 13 * (s + 2 * f) → 3 * (b - u - f) ≤ s → u + f ≤ b → 100 * (s + 2 * u + 2 * f) ≥ 203 * b) ∧\n    (∀ (p q r z w : Int), p + w + z + (q + w + r) = p + r + (q + z) + 2 * w ∧ q + w + r - (p + r) = q + w - p) ∧\n      (∀ (m e a b x y : Int),\n          x + y + m * (2 * e) + m * b + (m - 1) * (2 * a) = m * (2 * e + 2 * a + b) + (x - a) + (y - a)) ∧\n        ∀ (n x z : Nat), x ≤ z + 108 * n → z ≤ 27 * n → x ≤ 135 * n",
+  "statement_sha256": "85751eb713d5fce071c8c9a2ae9acc00ad1073cdd3e1d193c132726b0345772d",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
