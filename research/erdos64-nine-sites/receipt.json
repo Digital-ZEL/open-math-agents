@@ -1,0 +1,23 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "NineSites",
+      "sha256": "d5a8bb6cdcda4290f53dc91a67e7ec56a48d0a75da1cae34b7b65cb731c53557",
+      "replay": "replaying NineSites"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "717c67c1f2ec6e55f20bf25f9467a9e0af7bac3549514434e2a82dc94720947d",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "NineSites.certificate",
+  "statement": "NineSites.certificate :\n  NineSites.existsWord NineSites.options 9 [] = false ∧\n    NineSites.existsWord NineSites.options 8 [] = true ∧ NineSites.existsWord [[1], [2]] 5 [] = false",
+  "statement_sha256": "d61ed515c45f6721028f76d0aa665b6c459a3565bcada2cffdc491b82d68569e",
+  "axioms": [],
+  "unexpected_axioms": []
+}

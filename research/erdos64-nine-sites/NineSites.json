@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "NineSites",
+      "sha256": "d5a8bb6cdcda4290f53dc91a67e7ec56a48d0a75da1cae34b7b65cb731c53557"
+    }
+  ],
+  "theorem": "NineSites.certificate",
+  "statement_sha256": "d61ed515c45f6721028f76d0aa665b6c459a3565bcada2cffdc491b82d68569e"
+}
