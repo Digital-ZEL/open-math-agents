@@ -1,0 +1,26 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Torso",
+      "sha256": "b4b996870e0f1d98b79632c92a04dd96753b114d53133927758d0ccb8df090be",
+      "replay": "replaying Torso"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "240e13dc54271821966c6b1254fe9546b8146380283a32f12a6f0665a4481074",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Torso.certificate",
+  "statement": "Torso.certificate :\n  (∀ (x y b k c s : Nat), x ≤ y + b → x ≤ s + c * b ∨ y ≤ s + c * b → s ≤ k * (c * b) → x ≤ (k * c + c + 1) * b) ∧\n    ∀ (n k m : Nat), 1 ≤ k → n ≤ 8 * m ∨ n ≤ 4 * (k * (2 * m)) → n ≤ 8 * k * m",
+  "statement_sha256": "10502f09ee7841b1530cdd9749d870224cfed8718cb35e22223d160f3a17d8b7",
+  "axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
