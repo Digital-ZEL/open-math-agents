@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "LowPrefix",
+      "sha256": "4e399fe2eb239c41f7bb92c74d678b6edce8b0f502f17302229737a64a55599d",
+      "replay": "replaying LowPrefix"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "d3ebab33db9cd92eac00bd4d0dd38ba3e29392ee6bc00da9c13376bc4249f037",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "LowPrefix.certificate",
+  "statement": "LowPrefix.certificate :\n  LowPrefix.Shield ∧\n    LowPrefix.Persistence ∧\n      ∀ (n b e loss : Nat), 100 * b ≥ 95 * n → 100 * e ≤ n → 100 * loss ≤ n → 5 * b + 4 * loss < 6 * (b - 2 * e) ∨ n = 0",
+  "statement_sha256": "2c010c0cb540bab0663ec473a5051afe22c2b7994f556e5d460cfdc4a88c2aba",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
