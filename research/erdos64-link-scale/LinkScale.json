@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "LinkScale",
+      "sha256": "b3abe160dd05fc626b5fbfeb2475fc9724d774ab5dd48880dc7df52683c8a9f7"
+    }
+  ],
+  "theorem": "LinkScale.certificate",
+  "statement_sha256": "33933cb06c7b7b04e54d958f4e8682f8a34fe228517fb6f40a17d9f0948a351c"
+}
