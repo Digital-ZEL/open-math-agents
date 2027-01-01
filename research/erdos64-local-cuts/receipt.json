@@ -1,0 +1,25 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Catalog",
+      "sha256": "118502a59dfafe8edba7987fd91531fa7a3b0e9c203444f55681455b14fa5401",
+      "replay": "replaying Catalog"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "555a51b793001c4e84ead4cd1e4a2bc5b2009fb742a1d6c08fc18105a37a3deb",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Catalog.certificate",
+  "statement": "Catalog.certificate :\n  List.map (fun t => List.length t.fst - 3) Catalog.data = [1, 3, 7, 7, 8, 8, 15] ∧\n    Catalog.data.all Catalog.verify = true",
+  "statement_sha256": "5401c268dc33a8a3dfe89afe9b80fd4dc84e9fb664cf6334ae8f27899b27563c",
+  "axioms": [
+    "propext"
+  ],
+  "unexpected_axioms": []
+}

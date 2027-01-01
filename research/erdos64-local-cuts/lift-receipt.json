@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Lift",
+      "sha256": "6d34ad62500eb7f46ba9dec02149e3fdfefc6174cf7ebd91cacb168e4ca62d74",
+      "replay": "replaying Lift"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "edf83c88be0d58368a0556e9e418d4d4570ff4cbf8b832520ff630eae69e9868",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Lift.certificate",
+  "statement": "Lift.certificate (xs : List (Nat × Nat)) (ok : ∀ (p : Nat × Nat), p ∈ xs → p.fst ≤ p.snd) (large : 4 ≤ Lift.lo xs)\n  (cover : 2 * Lift.lo xs ≤ Lift.hi xs + 1) : ∃ k, 2 ≤ k ∧ Lift.Reach xs (2 ^ k)",
+  "statement_sha256": "73efc36c0634b5ba663b91912ec992e57fda5a0eebc9bc454e99799113889420",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}

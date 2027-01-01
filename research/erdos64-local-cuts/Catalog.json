@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Catalog",
+      "sha256": "118502a59dfafe8edba7987fd91531fa7a3b0e9c203444f55681455b14fa5401"
+    }
+  ],
+  "theorem": "Catalog.certificate",
+  "statement_sha256": "5401c268dc33a8a3dfe89afe9b80fd4dc84e9fb664cf6334ae8f27899b27563c"
+}

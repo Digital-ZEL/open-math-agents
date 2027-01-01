@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Lift",
+      "sha256": "6d34ad62500eb7f46ba9dec02149e3fdfefc6174cf7ebd91cacb168e4ca62d74"
+    }
+  ],
+  "theorem": "Lift.certificate",
+  "statement_sha256": "73efc36c0634b5ba663b91912ec992e57fda5a0eebc9bc454e99799113889420"
+}
