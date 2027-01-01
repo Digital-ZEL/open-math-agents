@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Exchange",
+      "sha256": "d6801cd088863e9063191ed5474cae5b84edb0c08ae36c20901b442d5eb3bb65"
+    }
+  ],
+  "theorem": "Exchange.certificate",
+  "statement_sha256": "f6f53271f3e6d70674db24f05f12626d09cbc21dfd6d84bd08cc4f28d1986793"
+}

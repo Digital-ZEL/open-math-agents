@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Exchange",
+      "sha256": "d6801cd088863e9063191ed5474cae5b84edb0c08ae36c20901b442d5eb3bb65",
+      "replay": "replaying Exchange"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "b9948c44befc33b7c2b9123deb13ed1a4a33617584d0f1ce4ece64c5a8a6398c",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Exchange.certificate",
+  "statement": "Exchange.certificate {V : Type} (E : V → V → Prop) (P Q : V → Prop) (v : V) (w : Nat) (inc : ∀ (x : V), P x → Q x)\n  (active : Exchange.live E P v) (later : ¬Q v) (unique : ∀ (x y : V), ¬P x → ¬P y → E v x → E v y → x = y)\n  (old : Exchange.slots (Exchange.live E Q) w) : Exchange.slots (Exchange.live E fun x => Q x ∨ x = v) w",
+  "statement_sha256": "f6f53271f3e6d70674db24f05f12626d09cbc21dfd6d84bd08cc4f28d1986793",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
