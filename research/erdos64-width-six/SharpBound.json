@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "SharpBound",
+      "sha256": "3a6c454b69af58f232f2af7d190116197e60677981703a03b50bff963cfba64d"
+    }
+  ],
+  "theorem": "SharpBound.certificate",
+  "statement_sha256": "67c683c53db865ef010b4aef2201add3a64bdbbb78fb73359a5658b3dabb2218"
+}

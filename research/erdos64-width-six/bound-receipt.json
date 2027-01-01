@@ -1,0 +1,25 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "SharpBound",
+      "sha256": "3a6c454b69af58f232f2af7d190116197e60677981703a03b50bff963cfba64d",
+      "replay": "replaying SharpBound"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "22da869e87f497ed4894f99adc709c2ff475d6d6bdf9e0ce0ef1f69bc5c5d5be",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "SharpBound.certificate",
+  "statement": "SharpBound.certificate :\n  SharpBound.graph.length = 102 ∧\n    SharpBound.cubic = true ∧\n      SharpBound.order.length = 102 ∧\n        (SharpBound.vertices.all fun x => SharpBound.order.contains x) = true ∧\n          SharpBound.small [] [] SharpBound.order = true ∧\n            SharpBound.witness.length = 32 ∧\n              SharpBound.valid32 = true ∧\n                SharpBound.hasCycle 16 = false ∧ SharpBound.hasCycle 4 = false ∧ SharpBound.hasCycle 8 = false",
+  "statement_sha256": "67c683c53db865ef010b4aef2201add3a64bdbbb78fb73359a5658b3dabb2218",
+  "axioms": [
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
