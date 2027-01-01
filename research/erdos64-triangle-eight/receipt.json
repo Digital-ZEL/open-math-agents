@@ -1,0 +1,25 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "TriangleEight",
+      "sha256": "444af47586db5198a089f8c2b5924cb0f985c9f9bc504f6d112f43f77d6e5e19",
+      "replay": "replaying TriangleEight"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "8821bf1c981f4550c49faf412821b1d01caf2fd96d40f3daa13ed99e72c36edd",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "TriangleEight.certificate",
+  "statement": "TriangleEight.certificate :\n  TriangleEight.graph.length = 32 ∧\n    TriangleEight.valid = true ∧\n      TriangleEight.order.length = 24 ∧\n        TriangleEight.order.eraseDups.length = 24 ∧\n          (TriangleEight.order.all fun x => decide (8 ≤ x) && decide (x < 32)) = true ∧\n            TriangleEight.small [] [] TriangleEight.order = true ∧\n              TriangleEight.hasCycle 3 = false ∧\n                TriangleEight.hasCycle 4 = false ∧ TriangleEight.hasCycle 8 = false ∧ TriangleEight.hasCycle 16 = false",
+  "statement_sha256": "6d20e524f9a2d16c6dbf890223e3418a41d3dbee7eddabb9388857af4981513e",
+  "axioms": [
+    "propext"
+  ],
+  "unexpected_axioms": []
+}

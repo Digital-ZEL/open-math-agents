@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "SharpSix",
+      "sha256": "54eb8857b896621730aa64c0e8a5e5f9945226d3664d716bc2a1121e867222e8"
+    }
+  ],
+  "theorem": "SharpSix.certificate",
+  "statement_sha256": "461da5c6e0241699ddfa1c14226128d96647681869ebcaabb11414c40de46e36"
+}
