@@ -1,0 +1,25 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "WidthFive",
+      "sha256": "04e01aed554f9efc6c98c5eb070dc3a8135f49d9c0fb74423105e243ed5b0242",
+      "replay": "replaying WidthFive"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "e70a3d4760cda36ea4e7d755ffc09bbe832c0cbb9e5e8a8d3814e70caf8f4ed6",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "WidthFive.certificate",
+  "statement": "WidthFive.certificate :\n  WidthFive.graph.length = 28 ∧\n    WidthFive.cubic = true ∧\n      WidthFive.order.length = 28 ∧\n        (WidthFive.vertices.all fun x => WidthFive.order.contains x) = true ∧\n          WidthFive.small [] [] WidthFive.order = true ∧\n            WidthFive.witness.length = 16 ∧\n              WidthFive.valid16 = true ∧ WidthFive.hasCycle 4 = false ∧ WidthFive.hasCycle 8 = false",
+  "statement_sha256": "2da3cfdd871e689a227397df62ce524bfec74297a6e7c48826710ef76bd44bdf",
+  "axioms": [
+    "propext"
+  ],
+  "unexpected_axioms": []
+}

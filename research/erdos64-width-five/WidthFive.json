@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "WidthFive",
+      "sha256": "04e01aed554f9efc6c98c5eb070dc3a8135f49d9c0fb74423105e243ed5b0242"
+    }
+  ],
+  "theorem": "WidthFive.certificate",
+  "statement_sha256": "2da3cfdd871e689a227397df62ce524bfec74297a6e7c48826710ef76bd44bdf"
+}
