@@ -1,0 +1,27 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "Closure",
+      "sha256": "a9c361a535bedecb29b03ff2fee2009b0882e7fd45daffe1c627301f2f28c51a",
+      "replay": "replaying Closure"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "9e4223d512ca17051da9065bc1f88c3897365060d972d3b5ba96f10f3415c7aa",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "Closure.certificate",
+  "statement": "Closure.certificate :\n  (Closure.rows.length = 23 ∧\n      Closure.rows.all Closure.valid = true ∧\n        Closure.covers (Closure.add Closure.special Closure.special) 12 24 = true) ∧\n    ∀ (l t : Nat), 4 ≤ l → ∃ k x y, 2 ≤ k ∧ l ≤ x ∧ x ≤ 2 * l - 2 ∧ t ≤ y ∧ y ≤ 2 * t ∧ x + y = 2 ^ k",
+  "statement_sha256": "bf068e3394a99bd6fe55b2f1879933ea936b3690d4017096e4398aad728a348c",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": []
+}

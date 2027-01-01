@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Closure",
+      "sha256": "a9c361a535bedecb29b03ff2fee2009b0882e7fd45daffe1c627301f2f28c51a"
+    }
+  ],
+  "theorem": "Closure.certificate",
+  "statement_sha256": "bf068e3394a99bd6fe55b2f1879933ea936b3690d4017096e4398aad728a348c"
+}
