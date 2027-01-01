@@ -1,0 +1,11 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "TriangleEight",
+      "sha256": "444af47586db5198a089f8c2b5924cb0f985c9f9bc504f6d112f43f77d6e5e19"
+    }
+  ],
+  "theorem": "TriangleEight.certificate",
+  "statement_sha256": "6d20e524f9a2d16c6dbf890223e3418a41d3dbee7eddabb9388857af4981513e"
+}

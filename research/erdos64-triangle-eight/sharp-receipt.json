@@ -1,0 +1,25 @@
+{
+  "verdict": "pass",
+  "modules": [
+    {
+      "name": "SharpSix",
+      "sha256": "54eb8857b896621730aa64c0e8a5e5f9945226d3664d716bc2a1121e867222e8",
+      "replay": "replaying SharpSix"
+    }
+  ],
+  "scope": "reviewed sources only, relative to local imports",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "manifest_sha256": "f0d9ec35ec351bcdd750a47d3e755882c4263f02577140503665cbe07183a82e",
+  "lean": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "theorem": "SharpSix.certificate",
+  "statement": "SharpSix.certificate :\n  SharpSix.graph.length = 50 ∧\n    SharpSix.cubic = true ∧\n      SharpSix.order.length = 50 ∧\n        (SharpSix.vertices.all fun x => SharpSix.order.contains x) = true ∧\n          SharpSix.small [] [] SharpSix.order = true ∧\n            SharpSix.witness.length = 16 ∧\n              SharpSix.valid16 = true ∧\n                SharpSix.hasCycle 3 = false ∧ SharpSix.hasCycle 4 = false ∧ SharpSix.hasCycle 8 = false",
+  "statement_sha256": "461da5c6e0241699ddfa1c14226128d96647681869ebcaabb11414c40de46e36",
+  "axioms": [
+    "propext"
+  ],
+  "unexpected_axioms": []
+}
