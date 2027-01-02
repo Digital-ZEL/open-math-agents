@@ -6,7 +6,7 @@ Digital-ZEL · Research for review · January 2027
 
 ## What to review
 
-The remaining input to [Remaining64.verified](lean/Remaining64.lean) is evidence for the page starting at the 169 keys of `Joined64.keys5` and a finite list of subsequent pages such that `Remaining64.check` returns true. Its conclusion is the existence of a forbidden cycle under the hypotheses in the statement. This check includes nonterminal conditions and transitions into the next page. After the last page the next key list is empty. The external search suggests 55 further transitions. The proof has no assumption that a successful suffix exists.
+The remaining input to [AfterSeven.verified](lean/AfterSeven.lean) is evidence for the page starting at the 956 keys of `Joined64.keys7` and a finite list of subsequent pages such that `Remaining64.check` returns true. The checker requires every represented state to have an active vertex, verifies candidate coverage and checks each transition into the next page. The final destination list is empty. The external search suggests 53 further transitions. The theorem is conditional on a successful check.
 
 The main concerns for review are the exchange of vertices in the path order, the relation between compact labels and represented vertices, and the transfer from a checked transition to an admissible successor. In particular, a search ending with an empty frontier could be unsound if a move was discarded too early.
 
@@ -16,13 +16,16 @@ The main concerns for review are the exchange of vertices in the path order, the
 4. [Raw64](lean/Raw64.lean) constructs the child. [Witness64](lean/Witness64.lean) checks the permutation, its inverse and the exact encoded graph including bans. [Edge64](lean/Edge64.lean) and [Step64](lean/Step64.lean) use the same move list for both the coverage proof and all of the child checks. [Join64.verified](lean/Join64.lean) proves four consecutive advances on literal data starting with the empty key. Its controls reject a missing record, an invalid destination, an incorrect inverse and an incorrect child.
 5. A second proof organization in [Bundle64](lean/Bundle64.lean) pairs each move with its own ticket. [Joined64](lean/Joined64.lean), [Destination64](lean/Destination64.lean), the six Chunk modules and [Fifth64](lean/Fifth64.lean) extend the prefix by a fifth transition. The two approaches share definitions and inputs. Their counts overlap.
 
+6. [SixBridge](lean/SixBridge.lean) and [SevenBridge](lean/SevenBridge.lean) join 18 and 48 separate groups of parent states. The seventh transition alone checks 462 parents, 2,411 listed links and 3,368 rejected moves. Several rejected moves may use the same path. [AfterSeven](lean/AfterSeven.lean) proves the active frontier condition at level six and composes the seven advances. [DamageSeven](lean/DamageSeven.lean) tests missing evidence, a bad inverse and an absent destination.
+
 | First transitions | Parent keys | Listed child links | Endpoint keys |
 |---|---:|---:|---:|
 | Four | 23 | 212 | 52 |
 | Five | 75 | 732 | 169 |
-| Six, executable test | 244 | 2,128 | 462 |
+| Six | 244 | 2,128 | 462 |
+| Seven | 706 | 4,539 | 956 |
 
-The six-layer test reconstructs the graphs from compact commands, checks move coverage and verifies the links. A separate Python implementation checks the links and all destination sets using ordinary sets. The comparison of binary data to the literal proof files is a separate reproducibility check. The Python test does not establish candidate coverage.
+The separate six-layer fixture test reconstructs the graphs from compact commands, checks move coverage and verifies the links. A separate Python implementation checks the links and all destination sets using ordinary sets. The comparison of binary data to the literal proof files is a separate reproducibility check. The Python test does not establish candidate coverage.
 
 ## Reproduction
 
@@ -35,3 +38,15 @@ Use Bash, Python 3.11 or later and GNU coreutils. The quick checks need no netwo
 The full external run recorded 9,260,683 parent entries, 15,537,761 listed moves and 282,351,955 omitted candidate decisions. Paths can be reused. The totals are decisions across layers, not counts of distinct graphs. See [link counts](link64/read.log) and [cumulative omission counts](free64/generate.log). The latter has columns for layer index, unforced and forced parent totals, path records, then listed and omitted totals for each of four cases (live empty, live nonempty, unseen, forced). This computation shares code between generation and replay. It is evidence for the unfinished suffix, not a kernel proof of it.
 
 AI-assisted research. Please report a counterexample, a failed check or any mismatch between the stated hypotheses and the Lean definitions directly on this research PR.
+
+## Additional executable tests
+
+The ten-layer run reached 6,825 keys. Only the first seven transitions have the formal certificates described above. To repeat the longer test, run `bash full.sh`, then from this directory set D to the printed working directory and run the following with the compiled Lean dependencies on LEAN_PATH. The input digest fixes the exact bytes used. The parallel driver distributes parent rows among 18 Lean processes, each with the full destination table for every layer. Lower the process count for smaller machines.
+
+```bash
+root=$PWD
+(cd "$D" && python3 "$root/edge64/stream.py" 10) >ten.txt
+sha256sum -c edge64/ten.sha256
+python3 edge64/ten.py | cmp - edge64/ten.log
+python3 edge64/parallel.py 18 lean/EdgeStream64.lean | cmp - edge64/ten-lean.log
+```
