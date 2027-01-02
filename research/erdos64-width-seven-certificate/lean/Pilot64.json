@@ -1,0 +1,15 @@
+{
+  "version": "4.33.1",
+  "modules": [
+    {
+      "name": "Lift64",
+      "sha256": "fc889522ec600adbf17a7e2ffcafbdbcbc0780fa0a97a4a6f7237108f55f2e57"
+    },
+    {
+      "name": "Pilot64",
+      "sha256": "6b07878441aa82fc57b7f697b5abea41980cf5d40dc8f60378475f45fbd327a1"
+    }
+  ],
+  "theorem": "Pilot64.reorder",
+  "statement_sha256": "c2472c739315d233bc2b2daf2cbda53fead00c18ff7bb52278c2046efba3e421"
+}

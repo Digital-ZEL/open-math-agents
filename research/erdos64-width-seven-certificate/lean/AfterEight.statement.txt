@@ -1,0 +1,4 @@
+AfterEight.verified {V : Type} [Fintype V] [Nonempty V] (E : Policy.Rel V) (G : Policy.Graph E)
+  (degree : ∀ (u : V), Targets.num (E u) = 3) {n : ℕ} (bags : Fin n → Finset V) (d : Bags.Decomp E 7 n bags)
+  (data : Remaining64.Evidence) (rest : List Remaining64.Page)
+  (pass : Remaining64.check ((Joined64.keys8, data) :: rest) = true) : ¬Trace64.avoids E
