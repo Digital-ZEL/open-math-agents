@@ -6,7 +6,7 @@ Digital-ZEL · Research for review · January 2027
 
 ## What to review
 
-The remaining input to [AfterSeven.verified](lean/AfterSeven.lean) is evidence for the page starting at the 956 keys of `Joined64.keys7` and a finite list of subsequent pages such that `Remaining64.check` returns true. The checker requires every represented state to have an active vertex, verifies candidate coverage and checks each transition into the next page. The final destination list is empty. The external search suggests 53 further transitions. The theorem is conditional on a successful check.
+The remaining input to [AfterEight.verified](lean/AfterEight.lean) is evidence for the page starting at the 1,886 keys of `Joined64.keys8` and a finite list of subsequent pages such that `Remaining64.check` returns true. The checker requires every represented state to have an active vertex, verifies candidate coverage and checks each transition into the next page. The final destination list is empty. The external search suggests 52 further transitions. The theorem is conditional on a successful check.
 
 The main concerns for review are the exchange of vertices in the path order, the relation between compact labels and represented vertices, and the transfer from a checked transition to an admissible successor. In particular, a search ending with an empty frontier could be unsound if a move was discarded too early.
 
@@ -18,12 +18,19 @@ The main concerns for review are the exchange of vertices in the path order, the
 
 6. [SixBridge](lean/SixBridge.lean) and [SevenBridge](lean/SevenBridge.lean) join 18 and 48 separate groups of parent states. The seventh transition alone checks 462 parents, 2,411 listed links and 3,368 rejected moves. Several rejected moves may use the same path. [AfterSeven](lean/AfterSeven.lean) proves the active frontier condition at level six and composes the seven advances. [DamageSeven](lean/DamageSeven.lean) tests missing evidence, a bad inverse and an absent destination.
 
+7. [EightBridge](lean/EightBridge.lean) combines 80 groups covering 956 parents, 5,209 links and 10,875 rejected moves. The destination list is stored in blocks of at most 128 keys. [AfterEight](lean/AfterEight.lean) proves the conditional reduction with this additional transition. [DamageEight](lean/DamageEight.lean) checks the controls at level seven.
+
+8. [Lift64.promote](lean/Lift64.lean) lets a parent use a smaller list of children. For each valid ticket, its destination key occurs in the larger list by hypothesis. Choose an occurrence and replace the ticket index, retaining both permutations. The obstruction case is independent of the destination list. [Pilot64.reorder](lean/Pilot64.lean) applies this to one parent in the ninth transition with 40 links to 21 distinct keys. The original indices fail on the reversed list, but the lemma proves readiness after reversing and prepending arbitrary keys. This example does not certify the whole ninth transition.
+
+9. [Closure64](lean/Closure64.lean) gives a second way to finish. It suffices to exhibit a finite list containing the 1,886 keys at level eight, with every member active and every move covered by a link inside the list or an obstruction. The proof repeats this list after the initial state, using the graph argument in `Bundle64.verified`. The list need not be sorted and its elements need not be distinct. The theorem `prepend` extends such a set backwards by one verified transition. [AfterEight.closed](lean/AfterEight.lean) applies it seven times. The original finite checker implies this condition by induction. We have no checked witness for the full set.
+
 | First transitions | Parent keys | Listed child links | Endpoint keys |
 |---|---:|---:|---:|
 | Four | 23 | 212 | 52 |
 | Five | 75 | 732 | 169 |
 | Six | 244 | 2,128 | 462 |
 | Seven | 706 | 4,539 | 956 |
+| Eight | 1,662 | 9,748 | 1,886 |
 
 The separate six-layer fixture test reconstructs the graphs from compact commands, checks move coverage and verifies the links. A separate Python implementation checks the links and all destination sets using ordinary sets. The comparison of binary data to the literal proof files is a separate reproducibility check. The Python test does not establish candidate coverage.
 
@@ -41,7 +48,7 @@ AI-assisted research. Please report a counterexample, a failed check or any mism
 
 ## Additional executable tests
 
-The ten-layer run reached 6,825 keys. Only the first seven transitions have the formal certificates described above. To repeat the longer test, run `bash full.sh`, then from this directory set D to the printed working directory and run the following with the compiled Lean dependencies on LEAN_PATH. The input digest fixes the exact bytes used. The parallel driver distributes parent rows among 18 Lean processes, each with the full destination table for every layer. Lower the process count for smaller machines.
+The ten-layer run reached 6,825 keys. Only the first eight transitions have the formal certificates described above. To repeat the longer test, run `bash full.sh`, then from this directory set D to the printed working directory and run the following with the compiled Lean dependencies on LEAN_PATH. The input digest fixes the exact bytes used. The parallel driver distributes parent rows among 18 Lean processes, each with the full destination table for every layer. Lower the process count for smaller machines.
 
 ```bash
 root=$PWD
@@ -50,3 +57,7 @@ sha256sum -c edge64/ten.sha256
 python3 edge64/ten.py | cmp - edge64/ten.log
 python3 edge64/parallel.py 18 lean/EdgeStream64.lean | cmp - edge64/ten-lean.log
 ```
+
+## Small graphs
+
+[An elementary check through nine vertices](small.md) uses minimum degree three alone. The two scripts are independent of the Lean modules.
